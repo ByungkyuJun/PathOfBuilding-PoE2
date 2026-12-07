@@ -6,7 +6,7 @@ itemBases["Golden Obi"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, demigods = true, genesis_tree_caster = true, genesis_tree_minion = true, not_for_sale = true, },
-	implicit = "(20-30)% increased Rarity of Items found\nHas (1-3) Charm Slot",
+	implicit = "(20-30)% increased Rarity of Items found\nHas (1-2) Charm Slot",
 	implicitModTypes = { { "drop" }, { "charm" }, },
 	req = { },
 }
@@ -14,7 +14,7 @@ itemBases["Rawhide Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "(20-30)% increased Life Recovery from Flasks\nHas (1-3) Charm Slot",
+	implicit = "(20-30)% increased Life Recovery from Flasks\nHas (1-2) Charm Slot",
 	implicitModTypes = { { "flask", "resource", "life" }, { "charm" }, },
 	req = { },
 }
@@ -22,7 +22,7 @@ itemBases["Linen Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "(20-30)% increased Mana Recovery from Flasks\nHas (1-3) Charm Slot",
+	implicit = "(20-30)% increased Mana Recovery from Flasks\nHas (1-2) Charm Slot",
 	implicitModTypes = { { "flask", "resource", "mana" }, { "charm" }, },
 	req = { },
 }
@@ -30,7 +30,7 @@ itemBases["Wide Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "Has (1-3) Charm Slot\n(20-30)% increased Flask Charges gained",
+	implicit = "Has (1-2) Charm Slot\n(20-30)% increased Flask Charges gained",
 	implicitModTypes = { { "charm" }, { "flask" }, },
 	req = { level = 14, },
 }
@@ -38,7 +38,7 @@ itemBases["Long Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "(15-20)% increased Charm Effect Duration\nHas (1-3) Charm Slot",
+	implicit = "(15-20)% increased Charm Effect Duration\nHas (1-2) Charm Slot",
 	implicitModTypes = { { "charm" }, { "charm" }, },
 	req = { level = 20, },
 }
@@ -46,7 +46,7 @@ itemBases["Plate Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "+(140-180) to Armour\nHas (1-3) Charm Slot",
+	implicit = "+(140-180) to Armour\nHas (1-2) Charm Slot",
 	implicitModTypes = { { "defences", "armour" }, { "charm" }, },
 	req = { level = 24, },
 }
@@ -54,7 +54,7 @@ itemBases["Ornate Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "Has (1-3) Charm Slot\n(10-15)% reduced Charm Charges used",
+	implicit = "Has (1-2) Charm Slot\n(10-15)% reduced Charm Charges used",
 	implicitModTypes = { { "charm" }, { "charm" }, },
 	req = { level = 31, },
 }
@@ -62,7 +62,7 @@ itemBases["Mail Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "(10-15)% reduced Flask Charges used\nHas (1-3) Charm Slot",
+	implicit = "(10-15)% reduced Flask Charges used\nHas (1-2) Charm Slot",
 	implicitModTypes = { { "flask" }, { "charm" }, },
 	req = { level = 40, },
 }
@@ -70,7 +70,7 @@ itemBases["Double Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "Has (1-3) Charm Slot\n(20-30)% increased Charm Charges gained",
+	implicit = "Has (1-2) Charm Slot\n(20-30)% increased Charm Charges gained",
 	implicitModTypes = { { "charm" }, { "charm" }, },
 	req = { level = 44, },
 }
@@ -78,7 +78,7 @@ itemBases["Heavy Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "(20-30)% increased Stun Threshold\nHas (1-3) Charm Slot",
+	implicit = "(20-30)% increased Stun Threshold\nHas (1-2) Charm Slot",
 	implicitModTypes = { {  }, { "charm" }, },
 	req = { level = 50, },
 }
@@ -87,7 +87,7 @@ itemBases["Runemastered Heavy Belt"] = {
 	charmLimit = 0,
 	hidden = true,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, runeforged = true, },
-	implicit = "(20-30)% increased Stun Threshold\nHas (1-3) Charm Slot\n(15-25)% Life Recovery from Flasks also applies to Runic Ward",
+	implicit = "(20-30)% increased Stun Threshold\nHas (1-2) Charm Slot\n(15-25)% Life Recovery from Flasks also applies to Runic Ward",
 	implicitModTypes = { {  }, { "charm" }, {  }, },
 	req = { level = 50, },
 }
@@ -96,7 +96,7 @@ itemBases["Runemastered Heavy Belt"] = {
 	charmLimit = 0,
 	hidden = true,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, runeforged = true, },
-	implicit = "(20-30)% increased Stun Threshold\nHas (1-3) Charm Slot\n(20-40)% increased Runic Ward Regeneration Rate",
+	implicit = "(20-30)% increased Stun Threshold\nHas (1-2) Charm Slot\n(20-40)% increased Runic Ward Regeneration Rate",
 	implicitModTypes = { {  }, { "charm" }, { "runic_ward" }, },
 	req = { level = 50, },
 }
@@ -105,7 +105,7 @@ itemBases["Runemastered Heavy Belt"] = {
 	charmLimit = 0,
 	hidden = true,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, runeforged = true, },
-	implicit = "(20-30)% increased Stun Threshold\nHas (1-3) Charm Slot\nRunic Ward recovery can Overflow maximum Runic Ward",
+	implicit = "(20-30)% increased Stun Threshold\nHas (1-2) Charm Slot\nRunic Ward recovery can Overflow maximum Runic Ward",
 	implicitModTypes = { {  }, { "charm" }, {  }, },
 	req = { level = 50, },
 }
@@ -114,7 +114,7 @@ itemBases["Runemastered Heavy Belt"] = {
 	charmLimit = 0,
 	hidden = true,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, runeforged = true, },
-	implicit = "(20-30)% increased Stun Threshold\nHas (1-3) Charm Slot\nFlasks gain (0.5-1) charges per Second",
+	implicit = "(20-30)% increased Stun Threshold\nHas (1-2) Charm Slot\nFlasks gain (0.5-1) charges per Second",
 	implicitModTypes = { {  }, { "charm" }, {  }, },
 	req = { level = 50, },
 }
@@ -122,7 +122,7 @@ itemBases["Utility Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "Has (1-3) Charm Slot\n20% of Flask Recovery applied Instantly",
+	implicit = "Has (1-2) Charm Slot\n20% of Flask Recovery applied Instantly",
 	implicitModTypes = { { "charm" }, {  }, },
 	req = { level = 55, },
 }
@@ -130,7 +130,7 @@ itemBases["Fine Belt"] = {
 	type = "Belt",
 	charmLimit = 0,
 	tags = { belt = true, default = true, genesis_tree_caster = true, genesis_tree_minion = true, },
-	implicit = "Has (1-3) Charm Slot\nFlasks gain 0.17 charges per Second",
+	implicit = "Has (1-2) Charm Slot\nFlasks gain 0.17 charges per Second",
 	implicitModTypes = { { "charm" }, {  }, },
 	req = { level = 62, },
 }

@@ -85,13 +85,13 @@ describe("TetsItemMods", function()
 			Rune: Perfect Storm Rune
 			LevelReq: 1
 			Implicits: 1
-			{enchant}{rune}Gain 12% of Damage as Extra Lightning Damage
+			{enchant}{rune}Gain 18% of Damage as Extra Lightning Damage
 			200% increased effect of Socketed Runes
 		]])
 		local item = build.itemsTab.displayItem
 		local runeModLine
 		for _, modLine in ipairs(item.runeModLines) do
-			if modLine.line == "Gain 12% of Damage as Extra Lightning Damage" then
+			if modLine.line == "Gain 18% of Damage as Extra Lightning Damage" then
 				runeModLine = modLine
 				break
 			end
@@ -1026,11 +1026,11 @@ describe("TetsItemMods", function()
 			build.configTab.input.multiplierWitheredStackCount = 10
 
 			local env = setMods(wither)
-			assert.are.equals(0, env.enemyDB:Sum("INC", nil, "ChaosDamageTaken"))
+			assert.are.equals(0, env.enemyDB:Sum("INC", nil, "DamageTakenOverTime"))
 
 			env = setMods(implicit .. wither)
 			assert.is_true(env.player.mainSkill.skillModList:Flag(nil, "Condition:CanWither") == true)
-			assert.are.equals(50, env.enemyDB:Sum("INC", nil, "ChaosDamageTaken"))
+			assert.are.equals(50, env.enemyDB:Sum("INC", nil, "DamageTakenOverTime"))
 		end)
 
 		it("prevents the wasted enemy from inflicting elemental ailments", function()

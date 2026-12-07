@@ -36,7 +36,7 @@ itemBases["Varnished Crossbow"] = {
 	socketLimit = 4,
 	tags = { crossbow = true, default = true, maraketh_basetype = true, ranged = true, two_hand_weapon = true, twohand = true, weapon = true, },
 	implicitModTypes = { },
-	weapon = { PhysicalMin = 12, PhysicalMax = 36, CritChanceBase = 5, AttackRateBase = 1.6, Range = 120, ReloadTimeBase = 0.8, },
+	weapon = { PhysicalMin = 12, PhysicalMax = 36, CritChanceBase = 5, AttackRateBase = 1.6, Range = 120, ReloadTimeBase = 0.6, },
 	req = { level = 16, str = 19, dex = 19, },
 }
 itemBases["Dyad Crossbow"] = {
@@ -149,7 +149,7 @@ itemBases["Painted Crossbow"] = {
 	socketLimit = 4,
 	tags = { crossbow = true, default = true, ranged = true, two_hand_weapon = true, twohand = true, weapon = true, },
 	implicitModTypes = { },
-	weapon = { PhysicalMin = 23, PhysicalMax = 92, CritChanceBase = 5, AttackRateBase = 1.6, Range = 120, ReloadTimeBase = 0.8, },
+	weapon = { PhysicalMin = 23, PhysicalMax = 92, CritChanceBase = 5, AttackRateBase = 1.6, Range = 120, ReloadTimeBase = 0.6, },
 	req = { level = 51, str = 50, dex = 50, },
 }
 itemBases["Twin Crossbow"] = {
@@ -261,7 +261,7 @@ itemBases["Engraved Crossbow"] = {
 	socketLimit = 4,
 	tags = { crossbow = true, default = true, ranged = true, two_hand_weapon = true, twohand = true, weapon = true, },
 	implicitModTypes = { },
-	weapon = { PhysicalMin = 31, PhysicalMax = 124, CritChanceBase = 5, AttackRateBase = 1.6, Range = 120, ReloadTimeBase = 0.8, },
+	weapon = { PhysicalMin = 31, PhysicalMax = 124, CritChanceBase = 5, AttackRateBase = 1.6, Range = 120, ReloadTimeBase = 0.6, },
 	req = { level = 72, str = 82, dex = 82, },
 }
 itemBases["Flexed Crossbow"] = {

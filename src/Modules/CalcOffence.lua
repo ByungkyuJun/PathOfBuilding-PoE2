@@ -1613,7 +1613,7 @@ function calcs.offence(env, actor, activeSkill)
 	end
 	if skillModList:Flag(skillCfg, "RevivingMinion") then
 		local MinionRevivalSpeedMod = calcLib.mod(skillModList, skillCfg, "MinionRevivalSpeed")
-		local baseMinionRevivalTime = skillModList:Override(skillCfg, "BaseReviveTime") or data.misc.MinionRevivalTimeBase
+		local baseMinionRevivalTime = skillModList:Override(skillCfg, "BaseReviveTime") or (activeSkill.skillTypes[SkillType.CreatesCompanion] and data.misc.CompanionRevivalTimeBase) or data.misc.MinionRevivalTimeBase
 		output.MinionRevivalSpeed = baseMinionRevivalTime * (1 / MinionRevivalSpeedMod)
 		if breakdown then
 			breakdown.MinionRevivalSpeed = {
@@ -3877,13 +3877,16 @@ function calcs.offence(env, actor, activeSkill)
 				local base = 0
 				local inc = 0
 				local more = 1
+				-- Added after increases and multipliers (Critical Weakness)
+				local final = 0
 				if not critOverride then
+					final = env.mode_effective and enemyDB:Sum("BASE", nil, "SelfCritChanceFinal") or 0
 					base = skillModList:Sum("BASE", cfg, "CritChance") + (env.mode_effective and enemyDB:Sum("BASE", nil, "SelfCritChance") or 0)
 					inc = skillModList:Sum("INC", cfg, "CritChance") + (env.mode_effective and enemyDB:Sum("INC", nil, "SelfCritChance") or 0)
 					more = skillModList:More(cfg, "CritChance")
 				end
 				-- The game uses an integer permyriad chance for each critical strike roll.
-				output.CritChance = round((baseCrit + base) * (1 + inc / 100) * more * 100) / 100
+				output.CritChance = round(((baseCrit + base) * (1 + inc / 100) * more + final) * 100) / 100
 				local preCapCritChance = output.CritChance
 				output.CritChance = m_min(output.CritChance, skillModList:Override(nil, "CritChanceCap") or skillModList:Sum("BASE", cfg, "CritChanceCap"))
 				if (baseCrit + base) > 0 then
@@ -3932,7 +3935,7 @@ function calcs.offence(env, actor, activeSkill)
 					-- For the sake of any logic that depends on it, every hit is considered a crit
 					output.CritChance = 100
 				end
-				if breakdown and output.CritChance ~= baseCrit then
+				if breakdown and (output.CritChance ~= baseCrit or final ~= 0) then
 					breakdown.CritChance = { }
 					local baseCritFromMainHandStr = baseCritFromMainHand and " from main weapon" or baseCritFromParentMainHand and " from parent main weapon" or ""
 					if base ~= 0 then
@@ -3945,6 +3948,9 @@ function calcs.offence(env, actor, activeSkill)
 					end
 					if more ~= 1 then
 						t_insert(breakdown.CritChance, s_format("x %.2f", more).." ^8(more/less)")
+					end
+					if final ~= 0 then
+						t_insert(breakdown.CritChance, s_format("+ %g ^8(enemy modifiers, not scaled)", final))
 					end
 					t_insert(breakdown.CritChance, s_format("= %.2f%% ^8(crit chance)", output.PreEffectiveCritChance))
 					if preCapCritChance > 100 then
