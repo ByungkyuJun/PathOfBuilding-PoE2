@@ -82,6 +82,23 @@ describe("TestPatch100", function()
 		assert.are.equals(5.31, detonation[20].baseMultiplier)
 	end)
 
+	it("uses spell damage tables rebuilt from the 1.0.0 damage ranges", function()
+		-- Columns follow each stat set's `stats` order: minimum, maximum
+		local arc = data.skills["ArcPlayer"].statSets[1].levels
+		assert.are.same({ 3, 59 }, { arc[5][1], arc[5][2] })
+		assert.are.same({ 31, 585 }, { arc[20][1], arc[20][2] })
+		local fireball = data.skills["FireballPlayer"].statSets[1].levels
+		assert.are.same({ 16, 24 }, { fireball[3][1], fireball[3][2] })
+		assert.are.same({ 266, 399 }, { fireball[20][1], fireball[20][2] })
+		local conduit = data.skills["LightningConduitPlayer"].statSets[1].levels
+		assert.are.same({ 49, 146 }, { conduit[13][1], conduit[13][2] })
+		assert.are.same({ 133, 398 }, { conduit[20][1], conduit[20][2] })
+		local lightningBolts = data.skills["FirestormPlayer"].statSets[3].levels
+		assert.are.same({ 19, 361 }, { lightningBolts[20][3], lightningBolts[20][4] })
+		local concoction = data.skills["ExplosiveConcoctionPlayer"].statSets[1].levels
+		assert.are.same({ 461, 691 }, { concoction[20][1], concoction[20][2] })
+	end)
+
 	it("uses the 1.0.0 rune values", function()
 		local runes = data.itemMods.Runes
 		assert.are.equals("Gain 18% of Damage as Extra Fire Damage", runes["Perfect Desert Rune"].wand[1])
