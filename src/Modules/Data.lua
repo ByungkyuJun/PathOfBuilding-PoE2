@@ -269,6 +269,7 @@ data.misc = { -- magic numbers
 	DotDpsCap = 35791394, -- (2 ^ 31 - 1) / 60 (int max / 60 seconds)
 	BleedPercentBase = data.gameConstants["BleedingHitDamagePercentPerMinute"] / 60 / 100,
 	BleedDurationBase = data.gameConstants["BaseBleedingDuration"],
+	EnemyBleedDurationBase = 8, -- 1.0.0: Bleeding lasts 8 seconds on Monsters, Players and Minions keep the base duration
 	PoisonPercentBase = data.gameConstants["PoisonHitDamagePercentPerMinute"] / 60 / 100,
 	PoisonDurationBase = data.gameConstants["BasePoisonDuration"],
 	IgnitePercentBase = data.gameConstants["IgniteHitDamagePercentPerMinute"] / 60 / 100,

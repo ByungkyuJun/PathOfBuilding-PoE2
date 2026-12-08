@@ -12,7 +12,11 @@ describe("TestPatch100", function()
 	end
 
 	it("uses the 1.0.0 base values", function()
-		assert.are.equals(3, data.misc.PoisonDurationBase)
+		assert.are.equals(4, data.misc.PoisonDurationBase)
+		assert.are.equals(5, data.misc.IgniteDurationBase)
+		assert.are.near(0.3, data.misc.BleedPercentBase, 1e-9)
+		assert.are.equals(5, data.misc.BleedDurationBase)
+		assert.are.equals(8, data.misc.EnemyBleedDurationBase)
 		assert.are.equals(20, data.gameConstants["ImpaleMaximumStacks"])
 		assert.are.equals(7.5, data.misc.MinionRevivalTimeBase)
 		assert.are.equals(15, data.misc.CompanionRevivalTimeBase)
