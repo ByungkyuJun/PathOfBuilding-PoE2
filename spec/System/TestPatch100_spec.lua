@@ -70,6 +70,18 @@ describe("TestPatch100", function()
 		assert.are.equals(25, env.enemyDB:Sum("INC", { flags = ModFlag.Hit }, "PhysicalDamageTaken"))
 	end)
 
+	it("uses level tables rebuilt from the 1.0.0 skill damage ranges", function()
+		local explosion = data.skills["GlacialLancePlayer"].statSets[2].levels
+		assert.are.equals(3.14, explosion[7].baseMultiplier)
+		assert.are.equals(7.55, explosion[20].baseMultiplier)
+		local twister = data.skills["TwisterPlayer"].levels
+		assert.are.equals(0.65, twister[1].baseMultiplier)
+		assert.are.equals(1.71, twister[20].baseMultiplier)
+		local detonation = data.skills["StormLancePlayer"].statSets[4].levels
+		assert.are.equals(1.89, detonation[5].baseMultiplier)
+		assert.are.equals(5.31, detonation[20].baseMultiplier)
+	end)
+
 	it("uses the 1.0.0 rune values", function()
 		local runes = data.itemMods.Runes
 		assert.are.equals("Gain 18% of Damage as Extra Fire Damage", runes["Perfect Desert Rune"].wand[1])
