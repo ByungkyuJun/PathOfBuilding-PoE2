@@ -215,7 +215,7 @@ itemBases["Runeforged Sturdy Crossbow"] = {
 	socketLimit = 4,
 	tags = { crossbow = true, default = true, ezomyte_basetype = true, ranged = true, runeforged = true, two_hand_weapon = true, twohand = true, weapon = true, },
 	implicitModTypes = { },
-	weapon = { PhysicalMin = 4, PhysicalMax = 41, LightningMin = 26, LightningMax = 234, LightningMax = 67, CritChanceBase = 7, AttackRateBase = 1.6, Range = 120, ReloadTimeBase = 0.85, },
+	weapon = { PhysicalMin = 4, PhysicalMax = 41, LightningMin = 26, LightningMax = 234, LightningMax = 67, CritChanceBase = 5, AttackRateBase = 1.6, Range = 120, ReloadTimeBase = 0.85, },
 	req = { level = 38, str = 39, dex = 39, },
 }
 itemBases["Runeforged Dyad Crossbow"] = {

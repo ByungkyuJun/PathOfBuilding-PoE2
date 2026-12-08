@@ -187,7 +187,7 @@ itemBases["Gothic Quarterstaff"] = {
 	socketLimit = 4,
 	tags = { default = true, ezomyte_basetype = true, two_hand_weapon = true, twohand = true, warstaff = true, weapon = true, },
 	implicitModTypes = { },
-	weapon = { PhysicalMin = 16, PhysicalMax = 26, CritChanceBase = 12, AttackRateBase = 1.4, Range = 14, },
+	weapon = { PhysicalMin = 16, PhysicalMax = 26, CritChanceBase = 13, AttackRateBase = 1.4, Range = 14, },
 	req = { level = 11, dex = 18, int = 9, },
 }
 itemBases["Crackling Quarterstaff"] = {
