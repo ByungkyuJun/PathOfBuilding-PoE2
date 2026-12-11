@@ -26,7 +26,6 @@ League: Dawn of the Hunt
 UniqueLocalIncreasedPhysicalDamageReductionRatingPercent6
 UniqueCriticalMultiplier2
 UniqueImpaleOnCriticalHit1
-UniqueCriticalsCannotConsumeImpale1
 UniqueAttackerTakesDamage8
 ]],[[
 Facebreaker

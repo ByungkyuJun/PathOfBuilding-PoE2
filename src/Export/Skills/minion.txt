@@ -131,7 +131,7 @@ return function(skills, mod, flag, skill)
 skills["MinionInstability"] = {
 	name = "Minion Instability",
 	hidden = true,
-	skillTypes = { [SkillType.Damage] = true, },
+	skillTypes = { [SkillType.Hit] = true, },
 	qualityStats = {
 	},
 	levels = {
@@ -164,28 +164,28 @@ skills["MinionInstability"] = {
 	}
 }
 
-#addSkillTypes Melee MeleeSingleTarget Area
+#addSkillTypes Melee Strike Area
 #skill GAAnimateWeaponMaceSlam Mace Slam
 #set GAAnimateWeaponMaceSlam
 #flags attack melee area
 #mods
 #skillEnd
 
-#addSkillTypes Melee MeleeSingleTarget Area
+#addSkillTypes Melee Strike Area
 #skill DTTAnimateWeaponSpearDashStabImpact Spear Dash
 #set DTTAnimateWeaponSpearDashStabImpact
 #flags attack melee area
 #mods
 #skillEnd
 
-#addSkillTypes Melee MeleeSingleTarget Area
+#addSkillTypes Melee Strike Area
 #skill GAAnimateWeaponQuarterstaffSweep Quarterstaff Sweep
 #set GAAnimateWeaponQuarterstaffSweep
 #flags attack melee
 #mods
 #skillEnd
 
-#addSkillTypes Melee MeleeSingleTarget Area
+#addSkillTypes Melee Strike Area
 #skill GAManifestWeaponTalismanRake Talisman Rake
 #set GAManifestWeaponTalismanRake
 #flags attack melee area
@@ -198,18 +198,6 @@ skills["MinionInstability"] = {
 #mods
 #skillEnd
 
-#skill LivingLightningZap Zap
-#set LivingLightningZap
-#flags attack melee chaining
-statMap = {
-	["living_lightning_damage_+%_final_per_additional_hit"] = {
-		mod("Damage", "MORE", nil),
-		div = 3/2, --Average over 3 hits
-	},
-},
-#baseMod skill("timeOverride", 0.001, { type = "Multiplier", var = "LivingLightningAttackTime" })
-#mods
-#skillEnd
 
 #skill DeathFromAboveDaemonMinion
 #set DeathFromAboveDaemonMinion

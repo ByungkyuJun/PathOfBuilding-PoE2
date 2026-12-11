@@ -1161,6 +1161,19 @@ function calcs.createMinionSkills(env, activeSkill)
 			t_insert(skillIdList, skill.skillId)
 		end
 	end
+	-- PoE2 1.0: Summon Demon Magus casts the Spells socketed in its gem. Those spells are created as player skills
+	-- supported by the hidden SupportDemonMagusPlayer; reuse their gem level, quality and supports for the minion's copy.
+	local socketedSpellList = { }
+	local socketedSpellCount = 0
+	if activeSkill.activeEffect.grantedEffect.id == "DemonMagusPlayer" and activeSkill.socketGroup then
+		for _, other in ipairs(env.player.activeSkillList) do
+			if other ~= activeSkill and other.socketGroup == activeSkill.socketGroup and other.skillTypes[SkillType.SupportedByDemonMagus] then
+				t_insert(skillIdList, other.activeEffect.grantedEffect.id)
+				socketedSpellList[#skillIdList] = other
+				socketedSpellCount = socketedSpellCount + 1
+			end
+		end
+	end
 	if #skillIdList == 0 then
 		-- Not ideal, but let's avoid horrible crashes if a spectre has no skills for some reason
 		t_insert(skillIdList, "MeleeAtAnimationSpeed")
@@ -1179,7 +1192,11 @@ function calcs.createMinionSkills(env, activeSkill)
 		activeEffect.statSetCalcs = {
 			index = minionStatSetLookupCalcs and minionStatSetLookupCalcs[skillIndex] or 1,
 		}
-		if #activeEffect.grantedEffect.levels > 1 then
+		local socketedSpell = socketedSpellList[skillIndex]
+		if socketedSpell then
+			activeEffect.level = socketedSpell.activeEffect.level
+			activeEffect.quality = socketedSpell.activeEffect.quality
+		elseif #activeEffect.grantedEffect.levels > 1 then
 			for level, levelData in ipairs(activeEffect.grantedEffect.levels) do
 				if levelData.levelRequirement > minion.level then
 					break
@@ -1188,8 +1205,14 @@ function calcs.createMinionSkills(env, activeSkill)
 				end
 			end
 		end
-		local minionSkill = calcs.createActiveSkill(activeEffect, activeSkill.supportList, env, minion, nil, activeSkill)
+		local minionSkill = calcs.createActiveSkill(activeEffect, socketedSpell and socketedSpell.supportList or activeSkill.supportList, env, minion, nil, activeSkill)
 		calcs.buildActiveSkillModList(env, minionSkill)
+		if socketedSpell then
+			local perSkill = activeSkill.skillData.demonMagusDamagePerSocketedSkill or 0
+			if perSkill ~= 0 then
+				minionSkill.skillModList:NewMod("Damage", "MORE", perSkill * socketedSpellCount, "Summon Demon Magus")
+			end
+		end
 		local skillFlags
 		if env.mode == "CALCS" then
 			skillFlags = minionSkill.activeEffect.statSetCalcs.skillFlags

@@ -276,6 +276,7 @@ data.misc = { -- magic numbers
 	DotDpsCap = 35791394, -- (2 ^ 31 - 1) / 60 (int max / 60 seconds)
 	BleedPercentBase = data.gameConstants["BleedingHitDamagePercentPerMinute"] / 60 / 100,
 	BleedDurationBase = data.gameConstants["BaseBleedingDuration"],
+	EnemyBleedDurationBase = 8, -- 1.0.0: Bleeding lasts 8 seconds on Monsters, Players and Minions keep the base duration
 	PoisonPercentBase = data.gameConstants["PoisonHitDamagePercentPerMinute"] / 60 / 100,
 	PoisonDurationBase = data.gameConstants["BasePoisonDuration"],
 	IgnitePercentBase = data.gameConstants["IgniteHitDamagePercentPerMinute"] / 60 / 100,
@@ -286,6 +287,7 @@ data.misc = { -- magic numbers
 	MineAuraRadiusBase = 35,
 	SurroundedRadiusBase = 30,
 	MinionRevivalTimeBase = data.characterConstants["global_resummon_time_ms"] / 1000,
+	CompanionRevivalTimeBase = 15, -- 1.0.0: Companions have their own Revive timer
 	BrandAttachmentRangeBase = 30,
 	ProjectileDistanceCap = 150,
 	MinStunChanceNeeded = 20,
@@ -388,6 +390,7 @@ data.keystones = {
 	"Dance with Death",
 	"Eldritch Battery",
 	"Elemental Equilibrium",
+	"Embrace the Night",
 	"Eternal Youth",
 	"Giant's Blood",
 	"Glancing Blows",
@@ -1103,7 +1106,7 @@ for gemId, gem in pairs(data.gems) do
     gem.name = sanitiseText(gem.name)
     setupGem(gem, gemId)
     local loc, _ = gemId:find('Vaal')
-	if loc then
+	if loc and gem.secondaryGrantedEffectId then -- 1.0: "SkillGemCulturalBannerVaal" (Vaal Standard) is not a PoE1-style Vaal gem
 		data.gemGrantedEffectIdForVaalGemId[gem.secondaryGrantedEffectId] = gemId
 		for otherGemId, otherGem in pairs(data.gems) do
 			if otherGem.grantedEffectId == gem.secondaryGrantedEffectId then

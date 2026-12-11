@@ -512,9 +512,6 @@ statMap = {
 #set ExsanguinatePlayer
 #flags spell duration chaining
 #mods
-#set ExsanguinateDotPlayer
-#flags spell duration chaining
-#mods
 #skillEnd
 
 #skill EyeOfWinterPlayer
@@ -1643,4 +1640,607 @@ statMap = {
 },
 #mods
 #skillEnd
+
+#skill RaiseHuskPlayer
+#set RaiseHuskPlayer
+#flags spell duration minion
+#mods
+#skillEnd
+
+#skill FlammabilityPlayer
+#set FlammabilityPlayer
+#flags spell duration curse
+statMap = {
+	["base_skill_buff_fire_damage_resistance_%_to_apply"] = {
+		mod("FireResist", "BASE", nil, 0, 0, { type = "GlobalEffect", effectType = "Curse" }),
+	},
+},
+#mods
+#skillEnd
+
+#skill HypothermiaPlayer
+#set HypothermiaPlayer
+#flags spell duration curse
+statMap = {
+	["base_skill_buff_cold_damage_resistance_%_to_apply"] = {
+		mod("ColdResist", "BASE", nil, 0, 0, { type = "GlobalEffect", effectType = "Curse" }),
+	},
+},
+#mods
+#skillEnd
+
+#skill ConductivityPlayer
+#set ConductivityPlayer
+#flags spell duration curse
+statMap = {
+	["base_skill_buff_lightning_damage_resistance_%_to_apply"] = {
+		mod("LightningResist", "BASE", nil, 0, 0, { type = "GlobalEffect", effectType = "Curse" }),
+	},
+},
+#mods
+#skillEnd
+
+#skill CandlemakersIncineratePlayer
+#set CandlemakersIncineratePlayer
+#flags spell area duration
+statMap = {
+	["incinerate_maximum_stages"] = {
+		mod("Multiplier:IncinerateMaxStages", "BASE", nil),
+	},
+	["incinerate_gain_stage_every_x_ms"] = {
+		skill("channelTimeOverride", nil),
+		div = 1000,
+	},
+	["incinerate_damage_+%_final_per_stage"] = {
+		mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", var = "IncinerateStage" }),
+	},
+},
+#mods
+#skillEnd
+
+#skill SoulExtractionPlayer
+#set SoulExtractionPlayer
+#flags spell area duration
+#mods
+#skillEnd
+
+#skill TransiencePlayer
+#set TransiencePlayer
+#flags aura
+#mods
+#skillEnd
+
+#skill DarkPactPlayer
+#set DarkPactPlayer
+#flags spell area minion
+#mods
+#skillEnd
+
+#skill AbyssalPactPlayer
+#set AbyssalPactPlayer
+#flags spell area minion
+#mods
+#skillEnd
+
+#skill CommandSkeletalReaversPlayer
+#set CommandSkeletalReaversPlayer
+#mods
+#skillEnd
+
+#skill CommandSkeletalBrutesPlayer
+#set CommandSkeletalBrutesPlayer
+#mods
+#skillEnd
+
+#skill CommandSkeletalSniperPlayer
+#set CommandSkeletalSniperPlayer
+#mods
+#skillEnd
+
+#skill CommandSkeletalFrostMagePlayer
+#set CommandSkeletalFrostMagePlayer
+#mods
+#skillEnd
+
+#skill CommandSkeletalStormMagePlayer
+#set CommandSkeletalStormMagePlayer
+#mods
+#skillEnd
+
+#skill CommandSkeletalArsonistPlayer
+#set CommandSkeletalArsonistPlayer
+#mods
+#skillEnd
+
+#skill CrushingEarthPlayer
+#set CrushingEarthPlayer
+#flags spell area duration channelRelease
+#mods
+#skillEnd
+
+#skill FungalTerrainPlayer
+#set FungalTerrainPlayer
+#flags spell duration
+#mods
+#set FungalTerrainMushroomPlayer
+#flags spell area duration
+#mods
+#skillEnd
+
+#skill ViperStrikePlayer
+#set ViperStrikePlayer
+#flags attack melee area
+#mods
+#skillEnd
+
+#skill TriggeredViperStrikeNovaPlayer
+#set TriggeredViperStrikeNovaPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill DarkTempestPlayer
+#set DarkTempestPlayer
+#flags
+#mods
+#set DarkTempestChilledGroundPlayer
+#flags spell
+#mods
+#set DarkTempestGroundExplosionPlayer
+#flags spell hit
+#mods
+#skillEnd
+
+#skill EternalManaTempestPlayer
+#set EternalManaTempestPlayer
+#flags
+#mods
+#skillEnd
+
+#skill MetaCastOnShockPlayer
+#set MetaCastOnShockPlayer
+#mods
+#skillEnd
+
+#skill SupportMetaCastOnShockPlayer
+#set SupportMetaCastOnShockPlayer
+#mods
+#skillEnd
+
+#skill MetaCastOnFreezePlayer
+#set MetaCastOnFreezePlayer
+#mods
+#skillEnd
+
+#skill SupportMetaCastOnFreezePlayer
+#set SupportMetaCastOnFreezePlayer
+#mods
+#skillEnd
+
+#skill MetaCastOnIgnitePlayer
+#set MetaCastOnIgnitePlayer
+#mods
+#skillEnd
+
+#skill SupportMetaCastOnIgnitePlayer
+#set SupportMetaCastOnIgnitePlayer
+#mods
+#skillEnd
+
+#skill MetaCastOnDeathPlayer
+#set MetaCastOnDeathPlayer
+#mods
+#skillEnd
+
+#skill SupportMetaCastOnDeathPlayer
+#set SupportMetaCastOnDeathPlayer
+#mods
+#skillEnd
+
+#skill MetaCastWhenStunnedPlayer
+#set MetaCastWhenStunnedPlayer
+#mods
+#skillEnd
+
+#skill SupportMetaCastWhenStunnedPlayer
+#set SupportMetaCastWhenStunnedPlayer
+#mods
+#skillEnd
+
+#skill MetaCastWhileChannellingPlayer
+#set MetaCastWhileChannellingPlayer
+#mods
+#skillEnd
+
+#skill SupportMetaCastWhileChannellingPlayer
+#set SupportMetaCastWhileChannellingPlayer
+#mods
+#skillEnd
+
+#skill BindSpectrePlayer
+#set BindSpectrePlayer
+#flags minion
+#mods
+#skillEnd
+
+#skill GeyserPlayer
+#set GeyserPlayer
+#flags spell area duration
+statMap = {
+	["solar_orb_base_pulse_frequency_ms"] = {
+		skill("hitTimeOverride", nil),
+		div = 1000,
+	},
+},
+#mods
+#skillEnd
+
+#skill ShardOfWinterPlayer
+#set ShardOfWinterPlayer
+#flags spell projectile area duration
+#mods
+#skillEnd
+
+#skill ShardOfWinterFragmentsPlayer
+#set ShardOfWinterIceFragmentsPlayer
+#flags spell projectile area
+#mods
+#skillEnd
+
+#skill ArohonguiBloodMoonPlayer
+#set ArohonguiBloodMoonPlayer
+#flags spell projectile area duration
+#mods
+#skillEnd
+
+#skill ArohonguiBloodMoonFragmentsPlayer
+#set ArohonguiBloodMoonIceFragmentsPlayer
+#flags spell projectile area
+#mods
+#skillEnd
+
+#skill FlameEffigyPlayer
+#set FlameEffigyPlayer
+#flags duration totem
+#mods
+#skillEnd
+
+#skill FlameEffigyProjectilePlayer
+#set FlameEffigyProjectilePlayer
+#flags spell projectile area totem
+#mods
+#skillEnd
+
+#skill HydraPlayer
+#set HydraPlayer
+#mods
+#skillEnd
+
+#skill SupportHydraPlayer
+#set SupportHydraPlayer
+#mods
+#skillEnd
+
+#skill AbyssalLivingBomb
+#set AbyssalLivingBomb
+#flags spell area duration
+#mods
+#skillEnd
+
+#skill ShadowAssaultPlayer
+#set ShadowAssaultPlayer
+#flags attack melee area duration
+#mods
+#skillEnd
+
+#skill ShadowAssaultShadeStabPlayer
+#set ShadowAssaultShadeStabPlayer
+#flags attack melee area
+#mods
+#skillEnd
+
+#skill GraveCommandPlayer
+#set GraveCommandPlayer
+#flags duration minion
+#mods
+#skillEnd
+
+#skill ShroudPlayer
+#set ShroudPlayer
+#flags attack melee area duration
+#mods
+#skillEnd
+
+#skill PoisonTrapThrowPlayer
+#set PoisonTrapThrowPlayer
+#flags
+#mods
+#skillEnd
+
+#skill PoisonTrapPlayer
+#set PoisonTrapPlayer
+#flags attack area duration
+#mods
+#set PoisonTrapGasExplosionPlayer
+#flags attack area duration
+#mods
+#skillEnd
+
+#skill FireTrapThrowPlayer
+#set FireTrapThrowPlayer
+#flags
+#mods
+#skillEnd
+
+#skill FireTrapPlayer
+#set FireTrapPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill ConcussiveTrapThrowPlayer
+#set ConcussiveTrapThrowPlayer
+#flags duration
+#mods
+#skillEnd
+
+#skill ConcussiveTrapPlayer
+#set ConcussiveTrapPlayer
+#flags attack area duration
+#mods
+#set ConcussiveTrapFrozenExplosionPlayer
+#flags attack area duration
+#mods
+#set ConcussiveTrapFireExplosionPlayer
+#flags attack area duration
+#mods
+#skillEnd
+
+#skill FreezingTrapThrowPlayer
+#set FreezingTrapThrowPlayer
+#flags
+#mods
+#skillEnd
+
+#skill FreezingTrapPlayer
+#set FreezingTrapPlayer
+#flags attack area
+#mods
+#set FreezingTrapSecondaryPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill IceFragmentsFreezingTrapPlayer
+#set IceFragmentsFreezingTrapPlayer
+#flags attack projectile area
+#mods
+#skillEnd
+
+#skill ElectrocutionTrapThrowPlayer
+#set ElectrocutionTrapThrowPlayer
+#flags
+#mods
+#skillEnd
+
+#skill ElectrocutionTrapPlayer
+#set ElectrocutionTrapPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill DetonatePlayer
+#set DetonatePlayer
+#mods
+#skillEnd
+
+#skill EtherealKnivesPlayer
+#set EtherealKnivesPlayer
+#flags attack projectile
+#mods
+#set EtherealKnivesStealthPlayer
+#flags attack projectile
+#mods
+#skillEnd
+
+#skill PestilentVolleyPlayer
+#set PestilentVolleyPlayer
+#flags attack projectile duration
+#mods
+#set PestilentVolleyGasDegenPlayer
+#flags attack projectile area duration
+#mods
+#set PestilentVolleyGasExplosionPlayer
+#flags attack projectile area duration
+#mods
+#skillEnd
+
+#skill BladeOfNightPlayer
+#set BladeOfNightPlayer
+#flags attack melee area
+#mods
+#set BladeOfNightStealthPlayer
+#flags attack melee area
+#mods
+#skillEnd
+
+#skill EngulfedInDarknessPlayer
+#set EngulfedInDarknessPlayer
+#flags attack area duration
+#mods
+#skillEnd
+
+#skill ShadowExtractionPlayer
+#set ShadowExtractionPlayer
+#flags attack melee area duration
+#mods
+#skillEnd
+
+#skill ShadowExtractionBackstabPlayer
+#set ShadowExtractionBackstabPlayer
+#flags attack melee
+#mods
+#skillEnd
+
+#skill WhirlingBladesPlayer
+#set WhirlingBladesPlayer
+#flags attack projectile
+#mods
+#skillEnd
+
+#skill NullTrapThrowPlayer
+#set NullTrapThrowPlayer
+#flags
+#mods
+#skillEnd
+
+#skill NullTrapPlayer
+#set NullTrapPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill ClusterTrapThrowPlayer
+#set ClusterTrapThrowPlayer
+#flags
+#mods
+#skillEnd
+
+#skill ClusterTrapPlayer
+#set ClusterTrapPlayer
+#flags attack area
+#mods
+#set ClusterTrapBombletPlayer
+#flags attack projectile area
+#mods
+#skillEnd
+
+#skill WhispersOfTheDamnedPlayer
+#set WhispersOfTheDamnedPlayer
+#flags duration warcry
+#mods
+#skillEnd
+
+#skill ContingencyPlanPlayer
+#set ContingencyPlanPlayer
+#flags duration buff
+#mods
+#skillEnd
+
+#skill BladeVortexPlayer
+#set BladeVortexPlayer
+#flags attack area duration
+#mods
+#set BladeVortexStormPlayer
+#flags attack area duration
+#mods
+#set BladeVortexDisplayOnlyDoNotEdit
+#flags attack area duration
+#mods
+#skillEnd
+
+#skill VipersBitePlayer
+#set VipersBitePlayer
+#flags attack melee area
+#mods
+#set VipersBiteSerpentPlayer
+#flags attack melee area
+#mods
+#skillEnd
+
+#skill CobraLashPlayer
+#set CobraLashPlayer
+#flags attack projectile
+#mods
+#skillEnd
+
+#skill ScrapCollectorPlayer
+#set ScrapCollectorPlayer
+#mods
+#skillEnd
+
+#skill GrimBargainPlayer
+#set GrimBargainPlayer
+#mods
+#skillEnd
+
+#skill CloakOfDarknessPlayer
+#set CloakOfDarknessPlayer
+#mods
+#skillEnd
+
+#skill EclipsePlayer
+#set EclipsePlayer
+#flags buff
+#mods
+#skillEnd
+
+#skill JaggedEdgePlayer
+#set JaggedEdgePlayer
+#flags duration hit
+#mods
+#skillEnd
+
+#skill NightmarePlayer
+#set NightmarePlayer
+#flags duration
+#mods
+#skillEnd
+
+#skill NightmareStrikePlayer
+#set NightmareStrikePlayer
+#flags attack melee area
+#mods
+#skillEnd
+
+#skill DuplicityPlayer
+#set DuplicityPlayer
+#flags attack melee area duration
+statMap = {
+	["base_maximum_active_block_distance_for_projectiles"] = {
+		skill("parryRangeProj", nil),
+		div = 10,
+	},
+	["base_maximum_active_block_distance_for_non_projectiles"] = {
+		skill("parryRangeNonProj", nil),
+		div = 10,
+	},
+},
+#mods
+#skillEnd
+
+#skill DeadRingerPlayer
+#set DeadRingerPlayer
+#flags spell duration
+#mods
+#skillEnd
+
+#skill SupportDeadRingerPlayer
+#set SupportDeadRingerPlayer
+#mods
+#skillEnd
+
+#skill WeaverTrapThrowPlayer
+#set WeaverTrapThrowPlayer
+#flags
+#mods
+#skillEnd
+
+#skill SupportWeaverTrapPlayer
+#set SupportWeaverTrapPlayer
+#mods
+#skillEnd
+
+#skill SpiritsOfSoleraiPlayer
+#set SpiritsOfSoleraiPlayer
+#flags duration
+#mods
+#skillEnd
+
+#skill SpiritsOfSoleraiSpell
+#set SpiritsOfSoleraiSpell
+#flags spell area duration
+#mods
+#skillEnd
+
 end

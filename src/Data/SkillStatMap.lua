@@ -2592,6 +2592,9 @@ return function(mod, flag, skill)
 	flag("Condition:BallistaSkill"),
 },
 -- Minion
+["damage_+%_final_per_skill_socketed_into_minion_gem"] = {
+	skill("demonMagusDamagePerSocketedSkill", nil),
+},
 ["minion_damage_+%"] = {
 	mod("MinionModifier", "LIST", { mod = mod("Damage", "INC", nil) }),
 },

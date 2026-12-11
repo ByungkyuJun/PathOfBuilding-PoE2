@@ -671,27 +671,15 @@ statMap = {
 #mods
 #skillEnd
 
-#skill TriggeredSparkEmpowerPlayer
-#hideFromSideBar
-#set TriggeredSparkEmpowerPlayer
-#flags
-#mods
-#skillEnd
 
 #skill TriggeredEmpoweredSparkPlayer
 #set TriggeredEmpoweredSparkPlayer
-#flags hit projectile duration
-#mods
-#set TriggeredEmpoweredSparkColdInfusedPlayer
 #flags hit projectile duration
 #mods
 #skillEnd
 
 #skill TriggeredEmpoweredSparkPlayerTwo
 #set TriggeredEmpoweredSparkPlayerTwo
-#flags hit projectile duration
-#mods
-#set TriggeredEmpoweredSparkColdInfusedPlayerTwo
 #flags hit projectile duration
 #mods
 #skillEnd
@@ -1108,19 +1096,6 @@ statMap = {
 #skillEnd
 
 #minionList LivingLightning
-#skill TriggeredLivingLightningPlayer
-#set TriggeredLivingLightningPlayer
-#flags minion
-statMap = {
-	["living_lightning_maximum_number_of_attacks"] = {
-	mod("MinionModifier", "LIST", { mod = mod("RepeatCount", "BASE", nil), }),
-	},
-	["living_lightning_beam_attack_time_ms"] = {
-		mod("MinionModifier", "LIST", { mod = mod("Multiplier:LivingLightningAttackTime", "BASE", nil) }),
-	},
-},
-#mods
-#skillEnd
 
 #skill SupportLivingLightningPlayerTwo
 #set SupportLivingLightningPlayerTwo
@@ -1128,27 +1103,6 @@ statMap = {
 #skillEnd
 
 #minionList LivingLightning
-#skill TriggeredLivingLightningPlayerTwo
-#set TriggeredLivingLightningPlayerTwo
-#flags minion
-statMap = {
-	["minion_1%_damage_+%_per_X_player_strength"] = {
-		mod("MinionModifier", "LIST", { mod = mod("Damage", "INC", nil, 0, 0, { type = "PerStat", stat = "Str", actor = "parent", div = 5 }) }),
-		div = 5,
-	},
-	["active_skill_minion_1%_attack_speed_+%_per_X_player_dexterity"] = {
-		mod("MinionModifier", "LIST", { mod = mod("Speed", "INC", nil, ModFlag.Attack, 0, { type = "PerStat", stat = "Dex", actor = "parent", div = 10 }) }),
-		div = 10,
-	},
-	["living_lightning_maximum_number_of_attacks"] = {
-	mod("MinionModifier", "LIST", { mod = mod("RepeatCount", "BASE", nil), }),
-	},
-	["living_lightning_beam_attack_time_ms"] = {
-		mod("MinionModifier", "LIST", { mod = mod("Multiplier:LivingLightningAttackTime", "BASE", nil) }),
-	},
-},
-#mods
-#skillEnd
 
 #skill SupportLoyaltyPlayer
 #set SupportLoyaltyPlayer
@@ -1614,4 +1568,411 @@ statMap = {
 #set SupportZenithPlayerTwo
 #mods
 #skillEnd
+
+#skill SupportFrozenVortexPlayer
+#set SupportFrozenVortexPlayer
+#mods
+#skillEnd
+
+#skill SupportEnergyBarrierPlayer
+#set SupportEnergyBarrierPlayer
+#mods
+#skillEnd
+
+#skill TriggeredManaFlareAttackPlayer
+#set TriggeredManaFlareAttackPlayer
+#flags attack area nonWeaponAttack
+statMap = {
+	["support_mana_flare_%_of_current_mana_consumed"] = {
+		mod("FireMin", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		mod("FireMax", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		div = 100,
+	},
+},
+#mods
+#skillEnd
+
+#skill SupportManaFlareTwoPlayer
+#set SupportManaFlareTwoPlayer
+#mods
+#skillEnd
+
+#skill TriggeredManaFlareTwoPlayer
+#set TriggeredManaFlareTwoPlayer
+#flags spell area
+statMap = {
+	["support_mana_flare_%_of_current_mana_consumed"] = {
+		mod("FireMin", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		mod("FireMax", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		div = 100,
+	},
+},
+#mods
+#skillEnd
+
+#skill TriggeredManaFlareTwoAttackPlayer
+#set TriggeredManaFlareTwoAttackPlayer
+#flags attack area nonWeaponAttack
+statMap = {
+	["support_mana_flare_%_of_current_mana_consumed"] = {
+		mod("FireMin", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		mod("FireMax", "BASE", nil, 0, 0, { type = "PercentStat", stat = "Mana", percentVar = "CurrentManaPercentage" }),
+		div = 100,
+	},
+},
+#mods
+#skillEnd
+
+#skill SupportWastingHexPlayer
+#set SupportWastingHexPlayer
+#mods
+#skillEnd
+
+#skill TriggeredWastingHexPlayer
+#set TriggeredWastingHexPlayer
+#flags spell duration
+#mods
+#skillEnd
+
+#skill SupportHinderPlayer
+#set SupportHinderPlayer
+#mods
+#skillEnd
+
+#skill SupportSoulbreakerPlayer
+#set SupportSoulbreakerPlayer
+#mods
+#skillEnd
+
+#skill TriggeredSoulbreakerPlayer
+#set TriggeredSoulbreakerPlayer
+#flags
+#mods
+#skillEnd
+
+#skill SupportPotentialPlayer
+#set SupportPotentialPlayer
+#mods
+#skillEnd
+
+#skill SupportNadirPlayer
+#set SupportNadirPlayer
+#mods
+#skillEnd
+
+#skill SupportCrazedMinionsTwoPlayer
+#set SupportCrazedMinionsTwoPlayer
+#mods
+#skillEnd
+
+#skill SupportHoarfrostPlayer
+#set SupportHoarfrostPlayer
+#mods
+#skillEnd
+
+#skill SupportUnbendingPlayer
+#set SupportUnbendingPlayer
+#mods
+#skillEnd
+
+#skill SupportRimePlayer
+#set SupportRimePlayer
+#mods
+#skillEnd
+
+#skill SupportVolatilePowerPlayer
+#set SupportVolatilePowerPlayer
+#mods
+#skillEnd
+
+#skill SupportColdInhibitionPlayer
+#set SupportColdInhibitionPlayer
+#mods
+#skillEnd
+
+#skill SupportInfusionInhibitionPlayer
+#set SupportInfusionInhibitionPlayer
+#mods
+#skillEnd
+
+#skill TriggeredStaticShocksAttackPlayer
+#set TriggeredStaticShocksAttackPlayer
+#flags attack duration nonWeaponAttack
+#mods
+#skillEnd
+
+#skill SupportGroundingRodPlayer
+#set SupportGroundingRodPlayer
+#mods
+#skillEnd
+
+#skill TriggeredLightningBurstPlayer
+#set TriggeredLightningBurstPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill TriggeredLivingLightningAttackPlayer
+#set TriggeredLivingLightningAttackPlayer
+#flags duration
+#mods
+#skillEnd
+
+#skill LivingLightningZapAttack
+#set LivingLightningZapAttack
+#flags attack melee
+#mods
+#skillEnd
+
+#skill TriggeredLivingLightningSpellPlayer
+#set TriggeredLivingLightningSpellPlayer
+#flags duration
+#mods
+#skillEnd
+
+#skill LivingLightningZapSpell
+#set LivingLightningZapSpell
+#flags spell
+#mods
+#skillEnd
+
+#skill TriggeredLivingLightningAttackPlayerTwo
+#set TriggeredLivingLightningAttackPlayerTwo
+#flags duration
+#mods
+#skillEnd
+
+#skill LivingLightningZapAttackTwo
+#set LivingLightningZapAttackTwo
+#flags attack melee
+#mods
+#skillEnd
+
+#skill TriggeredLivingLightningSpellPlayerTwo
+#set TriggeredLivingLightningSpellPlayerTwo
+#flags duration
+#mods
+#skillEnd
+
+#skill LivingLightningZapSpellTwo
+#set LivingLightningZapSpellTwo
+#flags spell
+#mods
+#skillEnd
+
+#skill TriggeredShockingRiftAttackPlayer
+#set TriggeredShockingRiftAttackPlayer
+#flags attack nonWeaponAttack
+#mods
+#set TriggeredShockingRiftFinalPulseAttackPlayer
+#flags attack nonWeaponAttack
+#mods
+#skillEnd
+
+#skill SupportAtzirisCallPlayer
+#set SupportAtzirisCallPlayer
+#mods
+#skillEnd
+
+#skill TriggeredExplosiveGrowthAttackPlayer
+#set TriggeredExplosiveGrowthAttackPlayer
+#flags attack nonWeaponAttack
+#mods
+#skillEnd
+
+#skill TriggeredExplosiveGrowthAttackPlayerTwo
+#set TriggeredExplosiveGrowthAttackPlayerTwo
+#flags attack nonWeaponAttack
+#mods
+#skillEnd
+
+#skill TriggeredDeadlyCurrentAttackPlayer
+#set TriggeredDeadlyCurrentAttackPlayer
+#flags attack projectile nonWeaponAttack
+#mods
+#skillEnd
+
+#skill SupportEmpoweredSparksPlayerTwo
+#set SupportEmpoweredSparksPlayerTwo
+#mods
+#skillEnd
+
+#skill TriggeredCatalysingDischargeAttackPlayer
+#set TriggeredCatalysingDischargeAttackPlayer
+#flags attack area nonWeaponAttack
+#mods
+#set TriggeredCatalysingDischargeFireAttackPlayer
+#flags attack area nonWeaponAttack
+#mods
+#set TriggeredCatalysingDischargeLightningAttackPlayer
+#flags attack area nonWeaponAttack
+#mods
+#set TriggeredCatalysingDischargeColdAttackPlayer
+#flags attack area nonWeaponAttack
+#mods
+#skillEnd
+
+#skill SupportElementalPenetrationPlayer
+#set SupportElementalPenetrationPlayer
+#mods
+#skillEnd
+
+#skill SupportAdditionalRemnantPlayer
+#set SupportAdditionalRemnantPlayer
+#mods
+#skillEnd
+
+#skill SupportAdditionalRemnantTwoPlayer
+#set SupportAdditionalRemnantTwoPlayer
+#mods
+#skillEnd
+
+#skill SupportImpendingDoomTwoPlayer
+#set SupportImpendingDoomTwoPlayer
+#mods
+#skillEnd
+
+#skill DoomBlastPlayerTwo
+#set DoomBlastPlayerTwo
+#flags spell area
+#mods
+#skillEnd
+
+#skill SupportAtmosphericManaPlayer
+#set SupportAtmosphericManaPlayer
+#mods
+#skillEnd
+
+#skill SupportDecayPlayer
+#set SupportDecayPlayer
+#mods
+#skillEnd
+
+#skill SupportPinnedPlayer
+#set SupportPinnedPlayer
+#mods
+#skillEnd
+
+#skill SupportReprievePlayer
+#set SupportReprievePlayer
+#mods
+#skillEnd
+
+#skill TriggeredReprievePlayer
+#set TriggeredReprievePlayer
+#flags duration
+#mods
+#skillEnd
+
+#skill SupportGrowingStormsPlayer
+#set SupportGrowingStormsPlayer
+#mods
+#skillEnd
+
+#skill SupportPuppetMasterPlayer
+#set SupportPuppetMasterPlayer
+#mods
+#skillEnd
+
+#skill SupportPuppetMasterTwoPlayer
+#set SupportPuppetMasterTwoPlayer
+#mods
+#skillEnd
+
+#skill SupportLundarasGalePlayer
+#set SupportLundarasGalePlayer
+#mods
+#skillEnd
+
+#skill TriggeredLundarasGalePlayer
+#set TriggeredLundarasGalePlayer
+#flags spell projectile area duration
+#mods
+#skillEnd
+
+#skill SupportSplinteringIcePlayer
+#set SupportSplinteringIcePlayer
+#mods
+#skillEnd
+
+#skill TriggeredSupportSplinteringIceIceFragmentSpellPlayer
+#set TriggeredSupportSplinteringIceIceFragmentSpellPlayer
+#flags spell projectile area
+#mods
+#skillEnd
+
+#skill TriggeredSupportSplinteringIceIceFragmentAttackPlayer
+#set TriggeredSupportSplinteringIceIceFragmentAttackPlayer
+#flags attack projectile area
+#mods
+#skillEnd
+
+#skill SupportProlongedElectrocutionPlayer
+#set SupportProlongedElectrocutionPlayer
+#mods
+#skillEnd
+
+#skill SupportLunarBombardmentPlayer
+#set SupportLunarBombardmentPlayer
+#mods
+#skillEnd
+
+#skill TriggeredLunarBombardmentPlayer
+#set TriggeredLunarBombardmentPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportVolatileShadesPlayer
+#set SupportVolatileShadesPlayer
+#mods
+#skillEnd
+
+#skill TriggeredVolatileShadesExplosionPlayer
+#set TriggeredVolatileShadesExplosionPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportBeguilingShadesPlayer
+#set SupportBeguilingShadesPlayer
+#mods
+#skillEnd
+
+#skill SupportResilientShadesPlayer
+#set SupportResilientShadesPlayer
+#mods
+#skillEnd
+
+#skill SupportResilientShadesPlayerTwo
+#set SupportResilientShadesPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportSevirasMalicePlayer
+#set SupportSevirasMalicePlayer
+#mods
+#skillEnd
+
+#skill SupportBoneSpirePlayer
+#set SupportBoneSpirePlayer
+#mods
+#skillEnd
+
+#skill TriggeredBoneSpirePlayer
+#set TriggeredBoneSpirePlayer
+#flags spell area
+#mods
+#skillEnd
+
+#skill SupportCalculatedTrapsPlayer
+#set SupportCalculatedTrapsPlayer
+#mods
+#skillEnd
+
+#skill SupportSkitterbotsPlayer
+#set SupportSkitterbotsPlayer
+#mods
+#skillEnd
+
 end

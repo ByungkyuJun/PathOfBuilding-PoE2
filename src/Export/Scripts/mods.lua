@@ -12,7 +12,7 @@ local Domains = {
 	UniqueJewel = 22,
 	Veiled = 28,
 	-- not actually present on the table, but still referenced by mods
-	IncursionLimb = 37,
+	IncursionLimb = 39, -- 1.0: IncursionLimb mods moved from domain 37 to 39 (37 is now UltimatumMap*)
 }
 
 local GenTypes = {

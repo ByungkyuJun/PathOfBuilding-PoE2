@@ -631,9 +631,6 @@ statMap = {
 #set ToxicDomainPlayer
 #flags
 #mods
-#set ToxicDomainPustuleExplosion
-#flags attack area duration
-#mods
 #skillEnd
 
 #skill ToxicGrowthPlayer
@@ -785,4 +782,55 @@ statMap = {
 #flags attack area melee
 #mods
 #skillEnd
+
+#skill SerpentBearerPlayer
+#set SerpentBearerPlayer
+#mods
+#skillEnd
+
+#skill SerpentBearerNovaPlayer
+#set SerpentBearerNovaPlayer
+#flags area
+#mods
+#skillEnd
+
+#skill BonespearFieldPlayer
+#set BonespearFieldPlayer
+#flags duration
+#mods
+#set BonespearFieldHazardPlayer
+#flags attack melee area duration
+#mods
+#skillEnd
+
+#skill ElementalSiphonPlayer
+#set ElementalSiphonPlayer
+#flags attack melee area duration
+#mods
+#set ElementalSiphonColdPlayer
+#flags attack melee area duration
+#mods
+#set ElementalSiphonFirePlayer
+#flags attack melee area duration
+#mods
+#set ElementalSiphonLightningPlayer
+#flags attack melee area duration
+#mods
+#skillEnd
+
+#skill BlazingVortexPlayer
+#set BlazingVortexPlayer
+#flags attack projectile area
+#mods
+#set BlazingVortexNovaPlayer
+#flags attack projectile area
+#mods
+#skillEnd
+
+#skill ToxicDomainPustulePlayer
+#set ToxicDomainPustulePlayer
+#flags attack area duration
+#mods
+#skillEnd
+
 end

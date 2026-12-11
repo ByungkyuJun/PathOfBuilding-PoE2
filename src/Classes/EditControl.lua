@@ -533,7 +533,10 @@ function EditClass:OnKeyDown(key, doubleClick)
 			if self.pasteFilter then
 				text = self.pasteFilter(text)
 			end
-			text = text:gsub("[\128-\255]","?")
+			-- A Hangul-capable runtime (Korean launcher) can draw non-ASCII text, so keep it there
+			if not (main.unicode or _G.Localization) then
+				text = text:gsub("[\128-\255]","?")
+			end
 			if self.sel and self.sel ~= self.caret then
 				self:ReplaceSel(text)
 			else
@@ -611,6 +614,10 @@ function EditClass:OnKeyDown(key, doubleClick)
 			self:ReplaceSel("")
 		elseif self.caret > 1 then
 			local len = 1
+			-- remove a whole UTF-8 character, not just its last byte
+			while self.caret - len > 1 and self.buf:byte(self.caret - len) >= 0x80 and self.buf:byte(self.caret - len) < 0xC0 do
+				len = len + 1
+			end
 			if IsKeyDown("CTRL") then
 				while self.caret - len > 1 and self.buf:sub(self.caret - len, self.caret - len):match("%s") and not self.buf:sub(self.caret - len - 1, self.caret - len - 1):match("\n") do
 					len = len + 1
@@ -636,6 +643,10 @@ function EditClass:OnKeyDown(key, doubleClick)
 			self:ReplaceSel("")
 		elseif self.caret <= #self.buf then
 			local len = 1
+			-- remove a whole UTF-8 character, not just its first byte
+			while self.caret + len <= #self.buf and self.buf:byte(self.caret + len) >= 0x80 and self.buf:byte(self.caret + len) < 0xC0 do
+				len = len + 1
+			end
 			if IsKeyDown("CTRL") then
 				while self.caret + len <= #self.buf and self.buf:sub(self.caret + len - 1, self.caret + len - 1):match("%s") and not self.buf:sub(self.caret + len, self.caret + len):match("\n") do
 					len = len + 1

@@ -1,0 +1,61 @@
+-- measure.lua <tools> <out.tsv> <areaLevel> xml... : starter mapping metrics per build (headless PoB 1.0c)
+-- per main skill: boss DPS (Pinnacle config), damage per use, uses/s, hits to kill a normal monster of <areaLevel>
+-- (data.monsterLifeTable, no map mods), area radius, projectiles, chains, pierce, minion count, movement speed,
+-- life/ES/EHP/resists, buttons pressed while mapping (non-persistent active skills in enabled groups), condition grade (cond.lua).
+local B = dofile(arg[1] .. "/blib.lua"); B.init()
+local C = dofile("C:/workspace/PoB10-work/cand/core.lua")
+local E = dofile("C:/workspace/PoB10-work/cand/cond.lua")
+local OUT, AL = arg[2], tonumber(arg[3]) or 79
+local monLife = data.monsterLifeTable[AL]
+local f = io.open(OUT, "w")
+local H = { "file", "class", "asc", "skill", "bossDPS", "fullDPS", "perUse", "usesPerSec", "monLife", "hitsToKill", "aoeRadius", "proj", "chain", "pierce", "minions", "moveSpeed",
+	"life", "es", "ehp", "fire", "cold", "light", "chaos", "buttons", "pressed", "grade", "condScore", "unmapped", "why" }
+f:write(table.concat(H, "\t"), "\n")
+local function n(x, d) if x == nil then return "" end return string.format("%." .. (d or 0) .. "f", x) end
+local function unmapped(ge)
+	local t, c = {}, 0
+	for _, ss in ipairs(ge and ge.statSets or {}) do
+		for _, s in ipairs(ss.stats or {}) do if not ((ss.statMap and ss.statMap[s]) or (ge.statMap and ge.statMap[s]) or data.skillStatMap[s]) then t[s] = true end end
+	end
+	for s in pairs(t) do if not s:match("^display_") and not s:match("^is_") and not s:match("movement_speed_.*performing_action") then c = c + 1 end end
+	return c
+end
+for i = 4, #arg do
+	local path = arg[i]
+	local fh = io.open(path, "rb"); local x = fh:read("*a"); fh:close()
+	local ok, err = pcall(function() loadBuildFromXML(x, "m"); build.configTab.input.enemyIsBoss = "Pinnacle"; B.calc() end)
+	if not ok then f:write(path, "\tLOADERR ", tostring(err):gsub("[\t\n]", " "), "\n") else
+		local d, o, mo = C.metric()
+		local env = build.calcsTab.mainEnv
+		local ms = env.player.mainSkill
+		local isMinion = mo and (mo.CombinedDPS or 0) > (o.CombinedDPS or 0)
+		local src = isMinion and mo or o
+		local perUse = src.AverageHit or src.AverageDamage or 0
+		local speed = src.Speed or 0
+		if isMinion then perUse = (src.AverageHit or 0) * math.max(o.ActiveMinionLimit or 1, 1) end
+		local htk = perUse > 0 and math.ceil(monLife / perUse) or 0
+		-- buttons: enabled groups whose main active skill is not persistent/reserved (auras, buffs, minion summons stay up)
+		local pressed = {}
+		for _, sg in ipairs(build.skillsTab.socketGroupList) do
+			if sg.enabled ~= false then
+				for _, sk in ipairs(sg.displaySkillList or {}) do
+					local t = sk.skillTypes or sk.activeEffect.grantedEffect.skillTypes or {}
+					if not (t[SkillType.Persistent] or t[SkillType.HasReservation] or t[SkillType.Meta] and not t[SkillType.Triggerable]) and not sk.triggeredBy then
+						pressed[#pressed + 1] = sk.activeEffect.grantedEffect.name
+						break
+					end
+				end
+			end
+		end
+		local ev = E.evaluate({})
+		local res = function(k) return o[k .. "Resist"] end
+		local row = { path:match("[^/\\]+$"), build.spec.curClassName, build.spec.curAscendClassName, ms and ms.activeEffect.grantedEffect.name or "?",
+			n(d), n(o.FullDPS), n(perUse), n(speed, 2), n(monLife), n(htk), n(isMinion and mo.AreaOfEffectRadius or o.AreaOfEffectRadius), n(src.ProjectileCount), n(src.ChainMax), n(src.PierceCount),
+			n(o.ActiveMinionLimit), n(o.EffectiveMovementSpeedMod, 2), n(o.Life), n(o.EnergyShield), n(o.TotalEHP), n(res("Fire")), n(res("Cold")), n(res("Lightning")), n(res("Chaos")),
+			tostring(#pressed), table.concat(pressed, ","), tostring(ev.grade), n(ev.score), tostring(unmapped(ms and ms.activeEffect.grantedEffect)),
+			(table.concat(ev.why or {}, " ;; "):gsub("[\t\n]", " ")) }
+		f:write(table.concat(row, "\t"), "\n"); f:flush()
+		print(string.format("%s | %s | %s | boss %s perUse %s htk %s aoe %s buttons %d %s", row[1], row[3], row[4], row[5], row[7], row[10], row[11], #pressed, tostring(ev.grade)))
+	end
+end
+f:close()

@@ -68,7 +68,7 @@ League: Dawn of the Hunt
 UniqueLocalIncreasedPhysicalDamageReductionRatingPercent27
 UniqueStrength34
 UniqueStunThreshold18
-UniqueEnemiesInPresenceMonsterPower1
+UniqueEnemiesInPresenceMonsterPowerDoubled1
 ]],[[
 The Surrender
 {variant:1}Stone Tower Shield

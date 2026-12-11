@@ -291,14 +291,16 @@ directiveTable.base = function(state, args, out)
 			else
 				conversion[type] = conversion[type] * factor / 100
 			end
-			if conversion[type] ~= 0 then
-				out:write(type, 'Min = ', math.floor(weaponType.DamageMin * conversion[type]), ', ', type, 'Max = ', math.floor(weaponType.DamageMax * conversion[type]), ', ')
+			-- Converted base damage and hidden added damage of the same type are summed into one Min/Max pair.
+			-- Writing them separately produced duplicate keys (e.g. Runeforged Sturdy Crossbow: LightningMax = 230, LightningMax = 67),
+			-- and Lua keeps only the last one.
+			local convMin = conversion[type] ~= 0 and math.floor(weaponType.DamageMin * conversion[type]) or 0
+			local convMax = conversion[type] ~= 0 and math.floor(weaponType.DamageMax * conversion[type]) or 0
+			if conversion[type] ~= 0 or addedMin[type] ~= 0 then
+				out:write(type, 'Min = ', convMin + addedMin[type], ', ')
 			end
-			if addedMin[type] ~= 0 then
-				out:write(type, 'Min = ', addedMin[type], ', ')
-			end
-			if addedMax[type] ~= 0 then
-				out:write(type,'Max = ', addedMax[type], ', ')
+			if conversion[type] ~= 0 or addedMax[type] ~= 0 then
+				out:write(type, 'Max = ', convMax + addedMax[type], ', ')
 			end
 		end
 		out:write('CritChanceBase = ', weaponType.CritChance / 100, ', ')

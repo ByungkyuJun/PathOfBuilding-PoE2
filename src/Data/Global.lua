@@ -627,6 +627,53 @@ SkillType = {
 	SupportedByAbidingHex = 288,
 	SupportedByFrenziedRiposte = 289,
 	SupportedByCreepingChill = 290,
+	-- PoE2 1.0 (added from the 1.0 client ActiveSkillType table)
+	AppliesDecay = 291,
+	AppliesParried = 292,
+	Bone = 293,
+	CanGainGlory = 294,
+	CannotHaveCooldown = 295,
+	CannotHaveUsageCondition = 296,
+	ChannelSkillCanRequeue = 297,
+	ConsumesInfusion = 298,
+	CreatesGasCloud = 299,
+	CreatesPackCompanion = 300,
+	CreatesShades = 301,
+	DoesNotBreakStealth = 302,
+	Fragment = 303,
+	Hit = 304,
+	IceFragment = 305,
+	IsTempestBell = 306,
+	Merging = 307,
+	NotUsedByDuplicants = 308,
+	ReadiedSkill = 309,
+	ShieldSkill = 310,
+	Strike = 311,
+	SupportedByBrutusBrain = 312,
+	TriggeredByTrap = 313,
+	TriggersOtherSkill = 314,
+	AffectedByMinionDuration = 315,
+	AppliesCoating = 316,
+	AppliesWindBlades = 317,
+	BuriedBlade = 318,
+	ConsumesCoating = 319,
+	CreatesBuriedBlades = 320,
+	CreatesSandDisk = 321,
+	EntersReadiedStance = 322,
+	GrantsStealth = 323,
+	KillingBlowsSliceEnemies = 324,
+	OnlyGrantedFromOffhand = 325,
+	OverchannelSkill = 326,
+	ReadiedStance = 327,
+	RequiresBothHands = 328,
+	SupportedByArmourImplosion = 329,
+	SupportedByDeadRinger = 330,
+	SupportedByDemonMagus = 331,
+	SupportedByMeginordLineage = 332,
+	SupportedBySoleraisSpite = 333,
+	ThrowsTrap = 334,
+	TicksCooldownInStealth = 335,
+	UsedByDemonShade = 336,
 }
 
 -- build reverse lookup
@@ -634,6 +681,15 @@ SkillTypeName = {}
 for k, v in pairs(SkillType) do
   SkillTypeName[v] = k
 end
+-- PoE2 1.0 renamed these ActiveSkillType rows (measured across skills present in both data sets: Damage->Hit 141/141,
+-- MeleeSingleTarget->Strike 46/46, Triggers->TriggersOtherSkill 20/20). Old names are kept as aliases so existing code keeps working.
+SkillType.Damage = SkillType.Hit
+SkillType.MeleeSingleTarget = SkillType.Strike
+SkillType.Triggers = SkillType.TriggersOtherSkill
+-- RequiresShield / RequiresBuckler -> ShieldSkill: all 6 old shield-requiring skills carry ShieldSkill in 1.0; the 8 other
+-- ShieldSkill skills (Fortifying Cry, Shield Wave, Magma Barrier, Magma Spray, Shield Throw, Arcane Parry, Arcane Wave, Embrace The Fall) are shield skills by their text.
+SkillType.RequiresShield = SkillType.ShieldSkill
+SkillType.RequiresBuckler = SkillType.ShieldSkill
 
 GlobalCache = {
 	cachedData = { MAIN = {}, CALCS = {}, CALCULATOR = {}, CACHE = {}, },

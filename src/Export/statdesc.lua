@@ -1,4 +1,6 @@
 local nk = { }
+-- (1.0 headless-export) 이름표 번호형 설명 함수 — 범위 값이라 이름으로 풀 수 없음
+indexDescriptionFunctions = { headhunter_indexable_monster_mod_name = true, mages_legacy_index = true, specific_skill = true, passive_keystone_index = true, greater_affinity = true, medium_affinity = true, lesser_affinity = true, soul_entrapment_soul_name = true, ultimatum_wager_type_hash = true, affliction_reward_type = true, conquerors_reforge_currency_hash_index = true, display_indexable_support = true, tree_expansion_jewel_passive = true }
 
 local statDescriptor
 local statDescriptors = { }
@@ -370,7 +372,17 @@ function describeStats(stats)
 				elseif spec.k == "plus_two_hundred" then
 					val[spec.v].min = val[spec.v].min + 200
 					val[spec.v].max = val[spec.v].max + 200
+				elseif spec.k == "subtract_one" then
+					-- (1.0 headless-export) 값에서 1을 뺀다 (예: Summoning Circle 의 Reactivation Rune 수)
+					val[spec.v].min = val[spec.v].min - 1
+					val[spec.v].max = val[spec.v].max - 1
+				elseif spec.k == "add_one" then
+					val[spec.v].min = val[spec.v].min + 1
+					val[spec.v].max = val[spec.v].max + 1
 				elseif spec.k == "reminderstring" or spec.k == "canonical_line" or spec.k == "canonical_stat" then
+				elseif indexDescriptionFunctions[spec.k] then
+					-- (1.0 headless-export) 이름표의 번호를 가리키는 함수. mod 값이 범위(무작위 선택)라 하나의 이름으로 바꿀 수 없어 숫자로 둔다.
+					print("Index description function left as number: %s", spec.k)
 				elseif spec.k then
 					print("Unknown description function: %s", spec.k)
 				end

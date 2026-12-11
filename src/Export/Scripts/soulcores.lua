@@ -15,6 +15,10 @@ classMap = {
 	["All"] = { "weapon", "armour", "caster" },
 	["Quarterstaff or Spear"] = { "quarterstaff", "spear" },
 	["Crossbow Bow or Spear"] = { "crossbow", "bow", "spear" },
+	-- 1.0 categories; names must match ItemClass:GetSocketedAugmentTypes() (broad type or lower-cased base type)
+	["Martial Weapon Wand or Staff"] = { "weapon", "wand", "staff" },
+	["Sword"] = { "one hand sword", "two hand sword" },
+	["Trap"] = { "traptool" },
 }
 
 function table.containsId(table, element)

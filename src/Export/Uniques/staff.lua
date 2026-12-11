@@ -74,7 +74,7 @@ Taryn's Shiver
 Gelid Staff
 Variant: Pre 0.4.0
 Variant: Current
-{variant:1}UniqueColdDamageOnWeapon1
+{variant:1}(80-120)% increased Cold Damage
 {variant:2}UniqueSpellDamageOnWeapon10
 UniqueIncreasedCastSpeed5
 {variant:1}UniqueFreezeDamageIncrease1[100,100]
@@ -111,7 +111,7 @@ UniqueCausesBleeding1
 UniqueAttackerTakesDamage1
 ]],[[
 Collapsing Horizon
-Wyrm Quarterstaff
+Aeonic Quarterstaff
 Source: Drops from unique{Kosis, The Revelation}
 UniqueWeaponElementalDamage1
 UniqueLocalCriticalStrikeChance4

@@ -75,11 +75,6 @@ statMap = {
 #mods
 #skillEnd
 
-#skill ArmourExplosionPlayer Armour Explosion
-#set ArmourExplosion
-#flags attack area
-#mods
-#skillEnd
 
 #skill SupportArmsLengthPlayer
 #set SupportArmsLengthPlayer
@@ -120,7 +115,7 @@ skills["TriggeredBarbsPlayer"] = {
 	name = "Barbs I",
 	hidden = true,
 	description = "Deal your thorns damage.",
-	skillTypes = { [SkillType.Damage] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.AttackInPlace] = true },
+	skillTypes = { [SkillType.Hit] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.AttackInPlace] = true },
 	cannotBeSupported = true,
 	qualityStats = {},
 	levels = {
@@ -160,7 +155,7 @@ skills["TriggeredBarbsPlayerTwo"] = {
 	name = "Barbs II",
 	hidden = true,
 	description = "Deal your thorns damage.",
-	skillTypes = { [SkillType.Damage] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.AttackInPlace] = true },
+	skillTypes = { [SkillType.Hit] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.AttackInPlace] = true },
 	cannotBeSupported = true,
 	qualityStats = {},
 	levels = {
@@ -200,7 +195,7 @@ skills["TriggeredBarbsPlayerThree"] = {
 	name = "Barbs III",
 	hidden = true,
 	description = "Deal twice your thorns damage.",
-	skillTypes = { [SkillType.Damage] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.AttackInPlace] = true },
+	skillTypes = { [SkillType.Hit] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.AttackInPlace] = true },
 	cannotBeSupported = true,
 	qualityStats = {},
 	levels = {
@@ -1844,4 +1839,289 @@ statMap = {
 },
 #mods
 #skillEnd
+
+#skill UnbreakableSupportPlayer
+#set UnbreakableSupportPlayer
+#mods
+#skillEnd
+
+#skill ProlongedDurationSupportPlayerThree
+#set ProlongedDurationSupportPlayerThree
+statMap = {
+	["support_more_duration_skill_effect_duration_+%_final"] = {
+		mod("Duration", "MORE", nil),
+	},
+},
+#mods
+#skillEnd
+
+#skill SupportDeadlyIgnitesPlayerThree
+#set SupportDeadlyIgnitesPlayerThree
+statMap = {
+	["support_stronger_ignites_hit_damage_+%_final"] = {
+		mod("Damage", "MORE", nil, ModFlag.Hit),
+	},
+	["support_stronger_ignites_ignite_effect_+%_final"] = {
+		mod("AilmentMagnitude", "MORE", nil, 0, KeywordFlag.Ignite),
+	},
+},
+#mods
+#skillEnd
+
+#skill SupportDevastatePlayer
+#set SupportDevastatePlayer
+#mods
+#skillEnd
+
+#skill SupportCombustionPlayer
+#set SupportCombustionPlayer
+#mods
+#skillEnd
+
+#skill SupportEnduranceChargeOnArmourBreak
+#set SupportEnduranceChargeOnArmourBreak
+#mods
+#skillEnd
+
+#skill SupportEmpoweredDamagePlayer
+#set SupportEmpoweredDamagePlayer
+#mods
+#skillEnd
+
+#skill TriggeredArmourExplosionPlayer
+#set TriggeredArmourExplosionPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportArmourImplosionPlayer
+#set SupportArmourImplosionPlayer
+#mods
+#skillEnd
+
+#skill TriggeredArmourImplosionPlayer
+#set TriggeredArmourImplosionPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportDazingCryPlayer
+#set SupportDazingCryPlayer
+#mods
+#skillEnd
+
+#skill SupportRageFountainPlayer
+#set SupportRageFountainPlayer
+#mods
+#skillEnd
+
+#skill SupportAftershockChancePlayerThree
+#set SupportAftershockChancePlayerThree
+#mods
+#skillEnd
+
+#skill SupportTremorsPlayer
+#set SupportTremorsPlayer
+#mods
+#skillEnd
+
+#skill SupportRallyPlayer
+#set SupportRallyPlayer
+#mods
+#skillEnd
+
+#skill SupportUnyieldingPlayer
+#set SupportUnyieldingPlayer
+#mods
+#skillEnd
+
+#skill SupportDesperationPlayer
+#set SupportDesperationPlayer
+#mods
+#skillEnd
+
+#skill SupportAncestralCallPlayerThree
+#set SupportAncestralCallPlayerThree
+#mods
+#skillEnd
+
+#skill SupportUnsteadyTempoPlayer
+#set SupportUnsteadyTempoPlayer
+#mods
+#skillEnd
+
+#skill SupportGreatwoodPlayerTwo
+#set SupportGreatwoodPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportUnabatingPlayer
+#set SupportUnabatingPlayer
+#mods
+#skillEnd
+
+#skill SupportFirstBloodPlayer
+#set SupportFirstBloodPlayer
+#mods
+#skillEnd
+
+#skill SupportSeeRedPlayer
+#set SupportSeeRedPlayer
+#mods
+#skillEnd
+
+#skill SupportFireInhibitionPlayer
+#set SupportFireInhibitionPlayer
+#mods
+#skillEnd
+
+#skill TriggeredFanTheFlamesSpellPlayer
+#set TriggeredFanTheFlamesSpellPlayer
+#flags spell area
+#mods
+#skillEnd
+
+#skill TriggeredFanTheFlamesSpellPlayerTwo
+#set TriggeredFanTheFlamesSpellPlayerTwo
+#flags spell area
+#mods
+#skillEnd
+
+#skill SupportMeginordsPridePlayer
+#set SupportMeginordsPridePlayer
+#mods
+#skillEnd
+
+#skill SupportOverpoweringFuryPlayer
+#set SupportOverpoweringFuryPlayer
+#mods
+#skillEnd
+
+#skill SupportOpenWoundPlayer
+#set SupportOpenWoundPlayer
+#mods
+#skillEnd
+
+#skill SupportOpenWoundPlayerTwo
+#set SupportOpenWoundPlayerTwo
+#mods
+#skillEnd
+
+#skill SupportErodingSandsPlayer
+#set SupportErodingSandsPlayer
+#mods
+#skillEnd
+
+#skill SupportAncestralAdvantagePlayer
+#set SupportAncestralAdvantagePlayer
+#mods
+#skillEnd
+
+#skill SupportDefensiveStancePlayer
+#set SupportDefensiveStancePlayer
+#mods
+#skillEnd
+
+#skill SupportGloryOnKillPlayer
+#set SupportGloryOnKillPlayer
+#mods
+#skillEnd
+
+#skill SupportBloodRagePlayer
+#set SupportBloodRagePlayer
+#mods
+#skillEnd
+
+#skill SupportGougePlayer
+#set SupportGougePlayer
+#mods
+#skillEnd
+
+#skill TriggeredSupportGougePlayer
+#set TriggeredSupportGougePlayer
+#flags attack projectile area
+#mods
+#skillEnd
+
+#skill SupportJaggedGroundThreePlayer
+#set SupportJaggedGroundThreePlayer
+#mods
+#skillEnd
+
+#skill SupportEscalatingTotemsPlayer
+#set SupportEscalatingTotemsPlayer
+#mods
+#skillEnd
+
+#skill SupportNgamahusFirePlayer
+#set SupportNgamahusFirePlayer
+#mods
+#skillEnd
+
+#skill SupportAncestralInfernoPlayer
+#set SupportAncestralInfernoPlayer
+#mods
+#skillEnd
+
+#skill SupportBloodNovaPlayer
+#set SupportGemBloodNovaPlayer
+#mods
+#skillEnd
+
+#skill TriggeredBloodNovaPlayer
+#set TriggeredBloodNovaPlayer
+#flags attack area duration nonWeaponAttack
+#mods
+#set TriggeredBloodNovaGroundPlayer
+#flags attack area duration nonWeaponAttack
+#mods
+#skillEnd
+
+#skill SupportBreakingPinPlayer
+#set SupportBreakingPinPlayer
+#mods
+#skillEnd
+
+#skill SupportFontofAngerPlayer
+#set SupportFontofAngerPlayer
+#mods
+#skillEnd
+
+#skill SupportInfernalEmpowermentPlayer
+#set SupportInfernalEmpowermentPlayer
+#mods
+#skillEnd
+
+#skill TriggeredInfernalEmpowermentExplosionPlayer
+#set TriggeredInfernalEmpowermentExplosionPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportPlannedFusePlayer
+#set SupportPlannedFusePlayer
+#mods
+#skillEnd
+
+#skill SupportSevirasWrathPlayer
+#set SupportSevirasWrathPlayer
+#mods
+#skillEnd
+
+#skill TriggeredSevirasWrathBeamPlayer
+#set TriggeredSevirasWrathBeamPlayer
+#flags attack area
+#mods
+#skillEnd
+
+#skill SupportStunforgedPlayer
+#set SupportStunforgedPlayer
+#mods
+#skillEnd
+
+#skill SupportDeathsFuryPlayer
+#set SupportDeathsFuryPlayer
+#mods
+#skillEnd
+
 end

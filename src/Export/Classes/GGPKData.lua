@@ -411,7 +411,7 @@ function GGPKClass:GetNeededFiles()
 		"Metadata/Items/Weapons/OneHandWeapons/Daggers/AbstractDagger.it",
 		"Metadata/Items/Weapons/OneHandWeapons/Claws/AbstractClaw.it",
 		"Metadata/Items/Wands/AbstractWand.it",
-		"Metadata/Items/TrapTools/AbstractTrapTool.it",
+		"Metadata/Items/Weapons/TwoHandWeapons/TwoHandTraps/AbstractTrapTool.it",
 		"Metadata/Items/Staves/AbstractStaff.it",
 		"Metadata/Items/SoulCores/AbstractSoulCore.it",
 		"Metadata/Items/Sceptres/AbstractSceptre.it",
