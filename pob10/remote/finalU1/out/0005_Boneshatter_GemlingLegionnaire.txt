@@ -1,0 +1,384 @@
+BUILD	0005_Boneshatter_GemlingLegionnaire	Mercenary/Gemling Legionnaire	lv 100	tree 1_0 -> 1_0	main Boneshatter	metric FullDPS
+NORM	off: presetBossSkills=None	count->1: 
+ORIG	nodes 0+8 ws 0/0/0 (main = nodes - ws = 0) notables 0	M 1463905 | life 3166 es 304 mana 668 ehp 20673 | res 82/82/82/54 | str 153/144 dex 87/0 int 83/41 | spirit 100/100 | armour 10811 eva 544
+JEWELPOOL	4 (socketed 0, item list 4)	Prism of Belief, Diamond; Gear Gen, Emerald; Gear Gen, Emerald; Gear Gen, Emerald
+TARGETS	ehp 30000 (minehp 30000, ehprel 0.70 x orig 20673)	res 75/75/75 (minres 75, capped at orig)	spirit free >= 0
+EMPTY	asc kept 8	main 0	M 1463905 | life 3166 es 304 mana 668 ehp 20673 | res 82/82/82/54 | str 153/144 dex 87/0 int 83/41 | spirit 100/100 | armour 10811 eva 544
+BUDGET	main 123	ws 24/24/0
+PLAN	main skill weapon set 1	joint true	search cap 147
+DPS1 +10 (10/66) Heavy Weaponry [Notable] -> M 1758560 ehp 21213 D 2.929 t=3s | cost 10 delta 10 leak 0 cands 43/43 full
+DPS1 +6 (16/66) Blade Flurry [Notable] -> M 2083389 ehp 21288 D 2.904 t=5s | cost 6 delta 6 leak 0 cands 136/136
+DPS1 +1 (17/66) Dual Wielding Accuracy [Normal] -> M 2151855 ehp 21288 D 2.904 t=6s | cost 1 delta 1 leak 0 cands 170/187
+DPS1 +6 (23/66) Crimson Assault [Keystone] -> M 2506796 ehp 21677 D 2.774 t=8s | cost 6 delta 6 leak 0 cands 31/186
+DPS1 +4 (27/66) Perfectly Placed Knife [Notable] -> M 2946939 ehp 21677 D 2.774 t=9s | cost 4 delta 4 leak 0 cands 246/316
+DPS1 +3 (30/66) Prolonged Assault [Notable] -> M 3246802 ehp 21677 D 2.774 t=11s | cost 3 delta 3 leak 0 cands 314/314 full
+DPS1 +2 (32/66) Critical Hit Damage [Normal] -> M 3464069 ehp 21677 D 2.774 t=11s | cost 2 delta 2 leak 0 cands 30/311
+DPS1 +1 (33/66) Critical Bleeding Damage [Normal] -> M 3574311 ehp 21677 D 2.774 t=12s | cost 1 delta 1 leak 0 cands 31/309
+DPS1 +1 (34/66) Critical Bleeding Damage [Normal] -> M 3684554 ehp 21677 D 2.774 t=12s | cost 1 delta 1 leak 0 cands 30/308
+DPS1 +10 (44/66) Giantslayer [Notable] -> M 4446115 ehp 22141 D 2.620 t=16s | cost 10 delta 10 leak 0 cands 30/307
+DPS1 +1 (45/66) Attack Damage [Normal] -> M 4620242 ehp 22141 D 2.620 t=18s | cost 1 delta 1 leak 0 cands 447/447 full
+DPS1 +1 (46/66) Critical Hit Damage [Normal] -> M 4769737 ehp 22141 D 2.620 t=18s | cost 1 delta 1 leak 0 cands 32/444
+DPS1 +1 (47/66) Physical Damage [Normal] -> M 4904555 ehp 22141 D 2.620 t=19s | cost 1 delta 1 leak 0 cands 34/444
+DPS1 +2 (49/66) Physical Damage [Normal] -> M 5174181 ehp 22141 D 2.620 t=19s | cost 2 delta 2 leak 0 cands 35/444
+DPS1 +4 (53/66) Swift Flight [Notable] -> M 5668505 ehp 22141 D 2.620 t=19s | cost 4 delta 4 leak 0 cands 35/443
+DPS1 +3 (56/66) Passthrough Rounds [Notable] -> M 6028012 ehp 22141 D 2.620 t=21s | cost 3 delta 3 leak 0 cands 437/437 full
+DPS1 +2 (58/66) Cull the Hordes [Notable] -> M 6281024 ehp 22141 D 2.620 t=22s | cost 2 delta 2 leak 0 cands 32/434
+DPS1 +4 (62/66) Deterioration [Notable] -> M 6753506 ehp 22141 D 2.620 t=22s | cost 4 delta 4 leak 0 cands 30/360
+DPS1 +2 (64/66) One Handed Damage [Normal] -> M 7005230 ehp 22141 D 2.620 t=23s | cost 2 delta 2 leak 0 cands 30/226
+DPS1 +1 (65/66) One Handed Damage [Normal] -> M 7131089 ehp 22141 D 2.620 t=23s | cost 1 delta 1 leak 0 cands 34/160
+DPS1 +1 (66/66) Attack Speed [Normal] -> M 7231517 ehp 22141 D 2.620 t=24s | cost 1 delta 1 leak 0 cands 61/61 full
+DPS1 done used 66/66 evals 2268 t=24s
+  jalt-dps +3 (3/4) Versatile Arms [Notable] -> M 7610149 ehp 22292 D 2.569 t=64s | cost 3 delta 3 leak 0 cands 226/226 full
+  jalt-dps +1 (4/4) Dual Wielding Speed [Normal] -> M 7708487 ehp 22292 D 2.569 t=64s | cost 1 delta 1 leak 0 cands 31/60
+  jalt-dps done used 4/4 evals 257 t=64s
+  jalt-fix +3 (3/4) Saqawal's Talon [Notable] -> M 7231517 ehp 23980 D 2.007 t=67s | cost 3 delta 3 leak 0 cands 226/226 full
+  jalt-fix +1 (4/4) Saqawal's Hide [Notable] -> M 7231517 ehp 24957 D 1.681 t=67s | cost 1 delta 1 leak 0 cands 62/62 full
+  jalt-fix done used 4/4 evals 288 t=67s
+JEWEL alt Prism of Belief, Diamond: jewel+path 24.1% for 4 pts < tree 46.9% (fix) for the same points
+  jalt-dps +5 (5/5) Quick Sand [Notable] -> M 7908419 ehp 22216 D 2.595 t=99s | cost 5 delta 5 leak 0 cands 262/262 full
+  jalt-dps done used 5/5 evals 262 t=99s
+  jalt-fix +3 (3/5) Saqawal's Talon [Notable] -> M 7231517 ehp 23980 D 2.007 t=101s | cost 3 delta 3 leak 0 cands 262/262 full
+  jalt-fix +1 (4/5) Saqawal's Hide [Notable] -> M 7231517 ehp 24957 D 1.681 t=104s | cost 1 delta 1 leak 0 cands 158/158 full
+  jalt-fix +1 (5/5) Armour and Evasion [Normal] -> M 7231517 ehp 25420 D 1.527 t=104s | cost 1 delta 1 leak 0 cands 61/61 full
+  jalt-fix done used 5/5 evals 481 t=104s
+JEWEL alt Gear Gen, Emerald: jewel+path 18.8% for 5 pts < tree 54.6% (fix) for the same points
+  jalt-dps +5 (5/5) Quick Sand [Notable] -> M 7908419 ehp 22216 D 2.595 t=126s | cost 5 delta 5 leak 0 cands 262/262 full
+  jalt-dps done used 5/5 evals 262 t=126s
+  jalt-fix +3 (3/5) Saqawal's Talon [Notable] -> M 7231517 ehp 23980 D 2.007 t=129s | cost 3 delta 3 leak 0 cands 262/262 full
+  jalt-fix +1 (4/5) Saqawal's Hide [Notable] -> M 7231517 ehp 24957 D 1.681 t=130s | cost 1 delta 1 leak 0 cands 158/158 full
+  jalt-fix +1 (5/5) Armour and Evasion [Normal] -> M 7231517 ehp 25420 D 1.527 t=131s | cost 1 delta 1 leak 0 cands 61/61 full
+  jalt-fix done used 5/5 evals 481 t=131s
+JEWEL alt Gear Gen, Emerald: jewel+path 18.8% for 5 pts < tree 54.6% (fix) for the same points
+  jalt-dps +5 (5/5) Quick Sand [Notable] -> M 7908419 ehp 22216 D 2.595 t=143s | cost 5 delta 5 leak 0 cands 262/262 full
+  jalt-dps done used 5/5 evals 262 t=143s
+  jalt-fix +3 (3/5) Saqawal's Talon [Notable] -> M 7231517 ehp 23980 D 2.007 t=146s | cost 3 delta 3 leak 0 cands 262/262 full
+  jalt-fix +1 (4/5) Saqawal's Hide [Notable] -> M 7231517 ehp 24957 D 1.681 t=147s | cost 1 delta 1 leak 0 cands 158/158 full
+  jalt-fix +1 (5/5) Armour and Evasion [Normal] -> M 7231517 ehp 25420 D 1.527 t=148s | cost 1 delta 1 leak 0 cands 61/61 full
+  jalt-fix done used 5/5 evals 481 t=148s
+JEWEL alt Gear Gen, Emerald: jewel+path 18.8% for 5 pts < tree 54.6% (fix) for the same points
+FIXKS	Ancestral Bond 26; Arcane Archery 11; Avatar of Fire 15; Blackflame Covenant 26; Blood Magic 19; Bulwark 10; Chaos Inoculation 20; Conduit 25; Eldritch Battery 22; Elemental Equilibrium 29; Embrace the Night 16; Emergency Aid 1; Eternal Youth 17; Giant's Blood 11; Glancing Blows 3; Heartstopper 10; Hollow Palm Technique 16; Indomitable Will 27; Iron Reflexes 4; Lord of the Wilds 22; Mind Over Matter 27; Necromantic Talisman 29; Oasis 3; Pain Attunement 24; Primal Hunger 20; Resolute Technique 16; Resonance 18; Ritual Cadence 23; Scarred Faith 20; Trarthan Ingenuity 6; Trusted Kinship 8; Unwavering Stance 14; Vaal Pact 8; Whispers of Doom 25; Wildsurge Incantation 26; Withering Disintegration 24; Zealot's Oath 24
+FIX start D 2.620 (ehp-26%) main left 81 (DPS1 share 0.6 of 147 free)
+FIX1 +3 (3/81) Saqawal's Talon [Notable] -> M 7231517 ehp 23980 D 2.007 t=153s | cost 3 delta 3 leak 0 cands 446/446 full
+FIX1 +1 (4/81) Saqawal's Hide [Notable] -> M 7231517 ehp 24957 D 1.681 t=157s | cost 1 delta 1 leak 0 cands 443/443 full
+FIX1 +6 (10/81) Leather Bound Gauntlets [Notable] -> M 7245480 ehp 28028 D 0.657 t=163s | cost 6 delta 6 leak 0 cands 442/442 full
+FIX1 +1 (11/81) Armour and Evasion [Normal] -> M 7245480 ehp 28907 D 0.364 t=167s | cost 1 delta 1 leak 0 cands 508/508 full
+FIX1 +3 (14/81) Feel no Pain [Notable] -> M 7252461 ehp 30290 D 0.000 t=172s | cost 3 delta 3 leak 0 cands 507/507 full
+FIX1 stop: constraints met
+FIX1 done used 14/81 evals 2346 t=172s
+FIX end D 0.000 () ok true main 80/147	M 7252461 | life 3449 es 304 mana 668 ehp 30290 | res 82/82/82/54 | str 268/144 dex 92/0 int 83/41 | spirit 100/100 | armour 15684 eva 2035
+  jalt-dps +4 (4/4) Quick Sand [Notable] -> M 7923679 ehp 30290 D 0.000 t=203s | cost 4 delta 4 leak 0 cands 273/273 full
+  jalt-dps done used 4/4 evals 273 t=203s
+JEWEL2 beats tree: Prism of Belief, Diamond 24.1% for 4 pts vs tree 9.3% (dps)
+JEWEL2 +4 (main 84) Prism of Belief, Diamond socket 23788 jewel 21.3% with path 24.1% (best of 8 sockets x 4 jewels) M 7252461 -> 9002209
+  jalt-dps +4 (4/5) Quick Sand [Notable] -> M 9787935 ehp 30290 D 0.000 t=228s | cost 4 delta 4 leak 0 cands 319/319 full
+  jalt-dps +1 (5/5) Blurred Motion [Notable] -> M 10003497 ehp 30290 D 0.000 t=229s | cost 1 delta 1 leak 0 cands 32/81
+  jalt-dps done used 5/5 evals 351 t=229s
+JEWEL2 beats tree: Gear Gen, Emerald 16.8% for 5 pts vs tree 11.1% (dps)
+JEWEL2 +5 (main 89) Gear Gen, Emerald socket 60735 jewel 10.9% with path 16.8% (best of 8 sockets x 3 jewels) M 9002209 -> 10518820
+  jalt-dps +1 (1/5) Non Lethal [Notable] -> M 10775193 ehp 30391 D 0.000 t=249s | cost 1 delta 1 leak 0 cands 326/326 full
+  jalt-dps +4 (5/5) Quick Sand [Notable] -> M 11710332 ehp 30391 D 0.000 t=250s | cost 4 delta 4 leak 0 cands 30/283
+  jalt-dps done used 5/5 evals 356 t=250s
+JEWEL2 alt Gear Gen, Emerald: jewel+path 10.9% for 5 pts < tree 11.3% (dps) for the same points
+  jalt-dps +1 (1/5) Non Lethal [Notable] -> M 10775193 ehp 30391 D 0.000 t=261s | cost 1 delta 1 leak 0 cands 326/326 full
+  jalt-dps +4 (5/5) Quick Sand [Notable] -> M 11710332 ehp 30391 D 0.000 t=261s | cost 4 delta 4 leak 0 cands 30/283
+  jalt-dps done used 5/5 evals 356 t=261s
+JEWEL2 alt Gear Gen, Emerald: jewel+path 10.9% for 5 pts < tree 11.3% (dps) for the same points
+DPS3 +1 (1/58) Non Lethal [Notable] -> M 10775193 ehp 30391 D 0.000 t=267s | cost 1 delta 1 leak 0 cands 518/518 full
+DPS3 +4 (5/58) Quick Sand [Notable] -> M 11710332 ehp 30391 D 0.000 t=267s | cost 4 delta 4 leak 0 cands 30/517
+DPS3 +2 (7/58) Sand in the Eyes [Notable] -> M 12218693 ehp 30391 D 0.000 t=268s | cost 2 delta 2 leak 0 cands 33/515
+DPS3 +5 (12/58) Fast Acting Toxins [Notable] -> M 13345960 ehp 30501 D 0.000 t=269s | cost 5 delta 5 leak 0 cands 30/513
+DPS3 +4 (16/58) Crushing Judgement [Notable] -> M 14200000 ehp 30501 D 0.000 t=270s | cost 4 delta 4 leak 0 cands 69/523
+DPS3 +3 (19/58) Wasting [Notable] -> M 14849430 ehp 30501 D 0.000 t=275s | cost 3 delta 3 leak 0 cands 531/531 full
+DPS3 +2 (21/58) Damage [Normal] -> M 15285072 ehp 30501 D 0.000 t=276s | cost 2 delta 2 leak 0 cands 31/528
+DPS3 +1 (22/58) Area Damage [Normal] -> M 15502891 ehp 30501 D 0.000 t=277s | cost 1 delta 1 leak 0 cands 32/527
+DPS3 +1 (23/58) Blurred Motion [Notable] -> M 15717006 ehp 30501 D 0.000 t=278s | cost 1 delta 1 leak 0 cands 69/536
+DPS3 +3 (26/58) Versatile Arms [Notable] -> M 16311678 ehp 30705 D 0.000 t=278s | cost 3 delta 3 leak 0 cands 30/535
+DPS3 +10 (36/58) Rapier [Notable] -> M 18233669 ehp 31331 D 0.000 t=287s | cost 10 delta 10 leak 0 cands 532/532 full
+DPS3 +2 (38/58) Physical Damage [Normal] -> M 18823661 ehp 31331 D 0.000 t=289s | cost 2 delta 2 leak 0 cands 202/629
+DPS3 +1 (39/58) Physical Damage [Normal] -> M 19118642 ehp 31331 D 0.000 t=290s | cost 1 delta 1 leak 0 cands 35/628
+DPS3 +9 (48/58) Stomped [Notable] -> M 21613728 ehp 31644 D 0.000 t=292s | cost 9 delta 9 leak 0 cands 32/627
+DPS3 +3 (51/58) Blazing Arms [Notable] -> M 22502992 ehp 31644 D 0.000 t=293s | cost 3 delta 3 leak 0 cands 144/677
+DPS3 +5 (56/58) Bloodletting [Notable] -> M 23835534 ehp 31847 D 0.000 t=300s | cost 5 delta 5 leak 0 cands 567/567 full
+DPS3 +1 (57/58) Bleeding Damage [Normal] -> M 24296734 ehp 31847 D 0.000 t=301s | cost 1 delta 1 leak 0 cands 52/333
+DPS3 +1 (58/58) Bleeding Damage [Normal] -> M 24757934 ehp 31847 D 0.000 t=302s | cost 1 delta 1 leak 0 cands 30/131
+DPS3 done used 58/58 evals 2967 t=302s
+  regrow +1 (1/1) Attack Speed [Normal] -> M 24981246 ehp 30857 D 0.000 t=305s | cost 1 delta 1 leak 0 cands 130/130 full
+  regrow done used 1/1 evals 130 t=305s
+REFINE ok: dropped Feel no Pain (removed 1) M 24757934 -> 24981246 D 0.000 -> 0.000 t=305s
+  regrow +2 (2/2) Physical Damage [Normal] -> M 25536537 ehp 30399 D 0.000 t=310s | cost 2 delta 2 leak 0 cands 329/329 full
+  regrow done used 2/2 evals 329 t=310s
+REFINE ok: dropped Remorseless (removed 2) M 24981246 -> 25536537 D 0.000 -> 0.000 t=310s
+  regrow +1 (1/1) Cruel Methods [Notable] -> M 25999286 ehp 30399 D 0.000 t=313s | cost 1 delta 1 leak 0 cands 132/132 full
+  regrow done used 1/1 evals 132 t=313s
+REFINE ok: dropped Stomped (removed 1) M 25536537 -> 25999286 D 0.000 -> 0.000 t=313s
+  regrow +1 (1/1) Armour Break Effect [Normal] -> M 26048856 ehp 30399 D 0.000 t=316s | cost 1 delta 1 leak 0 cands 133/133 full
+  regrow done used 1/1 evals 133 t=316s
+REFINE no: Bleeding Duration (removed 1) M 26048856 vs 25999286 D 0.000 vs 0.000
+  regrow +1 (1/1) Attack Speed [Normal] -> M 25999286 ehp 30399 D 0.000 t=319s | cost 1 delta 1 leak 0 cands 131/131 full
+  regrow done used 1/1 evals 131 t=319s
+REFINE no: Attack Speed (removed 1) M 25999286 vs 25999286 D 0.000 vs 0.000
+  regrow +2 (2/6) One Handed Damage [Normal] -> M 24794171 ehp 30204 D 0.000 t=326s | cost 2 delta 2 leak 0 cands 552/552 full
+  regrow +1 (3/6) One Handed Damage [Normal] -> M 25091910 ehp 30204 D 0.000 t=327s | cost 1 delta 1 leak 0 cands 35/453
+  regrow +3 (6/6) Versatile Arms [Notable] -> M 25999286 ehp 30399 D 0.000 t=327s | cost 3 delta 3 leak 0 cands 32/387
+  regrow done used 6/6 evals 619 t=327s
+REFINE no: One Handed Damage (removed 6) M 25999286 vs 25999286 D 0.000 vs 0.000
+  regrow +2 (2/5) One Handed Damage [Normal] -> M 25091910 ehp 30204 D 0.000 t=334s | cost 2 delta 2 leak 0 cands 513/513 full
+  regrow +3 (5/5) Versatile Arms [Notable] -> M 25999286 ehp 30399 D 0.000 t=334s | cost 3 delta 3 leak 0 cands 32/387
+  regrow done used 5/5 evals 545 t=334s
+REFINE no: One Handed Damage (removed 5) M 25999286 vs 25999286 D 0.000 vs 0.000
+  regrow +1 (1/4) One Handed Damage [Normal] -> M 25091910 ehp 30204 D 0.000 t=340s | cost 1 delta 1 leak 0 cands 453/453 full
+  regrow +3 (4/4) Versatile Arms [Notable] -> M 25999286 ehp 30399 D 0.000 t=341s | cost 3 delta 3 leak 0 cands 32/387
+  regrow done used 4/4 evals 485 t=341s
+REFINE no: One Handed Damage (removed 4) M 25999286 vs 25999286 D 0.000 vs 0.000
+  regrow +3 (3/3) Versatile Arms [Notable] -> M 25999286 ehp 30399 D 0.000 t=346s | cost 3 delta 3 leak 0 cands 387/387 full
+  regrow done used 3/3 evals 387 t=346s
+REFINE no: One Handed Attack Speed (removed 3) M 25999286 vs 25999286 D 0.000 vs 0.000
+REFINE done ok 3 tries 9 t=347s
+  swapcand Reaving [Notable] dist 9 need 9 gain 6.8% loss 14.1% freeable 224
+  swapcand Inspiring Ally [Notable] dist 13 need 13 gain 6.1% loss 14.1% freeable 224
+  swapcand Desensitisation [Notable] dist 20 need 20 gain 8.6% loss 22.2% freeable 224
+  swapcand Lasting Trauma [Notable] dist 11 need 11 gain 12.6% loss 14.1% freeable 224
+  swapcand Clawed Hammer [Notable] dist 13 need 13 gain 5.1% loss 14.1% freeable 224
+  swapcand Throatseeker [Notable] dist 17 need 17 gain 12.8% loss 18.8% freeable 224
+  swapcand Barbaric Strength [Notable] dist 13 need 13 gain 16.2% loss 14.1% freeable 224
+  swapcand Maiming Strike [Notable] dist 9 need 9 gain 5.4% loss 14.1% freeable 224
+  swapcand Cooked breaks survival (D 0.601)
+  swapcand Preemptive Strike [Notable] dist 11 need 11 gain 6.2% loss 14.1% freeable 224
+  swapcand Direct Approach [Notable] dist 20 need 20 gain 14.6% loss 22.2% freeable 224
+  swapcand Chakra of Thought [Notable] dist 20 need 20 gain 5.8% loss 22.2% freeable 224
+  swapcand Blinding Strike [Notable] dist 11 need 11 gain 5.1% loss 14.1% freeable 224
+  swapcand Cruel Fate [Notable] dist 13 need 13 gain 9.3% loss 14.1% freeable 224
+  swapcand Bringer of Order [Notable] dist 22 need 22 gain 8.1% loss 24.6% freeable 224
+  swapcand Material Solidification [Notable] dist 15 need 15 gain 11.4% loss 18.8% freeable 224
+  swapcand Constricting [Notable] dist 21 need 21 gain 8.2% loss 24.6% freeable 224
+  swapcand Shatter Palm [Notable] dist 17 need 17 gain 8.1% loss 18.8% freeable 224
+  swapcand Endured Suffering [Notable] dist 19 need 19 gain 5.0% loss 22.2% freeable 224
+  swapcand Dangerous Blossom [Notable] dist 23 need 23 gain 11.1% loss 25.8% freeable 224
+  swapcand Barbed Head [Notable] dist 5 need 5 gain 5.4% loss 8.3% freeable 224
+  swapcand Overwhelming Strike [Notable] dist 11 need 11 gain 13.0% loss 14.1% freeable 224
+  swapcand Impair [Notable] dist 8 need 8 gain 6.7% loss 8.3% freeable 224
+  swapcand Slicing Stance [Notable] dist 6 need 6 gain 5.7% loss 8.3% freeable 224
+  swapcand Strike True [Notable] dist 10 need 10 gain 7.4% loss 14.1% freeable 224
+  swapcand Ossification [Notable] dist 25 need 25 gain 8.4% loss 28.2% freeable 224
+  swapcand Tempered Mind [Notable] dist 24 need 24 gain 6.0% loss 27.0% freeable 224
+  swapcand In Your Face [Notable] dist 14 need 14 gain 8.9% loss 18.8% freeable 224
+  swapcand Holy Protector [Notable] dist 22 need 22 gain 5.7% loss 24.6% freeable 224
+  swapcand Finish the Job [Notable] dist 18 need 18 gain 6.7% loss 22.2% freeable 224
+  swapcand Chakra of Impact [Notable] dist 15 need 15 gain 5.9% loss 18.8% freeable 224
+  swapcand Honed Blade [Notable] dist 14 need 14 gain 8.9% loss 18.8% freeable 224
+  swapcand Unexpected Finesse [Notable] dist 8 need 8 gain 5.4% loss 8.3% freeable 224
+  swapcand Moment of Truth [Notable] dist 15 need 15 gain 14.3% loss 18.8% freeable 224
+  swapcand Planned Departure [Notable] dist 20 need 20 gain 6.8% loss 22.2% freeable 224
+  swapcand Crushing Verdict [Notable] dist 11 need 11 gain 9.0% loss 14.1% freeable 224
+  swapcand Staggering Palm [Notable] dist 17 need 17 gain 5.2% loss 18.8% freeable 224
+  swapcand Concussive Attack [Notable] dist 15 need 15 gain 7.1% loss 18.8% freeable 224
+  swapcand Battle Fever [Notable] dist 15 need 15 gain 8.1% loss 18.8% freeable 224
+  swapcand Splinters [Notable] dist 9 need 9 gain 5.4% loss 14.1% freeable 224
+  swapcand Coated Arms [Notable] dist 8 need 8 gain 6.7% loss 8.3% freeable 224
+  swapcand Stylebender [Notable] dist 18 need 18 gain 5.1% loss 22.2% freeable 224
+  swapcand Reaching Strike [Notable] dist 13 need 13 gain 6.8% loss 14.1% freeable 224
+  swapgrow done used 0/0 evals 0 t=360s
+BIGSWAP ok: +Barbaric Strength (est gain 16.2% loss 14.1%) dropped Bleeding Duration,Attack Speed,One Handed Damage,Damage,Area Damage,Dual Wielding Accuracy,Attack Speed M 25999286 -> 26100680 t=361s
+  swapcand Reaving [Notable] dist 5 need 5 gain 7.3% loss 5.3% freeable 250
+  swapcand Inspiring Ally [Notable] dist 13 need 13 gain 6.7% loss 13.6% freeable 250
+  swapcand Desensitisation [Notable] dist 13 need 13 gain 7.2% loss 13.6% freeable 250
+  swapcand Lasting Trauma [Notable] dist 8 need 8 gain 13.6% loss 9.4% freeable 250
+  swapcand Clawed Hammer [Notable] dist 10 need 10 gain 5.4% loss 9.4% freeable 250
+  swapcand Throatseeker [Notable] dist 17 need 17 gain 10.3% loss 22.0% freeable 250
+  swapcand Shredding Force [Notable] dist 20 need 20 gain 5.5% loss 27.7% freeable 250
+  swapcand Maiming Strike [Notable] dist 9 need 9 gain 5.8% loss 9.4% freeable 250
+  swapcand Cooked breaks survival (D 0.323)
+  swapcand Preemptive Strike [Notable] dist 11 need 11 gain 5.5% loss 13.6% freeable 250
+  swapcand Direct Approach [Notable] dist 12 need 12 gain 12.2% loss 13.6% freeable 250
+  swapcand Chakra of Thought [Notable] dist 20 need 20 gain 6.4% loss 27.7% freeable 250
+  swapcand Blinding Strike [Notable] dist 11 need 11 gain 5.6% loss 13.6% freeable 250
+  swapcand Jack of all Trades [Notable] dist 5 need 5 gain 5.0% loss 5.3% freeable 250
+  swapcand Cruel Fate [Notable] dist 5 need 5 gain 7.7% loss 5.3% freeable 250
+  swapcand Bringer of Order [Notable] dist 17 need 17 gain 8.4% loss 22.0% freeable 250
+  swapcand Material Solidification [Notable] dist 15 need 15 gain 11.7% loss 17.7% freeable 250
+  swapcand Constricting [Notable] dist 13 need 13 gain 8.4% loss 13.6% freeable 250
+  swapcand Shatter Palm [Notable] dist 17 need 17 gain 7.4% loss 22.0% freeable 250
+  swapcand Endured Suffering [Notable] dist 19 need 19 gain 5.5% loss 22.0% freeable 250
+  swapcand Dangerous Blossom [Notable] dist 15 need 15 gain 10.6% loss 17.7% freeable 250
+  swapcand Barbed Head [Notable] dist 5 need 5 gain 5.3% loss 5.3% freeable 250
+  swapcand Overwhelming Strike [Notable] dist 8 need 8 gain 11.1% loss 9.4% freeable 250
+  swapcand Impair [Notable] dist 4 need 4 gain 7.1% loss 5.3% freeable 250
+  swapcand Slicing Stance [Notable] dist 7 need 7 gain 7.3% loss 5.3% freeable 250
+  swapcand Strike True [Notable] dist 10 need 10 gain 7.5% loss 9.4% freeable 250
+  swapcand Ossification [Notable] dist 19 need 19 gain 8.8% loss 22.0% freeable 250
+  swapcand Heart of the Brave [Notable] dist 15 need 15 gain 7.2% loss 17.7% freeable 250
+  swapcand Tempered Mind [Notable] dist 24 need 24 gain 6.4% loss 34.8% freeable 250
+  swapcand In Your Face [Notable] dist 9 need 9 gain 9.4% loss 9.4% freeable 250
+  swapcand Holy Protector [Notable] dist 17 need 17 gain 5.8% loss 22.0% freeable 250
+  swapcand Finish the Job [Notable] dist 18 need 18 gain 5.9% loss 22.0% freeable 250
+  swapcand Chakra of Impact [Notable] dist 15 need 15 gain 6.4% loss 17.7% freeable 250
+  swapcand Honed Blade [Notable] dist 14 need 14 gain 9.6% loss 17.7% freeable 250
+  swapcand Unexpected Finesse [Notable] dist 8 need 8 gain 5.9% loss 9.4% freeable 250
+  swapcand Moment of Truth [Notable] dist 15 need 15 gain 12.4% loss 17.7% freeable 250
+  swapcand Planned Departure [Notable] dist 12 need 12 gain 5.5% loss 13.6% freeable 250
+  swapcand Crushing Verdict [Notable] dist 8 need 8 gain 9.5% loss 9.4% freeable 250
+  swapcand Bleeding Out [Notable] dist 5 need 5 gain 5.2% loss 5.3% freeable 250
+  swapcand Staggering Palm [Notable] dist 17 need 17 gain 5.5% loss 22.0% freeable 250
+  swapcand Concussive Attack [Notable] dist 15 need 15 gain 7.7% loss 17.7% freeable 250
+  swapcand Battle Fever [Notable] dist 6 need 6 gain 8.3% loss 5.3% freeable 250
+  swapcand Splinters [Notable] dist 9 need 9 gain 5.9% loss 9.4% freeable 250
+  swapcand Coated Arms [Notable] dist 8 need 8 gain 7.3% loss 9.4% freeable 250
+  swapcand Impact Force [Notable] dist 4 need 4 gain 5.8% loss 5.3% freeable 250
+  swapcand Stylebender [Notable] dist 18 need 18 gain 5.5% loss 22.0% freeable 250
+  swapcand Rapid Strike [Notable] dist 13 need 13 gain 5.4% loss 13.6% freeable 250
+  swapcand Reaching Strike [Notable] dist 13 need 13 gain 7.3% loss 13.6% freeable 250
+  swapfix +1 (1/2) Saqawal's Hide [Notable] -> M 26889549 ehp 29340 D 0.220 t=377s | cost 1 delta 1 leak 0 cands 438/438 full
+  swapfix +1 (2/2) Armour [Normal] -> M 26889549 ehp 29885 D 0.000 t=379s | cost 1 delta 1 leak 0 cands 171/171 full
+  swapfix done used 2/2 evals 609 t=379s
+  swapgrow done used 0/0 evals 0 t=379s
+BIGSWAP ok: +Lasting Trauma (est gain 13.6% loss 9.4%) dropped Armour and Evasion,Saqawal's Hide,Saqawal's Talon,Attack Area,Attack Damage and Skill Duration M 26100680 -> 26889549 t=379s
+  swapcand Reaving [Notable] dist 5 need 5 gain 7.4% loss 8.5% freeable 186
+  swapcand Inspiring Ally [Notable] dist 13 need 13 gain 7.2% loss 18.9% freeable 186
+  swapcand Desensitisation [Notable] dist 13 need 13 gain 7.5% loss 18.9% freeable 186
+  swapcand Clawed Hammer [Notable] dist 7 need 7 gain 5.7% loss 14.4% freeable 186
+  swapcand Throatseeker [Notable] dist 17 need 17 gain 11.1% loss 27.9% freeable 186
+  swapcand Shredding Force [Notable] dist 20 need 20 gain 5.9% loss 30.9% freeable 186
+  swapcand Maiming Strike [Notable] dist 9 need 9 gain 6.4% loss 14.4% freeable 186
+  swapcand Personal Touch [Notable] dist 7 need 7 gain 5.2% loss 14.4% freeable 186
+  swapcand Cooked breaks survival (D 0.781)
+  swapcand Preemptive Strike [Notable] dist 11 need 11 gain 5.7% loss 18.9% freeable 186
+  swapcand Direct Approach [Notable] dist 12 need 12 gain 12.7% loss 18.9% freeable 186
+  swapcand Chakra of Thought [Notable] dist 20 need 20 gain 6.0% loss 30.9% freeable 186
+  swapcand Blinding Strike [Notable] dist 11 need 11 gain 6.1% loss 18.9% freeable 186
+  swapcand Jack of all Trades [Notable] dist 5 need 5 gain 5.5% loss 8.5% freeable 186
+  swapcand Cruel Fate [Notable] dist 5 need 5 gain 8.0% loss 8.5% freeable 186
+  swapcand Bringer of Order [Notable] dist 17 need 17 gain 9.2% loss 27.9% freeable 186
+  swapcand Crushing Judgement [Notable] dist 4 need 4 gain 5.8% loss 8.5% freeable 186
+  swapcand Material Solidification [Notable] dist 15 need 15 gain 12.0% loss 23.3% freeable 186
+  swapcand Constricting [Notable] dist 13 need 13 gain 9.1% loss 18.9% freeable 186
+  swapcand Shatter Palm [Notable] dist 17 need 17 gain 7.7% loss 27.9% freeable 186
+  swapcand Endured Suffering [Notable] dist 19 need 19 gain 5.8% loss 27.9% freeable 186
+  swapcand Dangerous Blossom [Notable] dist 15 need 15 gain 10.7% loss 23.3% freeable 186
+  swapcand Barbed Head [Notable] dist 5 need 5 gain 5.9% loss 8.5% freeable 186
+  swapcand Overwhelming Strike [Notable] dist 4 need 4 gain 11.3% loss 8.5% freeable 186
+  swapcand Impair [Notable] dist 4 need 4 gain 7.7% loss 8.5% freeable 186
+  swapcand Slicing Stance [Notable] dist 8 need 8 gain 5.7% loss 14.4% freeable 186
+  swapcand Strike True [Notable] dist 10 need 10 gain 7.6% loss 14.4% freeable 186
+  swapcand Ossification [Notable] dist 19 need 19 gain 9.4% loss 27.9% freeable 186
+  swapcand Heart of the Brave [Notable] dist 15 need 15 gain 7.5% loss 23.3% freeable 186
+  swapcand Tempered Mind [Notable] dist 24 need 24 gain 6.9% loss 37.1% freeable 186
+  swapcand In Your Face [Notable] dist 9 need 9 gain 10.2% loss 14.4% freeable 186
+  swapcand Holy Protector [Notable] dist 17 need 17 gain 6.4% loss 27.9% freeable 186
+  swapcand Finish the Job [Notable] dist 18 need 18 gain 6.0% loss 27.9% freeable 186
+  swapcand Chakra of Impact [Notable] dist 15 need 15 gain 7.0% loss 23.3% freeable 186
+  swapcand Honed Blade [Notable] dist 14 need 14 gain 10.5% loss 23.3% freeable 186
+  swapcand Unexpected Finesse [Notable] dist 8 need 8 gain 6.5% loss 14.4% freeable 186
+  swapcand Moment of Truth [Notable] dist 15 need 15 gain 12.9% loss 23.3% freeable 186
+  swapcand Planned Departure [Notable] dist 12 need 12 gain 5.8% loss 18.9% freeable 186
+  swapcand Bleeding Out [Notable] dist 5 need 5 gain 5.4% loss 8.5% freeable 186
+  swapcand Staggering Palm [Notable] dist 17 need 17 gain 5.9% loss 27.9% freeable 186
+  swapcand Concussive Attack [Notable] dist 15 need 15 gain 8.4% loss 23.3% freeable 186
+  swapcand Battle Fever [Notable] dist 6 need 6 gain 9.1% loss 8.5% freeable 186
+  swapcand Splinters [Notable] dist 9 need 9 gain 6.5% loss 14.4% freeable 186
+  swapcand Coated Arms [Notable] dist 8 need 8 gain 8.0% loss 14.4% freeable 186
+  swapcand Autumn Forest [Notable] dist 10 need 10 gain 5.4% loss 14.4% freeable 186
+  swapcand Impact Force [Notable] dist 4 need 4 gain 6.4% loss 8.5% freeable 186
+  swapcand Stylebender [Notable] dist 18 need 18 gain 5.9% loss 27.9% freeable 186
+  swapcand Rapid Strike [Notable] dist 13 need 13 gain 5.6% loss 18.9% freeable 186
+  swapcand Reaching Strike [Notable] dist 13 need 13 gain 8.0% loss 18.9% freeable 186
+  swapgrow +1 (1/2) Attack Damage [Normal] -> M 27867015 ehp 29885 D 0.000 t=393s | cost 1 delta 1 leak 0 cands 437/437 full
+  swapgrow +1 (2/2) Attack Damage [Normal] -> M 28348952 ehp 29885 D 0.000 t=393s | cost 1 delta 1 leak 0 cands 31/172
+  swapgrow done used 2/2 evals 468 t=393s
+BIGSWAP ok: +Overwhelming Strike (est gain 11.3% loss 8.5%) dropped Blurred Motion,Dual Wielding Damage M 26889549 -> 28348952 t=393s
+  swapcand Reaving [Notable] dist 5 need 5 gain 7.7% loss 9.1% freeable 185
+  swapcand Inspiring Ally [Notable] dist 13 need 13 gain 7.3% loss 20.0% freeable 185
+  swapcand Desensitisation [Notable] dist 13 need 13 gain 6.8% loss 20.0% freeable 185
+  swapcand Clawed Hammer [Notable] dist 7 need 7 gain 5.8% loss 15.3% freeable 185
+  swapcand Throatseeker [Notable] dist 17 need 17 gain 9.4% loss 30.2% freeable 185
+  swapcand Shredding Force [Notable] dist 20 need 20 gain 5.9% loss 35.3% freeable 185
+  swapcand Maiming Strike [Notable] dist 9 need 9 gain 6.5% loss 15.3% freeable 185
+  swapcand Personal Touch [Notable] dist 7 need 7 gain 5.2% loss 15.3% freeable 185
+  swapcand Cooked breaks survival (D 0.781)
+  swapcand Preemptive Strike [Notable] dist 11 need 11 gain 5.1% loss 20.0% freeable 185
+  swapcand Direct Approach [Notable] dist 12 need 12 gain 11.5% loss 20.0% freeable 185
+  swapcand Chakra of Thought [Notable] dist 20 need 20 gain 6.5% loss 35.3% freeable 185
+  swapcand Blinding Strike [Notable] dist 11 need 11 gain 6.1% loss 20.0% freeable 185
+  swapcand Jack of all Trades [Notable] dist 5 need 5 gain 5.6% loss 9.1% freeable 185
+  swapcand Cruel Fate [Notable] dist 5 need 5 gain 7.2% loss 9.1% freeable 185
+  swapcand Bringer of Order [Notable] dist 17 need 17 gain 9.3% loss 30.2% freeable 185
+  swapcand Crushing Judgement [Notable] dist 4 need 4 gain 5.8% loss 9.1% freeable 185
+  swapcand Material Solidification [Notable] dist 15 need 15 gain 12.1% loss 23.4% freeable 185
+  swapcand Constricting [Notable] dist 13 need 13 gain 9.2% loss 20.0% freeable 185
+  swapcand Shatter Palm [Notable] dist 17 need 17 gain 7.2% loss 30.2% freeable 185
+  swapcand Endured Suffering [Notable] dist 19 need 19 gain 5.9% loss 30.2% freeable 185
+  swapcand Dangerous Blossom [Notable] dist 15 need 15 gain 10.7% loss 23.4% freeable 185
+  swapcand Barbed Head [Notable] dist 5 need 5 gain 5.8% loss 9.1% freeable 185
+  swapcand Impair [Notable] dist 4 need 4 gain 7.8% loss 9.1% freeable 185
+  swapcand Slicing Stance [Notable] dist 8 need 8 gain 5.9% loss 15.3% freeable 185
+  swapcand Blade Flurry [Notable] dist 5 need 5 gain 7.7% loss 9.1% freeable 185
+  swapcand Strike True [Notable] dist 10 need 10 gain 7.6% loss 15.3% freeable 185
+  swapcand Ossification [Notable] dist 19 need 19 gain 9.5% loss 30.2% freeable 185
+  swapcand Heart of the Brave [Notable] dist 15 need 15 gain 6.8% loss 23.4% freeable 185
+  swapcand Tempered Mind [Notable] dist 24 need 24 gain 7.0% loss 40.4% freeable 185
+  swapcand In Your Face [Notable] dist 9 need 9 gain 10.3% loss 15.3% freeable 185
+  swapcand Holy Protector [Notable] dist 17 need 17 gain 6.4% loss 30.2% freeable 185
+  swapcand Finish the Job [Notable] dist 18 need 18 gain 5.5% loss 30.2% freeable 185
+  swapcand Chakra of Impact [Notable] dist 15 need 15 gain 7.0% loss 23.4% freeable 185
+  swapcand Honed Blade [Notable] dist 14 need 14 gain 10.6% loss 21.7% freeable 185
+  swapcand Unexpected Finesse [Notable] dist 8 need 8 gain 6.5% loss 15.3% freeable 185
+  swapcand Moment of Truth [Notable] dist 15 need 15 gain 11.7% loss 23.4% freeable 185
+  swapcand Planned Departure [Notable] dist 12 need 12 gain 5.2% loss 20.0% freeable 185
+  swapcand Bleeding Out [Notable] dist 5 need 5 gain 5.6% loss 9.1% freeable 185
+  swapcand Staggering Palm [Notable] dist 17 need 17 gain 6.0% loss 30.2% freeable 185
+  swapcand Concussive Attack [Notable] dist 15 need 15 gain 8.5% loss 23.4% freeable 185
+  swapcand Battle Fever [Notable] dist 6 need 6 gain 9.0% loss 9.1% freeable 185
+  swapcand Splinters [Notable] dist 9 need 9 gain 6.5% loss 15.3% freeable 185
+  swapcand Coated Arms [Notable] dist 8 need 8 gain 8.1% loss 15.3% freeable 185
+  swapcand Deep Trance [Notable] dist 21 need 21 gain 5.0% loss 35.3% freeable 185
+  swapcand Autumn Forest [Notable] dist 10 need 10 gain 5.5% loss 15.3% freeable 185
+  swapcand Cross Strike [Notable] dist 5 need 5 gain 5.7% loss 9.1% freeable 185
+  swapcand Impact Force [Notable] dist 4 need 4 gain 6.5% loss 9.1% freeable 185
+  swapcand Stylebender [Notable] dist 18 need 18 gain 6.0% loss 30.2% freeable 185
+  swapcand Rapid Strike [Notable] dist 13 need 13 gain 5.7% loss 20.0% freeable 185
+  swapcand Reaching Strike [Notable] dist 13 need 13 gain 8.1% loss 20.0% freeable 185
+BIGSWAP stop: no target beats its cost
+BIGSWAP done ok 3 tries 3 t=403s
+  jregrow +1 (1/4) Crushing Verdict [Notable] -> M 24233674 ehp 29885 D 0.000 t=409s | cost 1 delta 1 leak 0 cands 607/607 full
+  jregrow +3 (4/4) Smash [Notable] -> M 25452014 ehp 29885 D 0.000 t=410s | cost 3 delta 3 leak 0 cands 30/516
+  jregrow done used 4/4 evals 637 t=410s
+JEWELDROP no: Prism of Belief, Diamond (socket 23788, removed 4) M 25452014 vs 28348952 D 0.000 vs 0.000
+  jregrow +1 (1/1) Crushing Verdict [Notable] -> M 27543115 ehp 29885 D 0.000 t=413s | cost 1 delta 1 leak 0 cands 171/171 full
+  jregrow done used 1/1 evals 171 t=413s
+JEWELDROP no: Gear Gen, Emerald (socket 60735, removed 1) M 27543115 vs 28348952 D 0.000 vs 0.000
+JEWELDROP done ok 0 tries 2 t=413s
+  regrow2 +1 (1/3) Crushing Verdict [Notable] -> M 28568265 ehp 29885 D 0.000 t=419s | cost 1 delta 1 leak 0 cands 519/519 full
+  regrow2 +1 (2/3) Blurred Motion [Notable] -> M 29071866 ehp 29885 D 0.000 t=420s | cost 1 delta 1 leak 0 cands 30/435
+  regrow2 +1 (3/3) Damage [Normal] -> M 29473493 ehp 29885 D 0.000 t=420s | cost 1 delta 1 leak 0 cands 30/169
+  regrow2 done used 3/3 evals 579 t=420s
+REFINE2 ok: dropped Armour Break M 28348952 -> 29473493
+  regrow2 +1 (1/1) One Handed Damage [Normal] -> M 29473493 ehp 29885 D 0.000 t=423s | cost 1 delta 1 leak 0 cands 169/169 full
+  regrow2 done used 1/1 evals 169 t=423s
+  regrow2 +3 (3/3) Smash [Notable] -> M 29714469 ehp 29885 D 0.000 t=430s | cost 3 delta 3 leak 0 cands 517/517 full
+  regrow2 done used 3/3 evals 517 t=430s
+REFINE2 ok: dropped Fire Damage and Attack Damage M 29473493 -> 29714469
+  regrow2 +1 (1/1) Melee Damage [Normal] -> M 29714469 ehp 29885 D 0.000 t=433s | cost 1 delta 1 leak 0 cands 170/170 full
+  regrow2 done used 1/1 evals 170 t=433s
+  regrow2 +2 (2/3) Brutal [Notable] -> M 29459262 ehp 30047 D 0.000 t=440s | cost 2 delta 2 leak 0 cands 516/516 full
+  regrow2 +1 (3/3) Area Damage [Normal] -> M 29861254 ehp 30047 D 0.000 t=440s | cost 1 delta 1 leak 0 cands 35/171
+  regrow2 done used 3/3 evals 551 t=440s
+REFINE2 ok: dropped Armour Break and Physical Damage M 29714469 -> 29861254
+  regrow2 +1 (1/1) Area Damage [Normal] -> M 29861254 ehp 30047 D 0.000 t=443s | cost 1 delta 1 leak 0 cands 171/171 full
+  regrow2 done used 1/1 evals 171 t=443s
+  regrow2 +1 (1/1) Area Damage [Normal] -> M 29861254 ehp 30047 D 0.000 t=446s | cost 1 delta 1 leak 0 cands 171/171 full
+  regrow2 done used 1/1 evals 171 t=446s
+  regrow2 +4 (4/4) Impair [Notable] -> M 30303431 ehp 30047 D 0.000 t=454s | cost 4 delta 4 leak 0 cands 612/612 full
+  regrow2 done used 4/4 evals 612 t=454s
+REFINE2 ok: dropped Projectile Speed and Physical Damage M 29861254 -> 30303431
+CONVERT Strength (+16 to ws1, total 16) M 30303431 -> 30303431
+CONVERT Strength (+8 to ws1, total 24) M 30303431 -> 30303431
+CONVERT done main 123/123 ws1 24/24 cuts 0 M 30303431 D 0.000 t=454s
+WS2 stop: no gain left (cands 916)
+WS2 done used 0/24 evals 916 t=465s
+REPICK attr nodes 45: opt1/2/3 45/0/0 -> 45/0/0 (block nil, node changes 0) M 30303431 -> 30303431 EHP 30047 -> 30047 D 0.000 -> 0.000
+POINTS	main 123/123 ws1 24/24 ws2 0/24 ws3 0/0 asc 8/8	CountAllocNodes used 147 (incl. ws 24/0/0)	OK
+SPIRITCHK	M before fallback 30303431 after 30303431
+NOTABLES	23	Barbaric Strength; Bloodletting; Blurred Motion; Brutal; Crushing Verdict; Cull the Hordes; Deterioration; Fast Acting Toxins; Giantslayer; Heavy Weaponry; Impair; Lasting Trauma; Leather Bound Gauntlets; Non Lethal; Overwhelming Strike; Perfectly Placed Knife; Quick Sand; Rapier; Sand in the Eyes; Saqawal's Hide; Smash; Staggering Wounds; Wasting
+ASCNODES	Essence of Virtue; Gem Studded; Integrated Efficiency
+KEYSTONES	Crimson Assault
+RESULT	0005_Boneshatter_GemlingLegionnaire	Mercenary/Gemling Legionnaire	Boneshatter	lv 100	orig 1463905	new 30303431	dps% 2070.0	ehp% 145.3	ehpT 30000	surv OK	points OK main 123/123 ws 24/24 0/24	notables 23/0	attrExcess 403	jewels 2/4	evals 26189 steps 98	t 482s	M 30303431 | life 3818 es 304 mana 668 ehp 30047 | res 82/82/82/54 | str 418/144 dex 87/0 int 83/41 | spirit 100/100 | armour 13831 eva 1489
+DONE t=482s

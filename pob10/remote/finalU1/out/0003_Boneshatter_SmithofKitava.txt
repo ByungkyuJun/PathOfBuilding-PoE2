@@ -1,0 +1,198 @@
+BUILD	0003_Boneshatter_SmithofKitava	Warrior/Smith of Kitava	lv 100	tree 1_0 -> 1_0	main Boneshatter	metric FullDPS
+NORM	off: presetBossSkills=None	count->1: 
+ORIG	nodes 0+1 ws 0/0/0 (main = nodes - ws = 0) notables 0	M 999852 | life 2878 es 48 mana 571 ehp 14871 | res 75/75/75/54 | str 164/157 dex 110/0 int 57/5 | spirit 100/100 | armour 8625 eva 521
+JEWELPOOL	4 (socketed 0, item list 4)	Prism of Belief, Diamond; Gear Gen, Emerald; Gear Gen, Emerald; Gear Gen, Emerald
+TARGETS	ehp 30000 (minehp 30000, ehprel 0.70 x orig 14871)	res 75/75/75 (minres 75, capped at orig)	spirit free >= 0
+EMPTY	asc kept 1	main 0	M 999852 | life 2878 es 48 mana 571 ehp 14871 | res 75/75/75/54 | str 164/157 dex 110/0 int 57/5 | spirit 100/100 | armour 8625 eva 521
+BUDGET	main 123	ws 24/24/0
+PLAN	main skill weapon set 1	joint true	search cap 147
+ASC stop: no gain left (cands 22)
+ASC done used 0/7 evals 22 t=1s
+DPS1 +1 (1/66) Melee Damage [Normal] -> M 1043472 ehp 14871 D 5.043 t=2s | cost 1 delta 1 leak 0 cands 41/41 full
+DPS1 +1 (2/66) Melee Damage [Normal] -> M 1087090 ehp 14871 D 5.043 t=2s | cost 1 delta 1 leak 0 cands 51/51
+DPS1 +5 (7/66) Smash [Notable] -> M 1287735 ehp 14989 D 5.004 t=2s | cost 5 delta 5 leak 0 cands 38/52
+DPS1 +1 (8/66) Melee Damage [Normal] -> M 1331353 ehp 14989 D 5.004 t=3s | cost 1 delta 1 leak 0 cands 89/89
+DPS1 +1 (9/66) Area Damage [Normal] -> M 1374973 ehp 14989 D 5.004 t=3s | cost 1 delta 1 leak 0 cands 70/100
+DPS1 +7 (16/66) Impair [Notable] -> M 1649771 ehp 15102 D 4.966 t=5s | cost 7 delta 7 leak 0 cands 99/99 full
+DPS1 +2 (18/66) Reaving [Notable] -> M 1750085 ehp 15102 D 4.966 t=6s | cost 2 delta 2 leak 0 cands 208/208
+DPS1 +8 (26/66) Barbaric Strength [Notable] -> M 2162030 ehp 15507 D 4.831 t=7s | cost 8 delta 8 leak 0 cands 30/206
+DPS1 +4 (30/66) Impact Force [Notable] -> M 2419178 ehp 15569 D 4.810 t=9s | cost 4 delta 4 leak 0 cands 181/283
+DPS1 +5 (35/66) Battle Fever [Notable] -> M 2790436 ehp 15625 D 4.792 t=10s | cost 5 delta 5 leak 0 cands 126/310
+DPS1 +1 (36/66) Physical Damage [Normal] -> M 2860439 ehp 15625 D 4.792 t=11s | cost 1 delta 1 leak 0 cands 334/334 full
+DPS1 +5 (41/66) Cruel Fate [Notable] -> M 3163228 ehp 15799 D 4.734 t=12s | cost 5 delta 5 leak 0 cands 34/334
+DPS1 +1 (42/66) Critical Damage [Normal] -> M 3265664 ehp 15799 D 4.734 t=13s | cost 1 delta 1 leak 0 cands 135/389
+DPS1 +7 (49/66) In Your Face [Notable] -> M 3731785 ehp 16030 D 4.657 t=15s | cost 7 delta 7 leak 0 cands 38/391
+DPS1 +1 (50/66) Melee Damage [Normal] -> M 3811693 ehp 16030 D 4.657 t=16s | cost 1 delta 1 leak 0 cands 146/441
+DPS1 +8 (58/66) Lasting Trauma [Notable] -> M 4393556 ehp 16261 D 4.580 t=19s | cost 8 delta 8 leak 0 cands 439/439 full
+DPS1 +4 (62/66) Overwhelming Strike [Notable] -> M 5028375 ehp 16261 D 4.580 t=19s | cost 4 delta 4 leak 0 cands 143/419
+DPS1 +3 (65/66) Crushing Verdict [Notable] -> M 5572947 ehp 16261 D 4.580 t=20s | cost 3 delta 3 leak 0 cands 31/259
+DPS1 +1 (66/66) Area Damage [Normal] -> M 5657567 ehp 16261 D 4.580 t=20s | cost 1 delta 1 leak 0 cands 30/69
+DPS1 done used 66/66 evals 2263 t=20s
+  jalt-dps +3 (3/4) Blood Rush [Notable] -> M 5913345 ehp 16261 D 4.580 t=51s | cost 3 delta 3 leak 0 cands 255/255 full
+  jalt-dps +1 (4/4) Area Damage [Normal] -> M 6001797 ehp 16261 D 4.580 t=51s | cost 1 delta 1 leak 0 cands 30/69
+  jalt-dps done used 4/4 evals 285 t=51s
+  jalt-fix +4 (4/4) Projectile Bulwark [Notable] -> M 5657567 ehp 17946 D 4.018 t=54s | cost 4 delta 4 leak 0 cands 255/255 full
+  jalt-fix done used 4/4 evals 255 t=54s
+JEWEL alt Prism of Belief, Diamond: jewel+path 21.4% for 4 pts < tree 28.1% (fix) for the same points
+  jalt-dps +3 (3/6) Blood Rush [Notable] -> M 5913345 ehp 16261 D 4.580 t=78s | cost 3 delta 3 leak 0 cands 339/339 full
+  jalt-dps +1 (4/6) Area Damage [Normal] -> M 6001797 ehp 16261 D 4.580 t=78s | cost 1 delta 1 leak 0 cands 30/208
+  jalt-dps +1 (5/6) Melee Damage [Normal] -> M 6072558 ehp 16261 D 4.580 t=78s | cost 1 delta 1 leak 0 cands 30/179
+  jalt-dps +1 (6/6) Melee Damage [Normal] -> M 6143317 ehp 16261 D 4.580 t=79s | cost 1 delta 1 leak 0 cands 31/68
+  jalt-dps done used 6/6 evals 430 t=79s
+  jalt-fix +4 (4/6) Projectile Bulwark [Notable] -> M 5657567 ehp 17946 D 4.018 t=81s | cost 4 delta 4 leak 0 cands 339/339 full
+  jalt-fix +2 (6/6) Armour [Normal] -> M 5657567 ehp 18588 D 3.804 t=83s | cost 2 delta 2 leak 0 cands 180/180 full
+  jalt-fix done used 6/6 evals 519 t=83s
+JEWEL alt Gear Gen, Emerald: jewel+path 22.2% for 6 pts < tree 38.8% (fix) for the same points
+  jalt-dps +3 (3/6) Blood Rush [Notable] -> M 5913345 ehp 16261 D 4.580 t=100s | cost 3 delta 3 leak 0 cands 339/339 full
+  jalt-dps +1 (4/6) Area Damage [Normal] -> M 6001797 ehp 16261 D 4.580 t=100s | cost 1 delta 1 leak 0 cands 30/208
+  jalt-dps +1 (5/6) Melee Damage [Normal] -> M 6072558 ehp 16261 D 4.580 t=100s | cost 1 delta 1 leak 0 cands 30/179
+  jalt-dps +1 (6/6) Melee Damage [Normal] -> M 6143317 ehp 16261 D 4.580 t=101s | cost 1 delta 1 leak 0 cands 31/68
+  jalt-dps done used 6/6 evals 430 t=101s
+  jalt-fix +4 (4/6) Projectile Bulwark [Notable] -> M 5657567 ehp 17946 D 4.018 t=103s | cost 4 delta 4 leak 0 cands 339/339 full
+  jalt-fix +2 (6/6) Armour [Normal] -> M 5657567 ehp 18588 D 3.804 t=106s | cost 2 delta 2 leak 0 cands 180/180 full
+  jalt-fix done used 6/6 evals 519 t=106s
+JEWEL alt Gear Gen, Emerald: jewel+path 22.2% for 6 pts < tree 38.8% (fix) for the same points
+  jalt-dps +3 (3/6) Blood Rush [Notable] -> M 5913345 ehp 16261 D 4.580 t=115s | cost 3 delta 3 leak 0 cands 339/339 full
+  jalt-dps +1 (4/6) Area Damage [Normal] -> M 6001797 ehp 16261 D 4.580 t=115s | cost 1 delta 1 leak 0 cands 30/208
+  jalt-dps +1 (5/6) Melee Damage [Normal] -> M 6072558 ehp 16261 D 4.580 t=116s | cost 1 delta 1 leak 0 cands 30/179
+  jalt-dps +1 (6/6) Melee Damage [Normal] -> M 6143317 ehp 16261 D 4.580 t=116s | cost 1 delta 1 leak 0 cands 31/68
+  jalt-dps done used 6/6 evals 430 t=116s
+  jalt-fix +4 (4/6) Projectile Bulwark [Notable] -> M 5657567 ehp 17946 D 4.018 t=119s | cost 4 delta 4 leak 0 cands 339/339 full
+  jalt-fix +2 (6/6) Armour [Normal] -> M 5657567 ehp 18588 D 3.804 t=120s | cost 2 delta 2 leak 0 cands 180/180 full
+  jalt-fix done used 6/6 evals 519 t=120s
+JEWEL alt Gear Gen, Emerald: jewel+path 22.2% for 6 pts < tree 38.8% (fix) for the same points
+FIXKS	Ancestral Bond 8; Arcane Archery 23; Avatar of Fire 4; Blackflame Covenant 13; Blood Magic 1; Bulwark 7; Chaos Inoculation 21; Conduit 8; Crimson Assault 16; Eldritch Battery 19; Elemental Equilibrium 11; Embrace the Night 24; Emergency Aid 16; Eternal Youth 23; Giant's Blood 5; Glancing Blows 16; Heartstopper 27; Hollow Palm Technique 23; Indomitable Will 10; Iron Reflexes 12; Lord of the Wilds 4; Mind Over Matter 10; Necromantic Talisman 14; Oasis 18; Pain Attunement 6; Primal Hunger 2; Resolute Technique 3; Resonance 21; Ritual Cadence 16; Scarred Faith 3; Trarthan Ingenuity 13; Trusted Kinship 25; Unwavering Stance 1; Vaal Pact 11; Whispers of Doom 16; Wildsurge Incantation 9; Withering Disintegration 17; Zealot's Oath 6
+FIX start D 4.580 (ehp-46%) main left 81 (DPS1 share 0.6 of 147 free)
+FIX1 +4 (4/81) Projectile Bulwark [Notable] -> M 5657567 ehp 17946 D 4.018 t=125s | cost 4 delta 4 leak 0 cands 501/501 full
+FIX1 +3 (7/81) Prism Guard [Notable] -> M 5657567 ehp 19262 D 3.579 t=129s | cost 3 delta 3 leak 0 cands 498/498 full
+FIX1 +6 (13/81) Heavy Armour [Notable] -> M 5657567 ehp 21835 D 2.722 t=134s | cost 6 delta 6 leak 0 cands 498/498 full
+FIX1 +2 (15/81) Made to Last [Notable] -> M 5657567 ehp 22858 D 2.381 t=138s | cost 2 delta 2 leak 0 cands 540/540 full
+FIX1 +4 (19/81) Polished Iron [Notable] -> M 5657567 ehp 24767 D 1.744 t=142s | cost 4 delta 4 leak 0 cands 538/538 full
+FIX1 +8 (27/81) Barrier of Venarius [Notable] -> M 5657567 ehp 28456 D 0.515 t=148s | cost 8 delta 8 leak 0 cands 537/537 full
+FIX1 +1 (28/81) Armour [Normal] -> M 5657567 ehp 29235 D 0.255 t=153s | cost 1 delta 1 leak 0 cands 571/571 full
+FIX1 +2 (30/81) Armour [Normal] -> M 5657567 ehp 29929 D 0.000 t=157s | cost 2 delta 2 leak 0 cands 571/571 full
+FIX1 stop: constraints met
+FIX1 done used 30/81 evals 4254 t=157s
+FIX end D 0.000 () ok true main 96/147	M 5657567 | life 3228 es 75 mana 571 ehp 29929 | res 75/75/75/54 | str 319/157 dex 125/0 int 57/5 | spirit 100/100 | armour 20575 eva 521
+  jalt-dps +3 (3/4) Blood Rush [Notable] -> M 5913345 ehp 29929 D 0.000 t=180s | cost 3 delta 3 leak 0 cands 327/327 full
+  jalt-dps +1 (4/4) Attack Damage [Normal] -> M 6001797 ehp 29929 D 0.000 t=180s | cost 1 delta 1 leak 0 cands 30/92
+  jalt-dps done used 4/4 evals 357 t=180s
+JEWEL2 beats tree: Prism of Belief, Diamond 21.4% for 4 pts vs tree 6.1% (dps)
+JEWEL2 +4 (main 100) Prism of Belief, Diamond socket 58953 jewel 21.4% with path 21.4% (best of 8 sockets x 4 jewels) M 5657567 -> 6867527
+  jalt-dps +3 (3/5) Blood Rush [Notable] -> M 7178050 ehp 29929 D 0.000 t=198s | cost 3 delta 3 leak 0 cands 362/362 full
+  jalt-dps +1 (4/5) Melee and Stun [Normal] -> M 7285407 ehp 29929 D 0.000 t=199s | cost 1 delta 1 leak 0 cands 30/237
+  jalt-dps +1 (5/5) Attack Damage [Normal] -> M 7392759 ehp 29929 D 0.000 t=199s | cost 1 delta 1 leak 0 cands 32/95
+  jalt-dps done used 5/5 evals 424 t=199s
+JEWEL2 beats tree: Gear Gen, Emerald 11.8% for 5 pts vs tree 7.6% (dps)
+JEWEL2 +5 (main 105) Gear Gen, Emerald socket 27860 jewel 11.8% with path 11.8% (best of 8 sockets x 3 jewels) M 6867527 -> 7680405
+  jalt-dps +3 (3/5) Blood Rush [Notable] -> M 8014573 ehp 29929 D 0.000 t=213s | cost 3 delta 3 leak 0 cands 360/360 full
+  jalt-dps +1 (4/5) Area Damage [Normal] -> M 8129287 ehp 29929 D 0.000 t=214s | cost 1 delta 1 leak 0 cands 30/237
+  jalt-dps +1 (5/5) Melee and Stun [Normal] -> M 8244005 ehp 29929 D 0.000 t=214s | cost 1 delta 1 leak 0 cands 30/94
+  jalt-dps done used 5/5 evals 420 t=214s
+JEWEL2 beats tree: Gear Gen, Emerald 11.3% for 5 pts vs tree 7.3% (dps)
+JEWEL2 +5 (main 110) Gear Gen, Emerald socket 26725 jewel 11.3% with path 11.3% (best of 8 sockets x 2 jewels) M 7680405 -> 8546490
+  jalt-dps +3 (3/5) Blood Rush [Notable] -> M 8905818 ehp 29929 D 0.000 t=223s | cost 3 delta 3 leak 0 cands 358/358 full
+  jalt-dps +1 (4/5) Attack Damage [Normal] -> M 9028036 ehp 29929 D 0.000 t=224s | cost 1 delta 1 leak 0 cands 30/237
+  jalt-dps +1 (5/5) Melee and Stun [Normal] -> M 9150252 ehp 29929 D 0.000 t=224s | cost 1 delta 1 leak 0 cands 32/96
+  jalt-dps done used 5/5 evals 420 t=224s
+JEWEL2 beats tree: Gear Gen, Emerald 11.0% for 5 pts vs tree 7.1% (dps)
+JEWEL2 +5 (main 115) Gear Gen, Emerald socket 15484 jewel 11.0% with path 11.0% (best of 8 sockets x 1 jewels) M 8546490 -> 9489349
+DPS3 +9 (9/32) Direct Approach [Notable] -> M 10689211 ehp 30470 D 0.000 t=231s | cost 9 delta 9 leak 0 cands 566/566 full
+DPS3 +1 (10/32) Critical Damage [Normal] -> M 10950700 ehp 30470 D 0.000 t=233s | cost 1 delta 1 leak 0 cands 214/686
+DPS3 +3 (13/32) Personal Touch [Notable] -> M 11455836 ehp 30470 D 0.000 t=234s | cost 3 delta 3 leak 0 cands 31/685
+DPS3 +3 (16/32) Blood Rush [Notable] -> M 11900165 ehp 30470 D 0.000 t=234s | cost 3 delta 3 leak 0 cands 33/683
+DPS3 +1 (17/32) Area Damage [Normal] -> M 12050088 ehp 30470 D 0.000 t=235s | cost 1 delta 1 leak 0 cands 30/676
+DPS3 +8 (25/32) Dangerous Blossom [Notable] -> M 13255487 ehp 30821 D 0.000 t=242s | cost 8 delta 8 leak 0 cands 672/672 full
+DPS3 +6 (31/32) Constricting [Notable] -> M 14261483 ehp 31000 D 0.000 t=244s | cost 6 delta 6 leak 0 cands 129/595
+DPS3 +1 (32/32) Melee and Stun [Normal] -> M 14426403 ehp 31000 D 0.000 t=245s | cost 1 delta 1 leak 0 cands 39/134
+DPS3 done used 32/32 evals 1714 t=245s
+  regrow +1 (1/2) Attack Damage [Normal] -> M 14591323 ehp 30282 D 0.000 t=249s | cost 1 delta 1 leak 0 cands 337/337 full
+  regrow +1 (2/2) Physical Damage and Reduced Duration [Normal] -> M 14723261 ehp 30282 D 0.000 t=249s | cost 1 delta 1 leak 0 cands 32/136
+  regrow done used 2/2 evals 369 t=249s
+REFINE ok: dropped Armour (removed 2) M 14426403 -> 14723261 D 0.000 -> 0.000 t=249s
+  regrow +1 (1/1) Attack and Minion Damage [Normal] -> M 14723261 ehp 30282 D 0.000 t=251s | cost 1 delta 1 leak 0 cands 136/136 full
+  regrow done used 1/1 evals 136 t=251s
+REFINE no: Physical Damage and Reduced Duration (removed 1) M 14723261 vs 14723261 D 0.000 vs 0.000
+  regrow +6 (6/7) Constricting [Notable] -> M 14591323 ehp 30282 D 0.000 t=258s | cost 6 delta 6 leak 0 cands 597/597 full
+  regrow +1 (7/7) Physical Damage and Reduced Duration [Normal] -> M 14723261 ehp 30282 D 0.000 t=259s | cost 1 delta 1 leak 0 cands 39/136
+  regrow done used 7/7 evals 636 t=259s
+REFINE no: Strength (removed 7) M 14723261 vs 14723261 D 0.000 vs 0.000
+  regrow +1 (1/1) Melee and Stun [Normal] -> M 14723261 ehp 30282 D 0.000 t=262s | cost 1 delta 1 leak 0 cands 135/135 full
+  regrow done used 1/1 evals 135 t=262s
+REFINE no: Melee and Stun (removed 1) M 14723261 vs 14723261 D 0.000 vs 0.000
+  regrow +1 (1/1) Area Damage [Normal] -> M 14723261 ehp 30282 D 0.000 t=264s | cost 1 delta 1 leak 0 cands 137/137 full
+  regrow done used 1/1 evals 137 t=264s
+REFINE no: Area Damage (removed 1) M 14723261 vs 14723261 D 0.000 vs 0.000
+  regrow +1 (1/1) Attack Damage [Normal] -> M 14723261 ehp 30282 D 0.000 t=267s | cost 1 delta 1 leak 0 cands 135/135 full
+  regrow done used 1/1 evals 135 t=267s
+REFINE no: Attack Damage (removed 1) M 14723261 vs 14723261 D 0.000 vs 0.000
+  regrow +1 (1/1) Area Damage [Normal] -> M 14723261 ehp 30282 D 0.000 t=270s | cost 1 delta 1 leak 0 cands 137/137 full
+  regrow done used 1/1 evals 137 t=270s
+REFINE no: Area Damage (removed 1) M 14723261 vs 14723261 D 0.000 vs 0.000
+REFINE done ok 1 tries 7 t=270s
+  swapcand Desensitisation [Notable] dist 8 need 8 gain 6.2% loss 8.6% freeable 166
+  swapcand Fast Acting Toxins [Notable] dist 20 need 20 gain 14.4% loss 25.7% freeable 166
+  swapcand Perfectly Placed Knife [Notable] dist 19 need 19 gain 21.1% loss 25.7% freeable 166
+  swapcand Sand in the Eyes [Notable] dist 15 need 15 gain 5.3% loss 18.0% freeable 166
+  swapcand Throatseeker [Notable] dist 22 need 22 gain 10.6% loss 25.7% freeable 166
+  swapcand Chakra of Thought [Notable] dist 19 need 19 gain 5.6% loss 25.7% freeable 166
+  swapcand Wasting [Notable] dist 20 need 20 gain 7.6% loss 25.7% freeable 166
+  swapcand Bringer of Order [Notable] dist 11 need 11 gain 6.7% loss 12.0% freeable 166
+  swapcand Material Solidification [Notable] dist 24 need 24 gain 9.9% loss 29.6% freeable 166
+  swapcand Shatter Palm [Notable] dist 22 need 22 gain 6.1% loss 25.7% freeable 166
+  swapcand Barbed Head [Notable] dist 20 need 20 gain 8.5% loss 25.7% freeable 166
+  swapcand Staggering Wounds [Notable] dist 16 need 16 gain 7.3% loss 18.0% freeable 166
+  swapcand Strike Fast [Notable] dist 23 need 23 gain 6.5% loss 29.6% freeable 166
+  swapcand Slicing Stance [Notable] dist 15 need 15 gain 8.7% loss 18.0% freeable 166
+  swapcand Blade Flurry [Notable] dist 14 need 14 gain 6.1% loss 18.0% freeable 166
+  swapcand Giantslayer [Notable] dist 16 need 16 gain 8.0% loss 18.0% freeable 166
+  swapcand Strike True [Notable] dist 23 need 23 gain 11.3% loss 29.6% freeable 166
+  swapcand Ossification [Notable] dist 8 need 8 gain 6.8% loss 8.6% freeable 166
+  swapcand Heart of the Brave [Notable] dist 10 need 10 gain 6.2% loss 10.9% freeable 166
+  swapcand Rapier [Notable] dist 11 need 11 gain 8.2% loss 12.0% freeable 166
+  swapcand Honed Blade [Notable] dist 23 need 23 gain 7.8% loss 29.6% freeable 166
+  swapcand Unexpected Finesse [Notable] dist 16 need 16 gain 5.2% loss 18.0% freeable 166
+  swapcand Moment of Truth [Notable] dist 14 need 14 gain 10.9% loss 18.0% freeable 166
+  swapcand Deterioration [Notable] dist 18 need 18 gain 11.0% loss 25.7% freeable 166
+  swapcand Bleeding Out [Notable] dist 15 need 15 gain 5.3% loss 18.0% freeable 166
+  swapcand Intense Dose [Notable] dist 19 need 19 gain 7.6% loss 25.7% freeable 166
+  swapcand Concussive Attack [Notable] dist 16 need 16 gain 6.2% loss 18.0% freeable 166
+  swapcand Bloodletting [Notable] dist 8 need 8 gain 8.3% loss 8.6% freeable 166
+  swapcand Coated Arms [Notable] dist 14 need 14 gain 6.2% loss 18.0% freeable 166
+  swapcand Quick Sand [Notable] dist 15 need 15 gain 5.6% loss 18.0% freeable 166
+  swapcand Stomped [Notable] dist 11 need 11 gain 9.3% loss 12.0% freeable 166
+  swapcand Reaching Strike [Notable] dist 25 need 25 gain 5.9% loss 29.6% freeable 166
+BIGSWAP stop: no target beats its cost
+BIGSWAP done ok 0 tries 0 t=278s
+  jregrow +1 (1/2) Attack and Minion Damage [Normal] -> M 12238589 ehp 30282 D 0.000 t=281s | cost 1 delta 1 leak 0 cands 336/336 full
+  jregrow +1 (2/2) Attack and Minion Damage [Normal] -> M 12347292 ehp 30282 D 0.000 t=282s | cost 1 delta 1 leak 0 cands 32/136
+  jregrow done used 2/2 evals 368 t=282s
+JEWELDROP no: Prism of Belief, Diamond (socket 58953, removed 2) M 12347292 vs 14723261 D 0.000 vs 0.000
+  jregrow +1 (1/1) Attack and Minion Damage [Normal] -> M 13528166 ehp 30282 D 0.000 t=283s | cost 1 delta 1 leak 0 cands 135/135 full
+  jregrow done used 1/1 evals 135 t=283s
+JEWELDROP no: Gear Gen, Emerald (socket 27860, removed 1) M 13528166 vs 14723261 D 0.000 vs 0.000
+  jregrow +1 (1/2) Attack and Minion Damage [Normal] -> M 13528166 ehp 30282 D 0.000 t=287s | cost 1 delta 1 leak 0 cands 337/337 full
+  jregrow +1 (2/2) Attack and Minion Damage [Normal] -> M 13652451 ehp 30282 D 0.000 t=288s | cost 1 delta 1 leak 0 cands 32/137
+  jregrow done used 2/2 evals 369 t=288s
+JEWELDROP no: Gear Gen, Emerald (socket 26725, removed 2) M 13652451 vs 14723261 D 0.000 vs 0.000
+  jregrow +1 (1/1) Attack and Minion Damage [Normal] -> M 13528166 ehp 30282 D 0.000 t=289s | cost 1 delta 1 leak 0 cands 136/136 full
+  jregrow done used 1/1 evals 136 t=289s
+JEWELDROP no: Gear Gen, Emerald (socket 15484, removed 1) M 13528166 vs 14723261 D 0.000 vs 0.000
+JEWELDROP done ok 0 tries 4 t=290s
+CONVERT Strength (+24 to ws1, total 24) M 14723261 -> 14723261
+CONVERT done main 123/123 ws1 24/24 cuts 0 M 14723261 D 0.000 t=290s
+WS2 stop: no gain left (cands 726)
+WS2 done used 0/24 evals 726 t=297s
+ASC2 stop: no gain left (cands 22)
+ASC2 done used 0/7 evals 22 t=298s
+ASC3 +1 (1/7) Strength [Normal] -> M 14723261 ehp 30609 D 0.000 t=298s | cost 1 delta 1 leak 0 cands 22/22 full
+ASC3 stop: no gain left (cands 21)
+ASC3 done used 1/7 evals 64 t=299s
+REPICK attr nodes 38: opt1/2/3 38/0/0 -> 38/0/0 (block nil, node changes 0) M 14723261 -> 14723261 EHP 30609 -> 30609 D 0.000 -> 0.000
+POINTS	main 123/123 ws1 24/24 ws2 0/24 ws3 0/0 asc 2/8	CountAllocNodes used 147 (incl. ws 24/0/0)	OK
+SPIRITCHK	M before fallback 14723261 after 14723261
+NOTABLES	27	Barbaric Strength; Barrier of Venarius; Battle Fever; Blood Rush; Brutal; Constricting; Cruel Fate; Crushing Verdict; Dangerous Blossom; Direct Approach; Heavy Armour; Impact Force; Impair; In Your Face; Lasting Trauma; Made to Last; Overwhelming Strike; Personal Touch; Polished Iron; Price of Freedom; Primal Rage; Prism Guard; Projectile Bulwark; Reaving; Skullcrusher; Smash; Tukohama's Fury
+ASCNODES	
+KEYSTONES	
+RESULT	0003_Boneshatter_SmithofKitava	Warrior/Smith of Kitava	Boneshatter	lv 100	orig 999852	new 14723261	dps% 1472.5	ehp% 205.8	ehpT 30000	surv OK	points OK main 123/123 ws 24/24 0/24	notables 27/0	attrExcess 418	jewels 4/4	evals 18587 steps 83	t 312s	M 14723261 | life 3407 es 75 mana 571 ehp 30609 | res 75/75/75/54 | str 398/157 dex 125/0 int 57/5 | spirit 100/100 | armour 19567 eva 521
+DONE t=312s

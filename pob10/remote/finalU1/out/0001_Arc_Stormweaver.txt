@@ -1,0 +1,207 @@
+BUILD	0001_Arc_Stormweaver	Sorceress/Stormweaver	lv 100	tree 1_0 -> 1_0	main Arc	metric FullDPS
+NORM	off: presetBossSkills=None	count->1: 
+ORIG	nodes 0+5 ws 0/0/0 (main = nodes - ws = 0) notables 0	M 138343 | life 2161 es 1247 mana 830 ehp 13286 | res 82/82/82/81 | str 83/59 dex 83/59 int 160/157 | spirit 40/100 | armour 3683 eva 943
+JEWELPOOL	4 (socketed 0, item list 4)	Prism of Belief, Diamond; Gear Gen, Diamond; Gear Gen, Diamond; Gear Gen, Diamond
+TARGETS	ehp 30000 (minehp 30000, ehprel 0.70 x orig 13286)	res 75/75/75 (minres 75, capped at orig)	spirit free >= 0
+EMPTY	asc kept 5	main 0	M 138343 | life 2161 es 1247 mana 830 ehp 13286 | res 82/82/82/81 | str 83/59 dex 83/59 int 160/157 | spirit 40/100 | armour 3683 eva 943
+BUDGET	main 123	ws 24/24/0
+PLAN	main skill weapon set 1	joint true	search cap 147
+ASC stop: no gain left (cands 13)
+ASC done used 0/3 evals 13 t=1s
+DPS1 +2 (2/66) Spell Damage [Normal] -> M 145206 ehp 13286 D 5.571 t=2s | cost 2 delta 2 leak 0 cands 43/43 full
+DPS1 +5 (7/66) Practiced Signs [Notable] -> M 159712 ehp 13286 D 5.571 t=2s | cost 5 delta 5 leak 0 cands 62/62
+DPS1 +1 (8/66) Spell Damage [Normal] -> M 162595 ehp 13286 D 5.571 t=3s | cost 1 delta 1 leak 0 cands 108/108
+DPS1 +1 (9/66) Spell Damage [Normal] -> M 165480 ehp 13286 D 5.571 t=3s | cost 1 delta 1 leak 0 cands 30/107
+DPS1 +8 (17/66) Breath of Lightning [Notable] -> M 186082 ehp 13493 D 5.502 t=5s | cost 8 delta 8 leak 0 cands 30/106
+DPS1 +6 (23/66) Direct Approach [Notable] -> M 211392 ehp 13620 D 5.460 t=7s | cost 6 delta 6 leak 0 cands 199/199 full
+DPS1 +1 (24/66) Critical Damage [Normal] -> M 216815 ehp 13620 D 5.460 t=8s | cost 1 delta 1 leak 0 cands 169/275
+DPS1 +5 (29/66) Sacrificial Blood [Notable] -> M 244210 ehp 13704 D 5.432 t=9s | cost 5 delta 5 leak 0 cands 31/274
+DPS1 +2 (31/66) Spell and Minion Damage [Normal] -> M 253660 ehp 13704 D 5.432 t=10s | cost 2 delta 2 leak 0 cands 152/314
+DPS1 +1 (32/66) Spell and Minion Damage [Normal] -> M 258383 ehp 13704 D 5.432 t=10s | cost 1 delta 1 leak 0 cands 33/312
+DPS1 +5 (37/66) Potent Incantation [Notable] -> M 280492 ehp 13744 D 5.419 t=11s | cost 5 delta 5 leak 0 cands 311/311 full
+DPS1 +1 (38/66) Spell Critical Damage [Normal] -> M 287508 ehp 13744 D 5.419 t=12s | cost 1 delta 1 leak 0 cands 132/333
+DPS1 +2 (40/66) Critical Overload [Notable] -> M 303879 ehp 13744 D 5.419 t=12s | cost 2 delta 2 leak 0 cands 33/332
+DPS1 +3 (43/66) Hastening Barrier [Notable] -> M 318736 ehp 13744 D 5.419 t=13s | cost 3 delta 3 leak 0 cands 30/330
+DPS1 +6 (49/66) Spiral into Mania [Notable] -> M 348448 ehp 13841 D 5.386 t=14s | cost 6 delta 6 leak 0 cands 30/324
+DPS1 +3 (52/66) All Natural [Notable] -> M 364335 ehp 13841 D 5.386 t=15s | cost 3 delta 3 leak 0 cands 321/321 full
+DPS1 +7 (59/66) Overzealous [Notable] -> M 403875 ehp 13925 D 5.358 t=16s | cost 7 delta 7 leak 0 cands 64/333
+DPS1 +6 (65/66) Bringer of Order [Notable] -> M 442059 ehp 13965 D 5.345 t=17s | cost 6 delta 6 leak 0 cands 105/267
+DPS1 +1 (66/66) Sentinels [Normal] -> M 448419 ehp 13965 D 5.345 t=17s | cost 1 delta 1 leak 0 cands 36/53
+DPS1 done used 66/66 evals 1919 t=17s
+  jalt-dps +2 (2/8) Stormcharged [Notable] -> M 460962 ehp 13965 D 5.345 t=50s | cost 2 delta 2 leak 0 cands 318/318 full
+  jalt-dps +4 (6/8) Dimensional Weakspot [Notable] -> M 480706 ehp 13965 D 5.345 t=50s | cost 4 delta 4 leak 0 cands 32/246
+  jalt-dps +1 (7/8) Cast Speed [Normal] -> M 485611 ehp 13965 D 5.345 t=51s | cost 1 delta 1 leak 0 cands 34/133
+  jalt-dps +1 (8/8) Cast Speed [Normal] -> M 490517 ehp 13965 D 5.345 t=51s | cost 1 delta 1 leak 0 cands 31/56
+  jalt-dps done used 8/8 evals 415 t=51s
+  jalt-fix +2 (2/8) Mind Over Matter [Keystone] -> M 448419 ehp 17403 D 4.199 t=55s | cost 2 delta 2 leak 0 cands 318/318 full
+  jalt-fix +3 (5/8) Heavy Buffer [Notable] -> M 448419 ehp 19494 D 3.502 t=57s | cost 3 delta 3 leak 0 cands 250/250 full
+  jalt-fix +2 (7/8) Pure Energy [Notable] -> M 453122 ehp 20575 D 3.142 t=58s | cost 2 delta 2 leak 0 cands 162/162 full
+  jalt-fix +1 (8/8) Energy Shield [Normal] -> M 453122 ehp 21070 D 2.977 t=59s | cost 1 delta 1 leak 0 cands 61/61 full
+  jalt-fix done used 8/8 evals 791 t=59s
+JEWEL alt Prism of Belief, Diamond: jewel+path 93.6% for 8 pts < tree 119.5% (fix) for the same points
+  jalt-dps +2 (2/8) Stormcharged [Notable] -> M 460962 ehp 13965 D 5.345 t=84s | cost 2 delta 2 leak 0 cands 318/318 full
+  jalt-dps +4 (6/8) Dimensional Weakspot [Notable] -> M 480706 ehp 13965 D 5.345 t=84s | cost 4 delta 4 leak 0 cands 32/246
+  jalt-dps +1 (7/8) Cast Speed [Normal] -> M 485611 ehp 13965 D 5.345 t=85s | cost 1 delta 1 leak 0 cands 34/133
+  jalt-dps +1 (8/8) Cast Speed [Normal] -> M 490517 ehp 13965 D 5.345 t=85s | cost 1 delta 1 leak 0 cands 31/56
+  jalt-dps done used 8/8 evals 415 t=85s
+  jalt-fix +2 (2/8) Mind Over Matter [Keystone] -> M 448419 ehp 17403 D 4.199 t=88s | cost 2 delta 2 leak 0 cands 318/318 full
+  jalt-fix +3 (5/8) Heavy Buffer [Notable] -> M 448419 ehp 19494 D 3.502 t=90s | cost 3 delta 3 leak 0 cands 250/250 full
+  jalt-fix +2 (7/8) Pure Energy [Notable] -> M 453122 ehp 20575 D 3.142 t=91s | cost 2 delta 2 leak 0 cands 162/162 full
+  jalt-fix +1 (8/8) Energy Shield [Normal] -> M 453122 ehp 21070 D 2.977 t=92s | cost 1 delta 1 leak 0 cands 61/61 full
+  jalt-fix done used 8/8 evals 791 t=92s
+JEWEL alt Gear Gen, Diamond: jewel+path 53.2% for 8 pts < tree 119.5% (fix) for the same points
+  jalt-dps +2 (2/8) Stormcharged [Notable] -> M 460962 ehp 13965 D 5.345 t=110s | cost 2 delta 2 leak 0 cands 318/318 full
+  jalt-dps +4 (6/8) Dimensional Weakspot [Notable] -> M 480706 ehp 13965 D 5.345 t=110s | cost 4 delta 4 leak 0 cands 32/246
+  jalt-dps +1 (7/8) Cast Speed [Normal] -> M 485611 ehp 13965 D 5.345 t=110s | cost 1 delta 1 leak 0 cands 34/133
+  jalt-dps +1 (8/8) Cast Speed [Normal] -> M 490517 ehp 13965 D 5.345 t=111s | cost 1 delta 1 leak 0 cands 31/56
+  jalt-dps done used 8/8 evals 415 t=111s
+  jalt-fix +2 (2/8) Mind Over Matter [Keystone] -> M 448419 ehp 17403 D 4.199 t=113s | cost 2 delta 2 leak 0 cands 318/318 full
+  jalt-fix +3 (5/8) Heavy Buffer [Notable] -> M 448419 ehp 19494 D 3.502 t=116s | cost 3 delta 3 leak 0 cands 250/250 full
+  jalt-fix +2 (7/8) Pure Energy [Notable] -> M 453122 ehp 20575 D 3.142 t=117s | cost 2 delta 2 leak 0 cands 162/162 full
+  jalt-fix +1 (8/8) Energy Shield [Normal] -> M 453122 ehp 21070 D 2.977 t=118s | cost 1 delta 1 leak 0 cands 61/61 full
+  jalt-fix done used 8/8 evals 791 t=118s
+JEWEL alt Gear Gen, Diamond: jewel+path 51.5% for 8 pts < tree 119.5% (fix) for the same points
+  jalt-dps +2 (2/8) Stormcharged [Notable] -> M 460962 ehp 13965 D 5.345 t=127s | cost 2 delta 2 leak 0 cands 318/318 full
+  jalt-dps +4 (6/8) Dimensional Weakspot [Notable] -> M 480706 ehp 13965 D 5.345 t=127s | cost 4 delta 4 leak 0 cands 32/246
+  jalt-dps +1 (7/8) Cast Speed [Normal] -> M 485611 ehp 13965 D 5.345 t=128s | cost 1 delta 1 leak 0 cands 34/133
+  jalt-dps +1 (8/8) Cast Speed [Normal] -> M 490517 ehp 13965 D 5.345 t=128s | cost 1 delta 1 leak 0 cands 31/56
+  jalt-dps done used 8/8 evals 415 t=128s
+  jalt-fix +2 (2/8) Mind Over Matter [Keystone] -> M 448419 ehp 17403 D 4.199 t=131s | cost 2 delta 2 leak 0 cands 318/318 full
+  jalt-fix +3 (5/8) Heavy Buffer [Notable] -> M 448419 ehp 19494 D 3.502 t=133s | cost 3 delta 3 leak 0 cands 250/250 full
+  jalt-fix +2 (7/8) Pure Energy [Notable] -> M 453122 ehp 20575 D 3.142 t=135s | cost 2 delta 2 leak 0 cands 162/162 full
+  jalt-fix +1 (8/8) Energy Shield [Normal] -> M 453122 ehp 21070 D 2.977 t=135s | cost 1 delta 1 leak 0 cands 61/61 full
+  jalt-fix done used 8/8 evals 791 t=135s
+JEWEL alt Gear Gen, Diamond: jewel+path 51.5% for 8 pts < tree 119.5% (fix) for the same points
+FIXKS	Ancestral Bond 1; Arcane Archery 15; Avatar of Fire 11; Blackflame Covenant 5; Blood Magic 9; Bulwark 20; Chaos Inoculation 12; Conduit 1; Crimson Assault 24; Eldritch Battery 10; Elemental Equilibrium 3; Embrace the Night 15; Emergency Aid 26; Eternal Youth 14; Giant's Blood 15; Glancing Blows 26; Heartstopper 20; Hollow Palm Technique 14; Indomitable Will 2; Iron Reflexes 22; Lord of the Wilds 4; Mind Over Matter 2; Necromantic Talisman 6; Oasis 24; Pain Attunement 2; Primal Hunger 6; Resolute Technique 15; Resonance 12; Ritual Cadence 7; Scarred Faith 6; Trarthan Ingenuity 25; Trusted Kinship 22; Unwavering Stance 16; Vaal Pact 24; Whispers of Doom 8; Wildsurge Incantation 3; Withering Disintegration 9; Zealot's Oath 4
+FIX start D 5.345 (ehp-53%) main left 81 (DPS1 share 0.6 of 147 free)
+FIX1 +2 (2/81) Mind Over Matter [Keystone] -> M 448419 ehp 17403 D 4.199 t=140s | cost 2 delta 2 leak 0 cands 405/405 full
+FIX1 +3 (5/81) Heavy Buffer [Notable] -> M 448419 ehp 19494 D 3.502 t=143s | cost 3 delta 3 leak 0 cands 409/409 full
+FIX1 +2 (7/81) Pure Energy [Notable] -> M 453122 ehp 20575 D 3.142 t=146s | cost 2 delta 2 leak 0 cands 410/410 full
+FIX1 +2 (9/81) Energy Shield and Armour applies to Elemental Damage Hits [Normal] -> M 453122 ehp 21665 D 2.778 t=149s | cost 2 delta 2 leak 0 cands 419/419 full
+FIX1 +7 (16/81) Spiral into Depression [Notable] -> M 453122 ehp 25287 D 1.571 t=153s | cost 7 delta 7 leak 0 cands 419/419 full
+FIX1 +1 (17/81) Energy Shield and Armour applies to Elemental Damage Hits [Normal] -> M 453122 ehp 25977 D 1.341 t=157s | cost 1 delta 1 leak 0 cands 436/436 full
+FIX1 +6 (23/81) Enhanced Barrier [Notable] -> M 453122 ehp 29322 D 0.226 t=162s | cost 6 delta 6 leak 0 cands 435/435 full
+FIX1 +1 (24/81) Energy Shield [Normal] -> M 453122 ehp 29936 D 0.000 t=166s | cost 1 delta 1 leak 0 cands 481/481 full
+FIX1 stop: constraints met
+FIX1 done used 24/81 evals 3414 t=166s
+FIX end D 0.000 () ok true main 90/147	M 453122 | life 2262 es 4031 mana 872 ehp 29936 | res 82/82/82/82 | str 188/59 dex 93/59 int 180/157 | spirit 40/100 | armour 4905 eva 943
+  jalt-dps +5 (5/5) Cruel Fate [Notable] -> M 484509 ehp 30100 D 0.000 t=197s | cost 5 delta 5 leak 0 cands 273/273 full
+  jalt-dps done used 5/5 evals 273 t=197s
+JEWEL2 beats tree: Prism of Belief, Diamond 49.0% for 5 pts vs tree 6.9% (dps)
+JEWEL2 +5 (main 95) Prism of Belief, Diamond socket 38615 jewel 49.0% with path 49.0% (best of 8 sockets x 4 jewels) M 453122 -> 675183
+  jalt-dps +1 (1/5) Desensitisation [Notable] -> M 701165 ehp 30040 D 0.000 t=225s | cost 1 delta 1 leak 0 cands 276/276 full
+  jalt-dps +2 (3/5) Spell Critical Damage [Normal] -> M 732344 ehp 30040 D 0.000 t=225s | cost 2 delta 2 leak 0 cands 34/244
+  jalt-dps +1 (4/5) Critical Damage [Normal] -> M 747933 ehp 30040 D 0.000 t=225s | cost 1 delta 1 leak 0 cands 32/185
+  jalt-dps +1 (5/5) Cast Speed [Normal] -> M 755697 ehp 30040 D 0.000 t=226s | cost 1 delta 1 leak 0 cands 32/78
+  jalt-dps done used 5/5 evals 374 t=226s
+JEWEL2 alt Gear Gen, Diamond: jewel+path 8.6% for 5 pts < tree 11.9% (dps) for the same points
+  jalt-dps +1 (1/8) Desensitisation [Notable] -> M 701165 ehp 30040 D 0.000 t=244s | cost 1 delta 1 leak 0 cands 398/398 full
+  jalt-dps +2 (3/8) Spell Critical Damage [Normal] -> M 732344 ehp 30040 D 0.000 t=245s | cost 2 delta 2 leak 0 cands 34/352
+  jalt-dps +1 (4/8) Critical Damage [Normal] -> M 747933 ehp 30040 D 0.000 t=245s | cost 1 delta 1 leak 0 cands 35/279
+  jalt-dps +2 (6/8) Stormcharged [Notable] -> M 768637 ehp 30040 D 0.000 t=245s | cost 2 delta 2 leak 0 cands 37/247
+  jalt-dps +2 (8/8) Spell Critical Damage [Normal] -> M 784658 ehp 30040 D 0.000 t=246s | cost 2 delta 2 leak 0 cands 32/187
+  jalt-dps done used 8/8 evals 536 t=246s
+JEWEL2 alt Gear Gen, Diamond: jewel+path 11.2% for 8 pts < tree 16.2% (dps) for the same points
+  jalt-dps +1 (1/8) Desensitisation [Notable] -> M 701165 ehp 30040 D 0.000 t=256s | cost 1 delta 1 leak 0 cands 398/398 full
+  jalt-dps +2 (3/8) Spell Critical Damage [Normal] -> M 732344 ehp 30040 D 0.000 t=256s | cost 2 delta 2 leak 0 cands 34/352
+  jalt-dps +1 (4/8) Critical Damage [Normal] -> M 747933 ehp 30040 D 0.000 t=257s | cost 1 delta 1 leak 0 cands 35/279
+  jalt-dps +2 (6/8) Stormcharged [Notable] -> M 768637 ehp 30040 D 0.000 t=257s | cost 2 delta 2 leak 0 cands 37/247
+  jalt-dps +2 (8/8) Spell Critical Damage [Normal] -> M 784658 ehp 30040 D 0.000 t=257s | cost 2 delta 2 leak 0 cands 32/187
+  jalt-dps done used 8/8 evals 536 t=257s
+JEWEL2 alt Gear Gen, Diamond: jewel+path 11.2% for 8 pts < tree 16.2% (dps) for the same points
+DPS3 +1 (1/52) Desensitisation [Notable] -> M 701165 ehp 30040 D 0.000 t=262s | cost 1 delta 1 leak 0 cands 481/481 full
+DPS3 +2 (3/52) Spell Critical Damage [Normal] -> M 732344 ehp 30040 D 0.000 t=262s | cost 2 delta 2 leak 0 cands 34/482
+DPS3 +1 (4/52) Critical Damage [Normal] -> M 747933 ehp 30040 D 0.000 t=263s | cost 1 delta 1 leak 0 cands 46/485
+DPS3 +2 (6/52) Stormcharged [Notable] -> M 768637 ehp 30040 D 0.000 t=264s | cost 2 delta 2 leak 0 cands 58/492
+DPS3 +7 (13/52) Arcane Nature [Notable] -> M 839701 ehp 30204 D 0.000 t=265s | cost 7 delta 7 leak 0 cands 32/492
+DPS3 +3 (16/52) Cruel Fate [Notable] -> M 892208 ehp 30248 D 0.000 t=270s | cost 3 delta 3 leak 0 cands 545/545 full
+DPS3 +1 (17/52) Critical Damage [Normal] -> M 909710 ehp 30248 D 0.000 t=272s | cost 1 delta 1 leak 0 cands 92/555
+DPS3 +3 (20/52) Sling Shots [Notable] -> M 957296 ehp 30248 D 0.000 t=272s | cost 3 delta 3 leak 0 cands 37/557
+DPS3 +3 (23/52) Lasting Incantations [Notable] -> M 1004880 ehp 30248 D 0.000 t=273s | cost 3 delta 3 leak 0 cands 32/556
+DPS3 +1 (24/52) Spell Damage [Normal] -> M 1019155 ehp 30248 D 0.000 t=273s | cost 1 delta 1 leak 0 cands 33/554
+DPS3 +8 (32/52) Barbaric Strength [Notable] -> M 1123730 ehp 30630 D 0.000 t=279s | cost 8 delta 8 leak 0 cands 553/553 full
+DPS3 +1 (33/52) Projectile Speed [Normal] -> M 1136844 ehp 30630 D 0.000 t=281s | cost 1 delta 1 leak 0 cands 169/631
+DPS3 +4 (37/52) Dimensional Weakspot [Notable] -> M 1185259 ehp 30630 D 0.000 t=282s | cost 4 delta 4 leak 0 cands 30/628
+DPS3 +1 (38/52) Arcane Surge Effect [Normal] -> M 1197152 ehp 30630 D 0.000 t=282s | cost 1 delta 1 leak 0 cands 34/625
+DPS3 +1 (39/52) Cast Speed [Normal] -> M 1209044 ehp 30630 D 0.000 t=283s | cost 1 delta 1 leak 0 cands 32/623
+DPS3 +10 (49/52) Pure Power [Notable] -> M 1328607 ehp 30838 D 0.000 t=290s | cost 10 delta 10 leak 0 cands 620/620 full
+DPS3 +3 (52/52) Electric Amplification [Notable] -> M 1378252 ehp 30838 D 0.000 t=291s | cost 3 delta 3 leak 0 cands 89/354
+DPS3 done used 52/52 evals 2917 t=291s
+  regrow +2 (2/2) Spell Critical Damage [Normal] -> M 1402301 ehp 30838 D 0.000 t=295s | cost 2 delta 2 leak 0 cands 302/302 full
+  regrow done used 2/2 evals 302 t=295s
+REFINE ok: dropped Lightning Penetration (removed 2) M 1378252 -> 1402301 D 0.000 -> 0.000 t=295s
+  regrow +1 (1/1) Spell Critical Damage [Normal] -> M 1426350 ehp 30838 D 0.000 t=297s | cost 1 delta 1 leak 0 cands 128/128 full
+  regrow done used 1/1 evals 128 t=297s
+REFINE ok: dropped Mana Regeneration (removed 1) M 1402301 -> 1426350 D 0.000 -> 0.000 t=297s
+  regrow +1 (1/1) Spell Critical Damage [Normal] -> M 1450399 ehp 30217 D 0.000 t=299s | cost 1 delta 1 leak 0 cands 129/129 full
+  regrow done used 1/1 evals 129 t=299s
+REFINE ok: dropped Energy Shield (removed 1) M 1426350 -> 1450399 D 0.000 -> 0.000 t=299s
+  regrow +1 (1/1) Elemental Damage [Normal] -> M 1460124 ehp 30217 D 0.000 t=302s | cost 1 delta 1 leak 0 cands 131/131 full
+  regrow done used 1/1 evals 131 t=302s
+REFINE ok: dropped Mana Regeneration (removed 1) M 1450399 -> 1460124 D 0.000 -> 0.000 t=302s
+  regrow +1 (1/1) Elemental Damage [Normal] -> M 1469849 ehp 30217 D 0.000 t=304s | cost 1 delta 1 leak 0 cands 131/131 full
+  regrow done used 1/1 evals 131 t=304s
+REFINE ok: dropped Lightning Penetration (removed 1) M 1460124 -> 1469849 D 0.000 -> 0.000 t=304s
+  regrow +1 (1/1) Lightning Damage [Normal] -> M 1479578 ehp 30157 D 0.000 t=306s | cost 1 delta 1 leak 0 cands 131/131 full
+  regrow done used 1/1 evals 131 t=306s
+REFINE ok: dropped Strength (removed 1) M 1469849 -> 1479578 D 0.000 -> 0.000 t=306s
+  regrow +2 (2/2) Lightning Damage [Normal] -> M 1479578 ehp 30157 D 0.000 t=311s | cost 2 delta 2 leak 0 cands 304/304 full
+  regrow done used 2/2 evals 304 t=311s
+REFINE no: Elemental Damage (removed 2) M 1479578 vs 1479578 D 0.000 vs 0.000
+  regrow +1 (1/1) Elemental Damage [Normal] -> M 1479578 ehp 30157 D 0.000 t=313s | cost 1 delta 1 leak 0 cands 132/132 full
+  regrow done used 1/1 evals 132 t=313s
+REFINE no: Elemental Damage (removed 1) M 1479578 vs 1479578 D 0.000 vs 0.000
+  regrow +1 (1/1) Lightning Damage [Normal] -> M 1479578 ehp 30157 D 0.000 t=317s | cost 1 delta 1 leak 0 cands 131/131 full
+  regrow done used 1/1 evals 131 t=317s
+REFINE no: Lightning Damage (removed 1) M 1479578 vs 1479578 D 0.000 vs 0.000
+  regrow +1 (1/1) Cast Speed [Normal] -> M 1479578 ehp 30157 D 0.000 t=319s | cost 1 delta 1 leak 0 cands 132/132 full
+  regrow done used 1/1 evals 132 t=319s
+REFINE no: Cast Speed (removed 1) M 1479578 vs 1479578 D 0.000 vs 0.000
+  regrow +1 (1/1) Arcane Surge Effect [Normal] -> M 1479578 ehp 30157 D 0.000 t=321s | cost 1 delta 1 leak 0 cands 132/132 full
+  regrow done used 1/1 evals 132 t=321s
+REFINE no: Arcane Surge Effect (removed 1) M 1479578 vs 1479578 D 0.000 vs 0.000
+  regrow +1 (1/1) Cast Speed [Normal] -> M 1479578 ehp 30157 D 0.000 t=324s | cost 1 delta 1 leak 0 cands 132/132 full
+  regrow done used 1/1 evals 132 t=324s
+REFINE no: Cast Speed (removed 1) M 1479578 vs 1479578 D 0.000 vs 0.000
+REFINE done ok 6 tries 12 t=324s
+  swapcand Inspiring Ally [Notable] dist 21 need 21 gain 5.2% loss 24.9% freeable 219
+  swapcand Lightning Quick [Notable] dist 12 need 12 gain 6.9% loss 11.0% freeable 219
+  swapcand Spaghettification [Notable] dist 17 need 17 gain 6.2% loss 17.6% freeable 219
+  swapcand Cooked breaks survival (D 1.157)
+  swapcand Pure Chaos [Notable] dist 11 need 11 gain 6.4% loss 9.9% freeable 219
+  swapcand Stand and Deliver [Notable] dist 23 need 23 gain 8.9% loss 24.9% freeable 219
+  swapcand Wild Storm [Notable] dist 15 need 15 gain 7.6% loss 17.6% freeable 219
+  swapcand Honed Blade [Notable] dist 19 need 19 gain 5.4% loss 24.9% freeable 219
+  swapcand Near Sighted [Notable] dist 19 need 19 gain 5.5% loss 24.9% freeable 219
+  swapcand Moment of Truth [Notable] dist 10 need 10 gain 7.7% loss 8.8% freeable 219
+  swapcand Cut to the Bone [Notable] dist 9 need 9 gain 6.1% loss 8.8% freeable 219
+  swapcand Lightning Rod [Notable] dist 25 need 25 gain 9.0% loss 28.5% freeable 219
+  swapcand Careful Aim [Notable] dist 22 need 22 gain 5.4% loss 24.9% freeable 219
+  swapcand Kite Runner [Notable] dist 17 need 17 gain 6.1% loss 17.6% freeable 219
+  swapcand Essence of the Storm [Notable] dist 8 need 8 gain 5.7% loss 8.8% freeable 219
+  swapcand Flow State [Notable] dist 8 need 8 gain 5.2% loss 8.8% freeable 219
+  swapcand Heavy Ammunition [Notable] dist 21 need 21 gain 5.4% loss 24.9% freeable 219
+BIGSWAP stop: no target beats its cost
+BIGSWAP done ok 0 tries 0 t=332s
+  jregrow +2 (2/5) Desensitisation [Notable] -> M 943580 ehp 30157 D 0.000 t=337s | cost 2 delta 2 leak 0 cands 462/462 full
+  jregrow +2 (4/5) Spell Critical Damage [Normal] -> M 976509 ehp 30157 D 0.000 t=337s | cost 2 delta 2 leak 0 cands 38/358
+  jregrow +1 (5/5) Critical Damage [Normal] -> M 992973 ehp 30157 D 0.000 t=338s | cost 1 delta 1 leak 0 cands 31/131
+  jregrow done used 5/5 evals 531 t=338s
+JEWELDROP no: Prism of Belief, Diamond (socket 38615, removed 5) M 992973 vs 1479578 D 0.000 vs 0.000
+JEWELDROP done ok 0 tries 1 t=338s
+CONVERT Strength (+24 to ws1, total 24) M 1479578 -> 1479578
+CONVERT done main 123/123 ws1 24/24 cuts 0 M 1479578 D 0.000 t=338s
+WS2 stop: no gain left (cands 682)
+WS2 done used 0/24 evals 682 t=345s
+ASC2 stop: no gain left (cands 13)
+ASC2 done used 0/3 evals 13 t=345s
+ASC3 stop: no gain left (cands 13)
+ASC3 done used 0/3 evals 13 t=345s
+REPICK attr nodes 32: opt1/2/3 32/0/0 -> 32/0/0 (block nil, node changes 0) M 1479578 -> 1479578 EHP 30157 -> 30157 D 0.000 -> 0.000
+POINTS	main 123/123 ws1 24/24 ws2 0/24 ws3 0/0 asc 5/8	CountAllocNodes used 147 (incl. ws 24/0/0)	OK
+SPIRITCHK	M before fallback 1479578 after 1479578
+NOTABLES	26	All Natural; Arcane Nature; Barbaric Strength; Bringer of Order; Critical Overload; Cruel Fate; Desensitisation; Dimensional Weakspot; Direct Approach; Electric Amplification; Enhanced Barrier; Hastening Barrier; Heart of the Brave; Heavy Buffer; Lasting Incantations; Overzealous; Potent Incantation; Practiced Signs; Pure Energy; Pure Power; Raw Power; Sacrificial Blood; Sling Shots; Spiral into Depression; Spiral into Mania; Stormcharged
+ASCNODES	Constant Gale; Tempest Caller
+KEYSTONES	Mind Over Matter
+RESULT	0001_Arc_Stormweaver	Sorceress/Stormweaver	Arc	lv 100	orig 138343	new 1479578	dps% 1069.5	ehp% 227.0	ehpT 30000	surv OK	points OK main 123/123 ws 24/24 0/24	notables 26/0	attrExcess 246	jewels 1/4	evals 20464 steps 106	t 355s	M 1479578 | life 2402 es 3918 mana 872 ehp 30157 | res 82/82/82/82 | str 258/59 dex 83/59 int 180/157 | spirit 40/100 | armour 4905 eva 943
+DONE t=355s

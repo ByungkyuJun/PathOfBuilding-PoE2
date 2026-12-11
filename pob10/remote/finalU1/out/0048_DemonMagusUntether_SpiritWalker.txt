@@ -1,0 +1,172 @@
+BUILD	0048_DemonMagusUntether_SpiritWalker	Huntress/Spirit Walker	lv 100	tree 1_0 -> 1_0	main Summon Demon Magus	metric CombinedDPS(main/minion)
+NORM	off: presetBossSkills=None	count->1: 
+ORIG	nodes 0+3 ws 0/0/0 (main = nodes - ws = 0) notables 0	M 116076 | life 2274 es 373 mana 804 ehp 10633 | res 75/75/75/75 | str 90/62 dex 65/62 int 168/157 | spirit 170/200 | armour 1225 eva 5571
+JEWELPOOL	4 (socketed 0, item list 4)	Prism of Belief, Diamond; Gear Gen, Diamond; Gear Gen, Diamond; Gear Gen, Diamond
+TARGETS	ehp 30000 (minehp 30000, ehprel 0.70 x orig 10633)	res 75/75/75 (minres 75, capped at orig)	spirit free >= 0
+EMPTY	asc kept 3	main 0	M 116076 | life 2274 es 373 mana 804 ehp 10633 | res 75/75/75/75 | str 90/62 dex 65/62 int 168/157 | spirit 170/200 | armour 1225 eva 5571
+BUDGET	main 123	ws 24/24/0
+PLAN	main skill weapon set 1	joint true	search cap 147
+ASC +2 (2/5) Idolatry [Notable] -> M 119503 ehp 8648 D 11.317 t=2s | cost 2 delta 2 leak 0 cands 13/13 full
+ASC stop: no gain left (cands 9)
+ASC done used 2/5 evals 31 t=2s
+DPS1 widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 66 pts
+DPS1 +19 (19/66) Attack Damage and Companion Damage as Chaos [Normal] -> M 145414 ehp 9142 D 11.153 t=26s | cost 19 delta 19 leak 0 cands 4186/4186 full
+DPS1 +1 (20/66) Damage and Companion Damage [Normal] -> M 150412 ehp 9142 D 11.153 t=44s | cost 1 delta 1 leak 0 cands 4167/4167
+DPS1 +5 (25/66) Bond of the Owl [Notable] -> M 167639 ehp 9182 D 11.139 t=46s | cost 5 delta 5 leak 0 cands 36/4166
+DPS1 +6 (31/66) Companion Damage [Normal] -> M 189911 ehp 9257 D 11.114 t=48s | cost 6 delta 6 leak 0 cands 203/4161
+DPS1 +9 (40/66) Companion Damage and Companion Life [Normal] -> M 206614 ehp 9487 D 11.038 t=54s | cost 9 delta 9 leak 0 cands 870/4152
+DPS1 +1 (41/66) Damage and Companion Damage [Normal] -> M 212182 ehp 9487 D 11.038 t=72s | cost 1 delta 1 leak 0 cands 3792/3792 full
+DPS1 +18 (59/66) Attack Damage with Ally [Normal] -> M 245589 ehp 10021 D 10.860 t=78s | cost 18 delta 18 leak 0 cands 30/3664
+DPS1 +7 (66/66) Life Leech and Companion Damage [Normal] -> M 256727 ehp 10214 D 10.795 t=84s | cost 7 delta 7 leak 0 cands 729/1646
+DPS1 done used 66/66 evals 14059 t=84s
+  jalt-dps widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 4 pts
+  jalt-dps stop: no gain left (cands 1005)
+  jalt-dps done used 0/4 evals 1573 t=112s
+  jalt-fix +4 (4/4) Conductive Embrace [Notable] -> M 256727 ehp 10892 D 9.169 t=116s | cost 4 delta 4 leak 0 cands 568/568 full
+  jalt-fix done used 4/4 evals 568 t=116s
+JEWEL alt Prism of Belief, Diamond: jewel+path 62.9% for 4 pts < tree 81.3% (fix) for the same points
+  jalt-dps widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 4 pts
+  jalt-dps stop: no gain left (cands 1005)
+  jalt-dps done used 0/4 evals 1573 t=140s
+  jalt-fix +4 (4/4) Conductive Embrace [Notable] -> M 256727 ehp 10892 D 9.169 t=143s | cost 4 delta 4 leak 0 cands 568/568 full
+  jalt-fix done used 4/4 evals 568 t=143s
+JEWEL alt Gear Gen, Diamond: jewel+path 20.8% for 4 pts < tree 81.3% (fix) for the same points
+  jalt-dps widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 4 pts
+  jalt-dps stop: no gain left (cands 1005)
+  jalt-dps done used 0/4 evals 1573 t=162s
+  jalt-fix +4 (4/4) Conductive Embrace [Notable] -> M 256727 ehp 10892 D 9.169 t=165s | cost 4 delta 4 leak 0 cands 568/568 full
+  jalt-fix done used 4/4 evals 568 t=165s
+JEWEL alt Gear Gen, Diamond: jewel+path 20.8% for 4 pts < tree 81.3% (fix) for the same points
+  jalt-dps widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 4 pts
+  jalt-dps stop: no gain left (cands 1005)
+  jalt-dps done used 0/4 evals 1573 t=178s
+  jalt-fix +4 (4/4) Conductive Embrace [Notable] -> M 256727 ehp 10892 D 9.169 t=182s | cost 4 delta 4 leak 0 cands 568/568 full
+  jalt-fix done used 4/4 evals 568 t=182s
+JEWEL alt Gear Gen, Diamond: jewel+path 20.8% for 4 pts < tree 81.3% (fix) for the same points
+FIXKS	Ancestral Bond 21; Arcane Archery 6; Avatar of Fire 10; Blackflame Covenant 21; Blood Magic 13; Bulwark 1; Chaos Inoculation 12; Conduit 22; Crimson Assault 1; Eldritch Battery 17; Elemental Equilibrium 22; Embrace the Night 8; Emergency Aid 1; Eternal Youth 9; Giant's Blood 7; Glancing Blows 1; Heartstopper 2; Hollow Palm Technique 10; Indomitable Will 24; Iron Reflexes 5; Lord of the Wilds 17; Mind Over Matter 24; Necromantic Talisman 24; Oasis 1; Pain Attunement 19; Primal Hunger 15; Resolute Technique 7; Resonance 13; Ritual Cadence 18; Scarred Faith 17; Trarthan Ingenuity 1; Trusted Kinship 1; Unwavering Stance 5; Vaal Pact 1; Whispers of Doom 17; Wildsurge Incantation 21; Withering Disintegration 16; Zealot's Oath 19
+FIX start D 10.795 (ehp-66%,fire-14,cold-14,light-14) main left 81 (DPS1 share 0.6 of 147 free)
+FIX1 +4 (4/81) Conductive Embrace [Notable] -> M 256727 ehp 10892 D 9.169 t=188s | cost 4 delta 4 leak 0 cands 879/879 full
+FIX1 +3 (7/81) Mutewind Agility [Notable] -> M 256727 ehp 11710 D 8.097 t=193s | cost 3 delta 3 leak 0 cands 877/877 full
+FIX1 +3 (10/81) Redblade Discipline [Notable] -> M 256727 ehp 12567 D 7.011 t=198s | cost 3 delta 3 leak 0 cands 874/874 full
+FIX1 +3 (13/81) Careful Consideration [Notable] -> M 256727 ehp 15081 D 6.173 t=202s | cost 3 delta 3 leak 0 cands 871/871 full
+FIX1 +3 (16/81) Deep Chalice [Notable] -> M 256727 ehp 15546 D 5.418 t=208s | cost 3 delta 3 leak 0 cands 868/868 full
+FIX1 +2 (18/81) Tempered Chalice [Notable] -> M 256727 ehp 16042 D 4.653 t=214s | cost 2 delta 2 leak 0 cands 867/867 full
+FIX1 +3 (21/81) Captivating Companionship [Notable] -> M 256727 ehp 18234 D 3.922 t=219s | cost 3 delta 3 leak 0 cands 865/865 full
+FIX1 +1 (22/81) Defences and Companion Life [Normal] -> M 256727 ehp 18794 D 3.735 t=225s | cost 1 delta 1 leak 0 cands 863/863 full
+FIX1 +2 (24/81) Escape Velocity [Notable] -> M 256727 ehp 19825 D 3.392 t=230s | cost 2 delta 2 leak 0 cands 862/862 full
+FIX1 +1 (25/81) Armour and Evasion [Normal] -> M 256727 ehp 20433 D 3.189 t=236s | cost 1 delta 1 leak 0 cands 860/860 full
+FIX1 +5 (30/81) Trained Deflection [Notable] -> M 256727 ehp 22481 D 2.506 t=241s | cost 5 delta 5 leak 0 cands 859/859 full
+FIX1 +2 (32/81) Strong Chin [Notable] -> M 256727 ehp 23565 D 2.145 t=247s | cost 2 delta 2 leak 0 cands 856/856 full
+FIX1 +1 (33/81) Defences and Companion Life [Normal] -> M 256727 ehp 24467 D 1.844 t=252s | cost 1 delta 1 leak 0 cands 856/856 full
+FIX1 +3 (36/81) The Winter Owl [Notable] -> M 256727 ehp 26201 D 1.266 t=258s | cost 3 delta 3 leak 0 cands 855/855 full
+FIX1 +2 (38/81) Defences and Companion Life [Normal] -> M 256727 ehp 27568 D 0.811 t=264s | cost 2 delta 2 leak 0 cands 852/852 full
+FIX1 +2 (40/81) Insulated Treads [Notable] -> M 256727 ehp 28973 D 0.342 t=269s | cost 2 delta 2 leak 0 cands 851/851 full
+FIX1 +1 (41/81) Deflection [Normal] -> M 256727 ehp 29539 D 0.154 t=274s | cost 1 delta 1 leak 0 cands 849/849 full
+FIX1 +1 (42/81) Brinerot Ferocity [Notable] -> M 256727 ehp 30307 D 0.000 t=280s | cost 1 delta 1 leak 0 cands 848/848 full
+FIX1 stop: constraints met
+FIX1 done used 42/81 evals 15512 t=280s
+FIX end D 0.000 () ok true main 108/147	M 256727 | life 2737 es 597 mana 863 ehp 30307 | res 75/75/75/75 | str 295/62 dex 65/62 int 196/157 | spirit 181/210 | armour 1940 eva 12590
+  jalt-dps stop: no gain left (cands 144)
+  jalt-dps done used 0/1 evals 144 t=304s
+JEWEL2 beats tree: Prism of Belief, Diamond 62.9% for 1 pts vs tree 0.0% (dps)
+JEWEL2 +1 (main 109) Prism of Belief, Diamond socket 6230 jewel 62.9% with path 62.9% (best of 8 sockets x 4 jewels) M 256727 -> 418235
+  jalt-dps widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 3 pts
+  jalt-dps stop: no gain left (cands 685)
+  jalt-dps done used 0/3 evals 1134 t=328s
+JEWEL2 beats tree: Gear Gen, Diamond 11.0% for 3 pts vs tree 0.0% (dps)
+JEWEL2 +3 (main 112) Gear Gen, Diamond socket 36044 jewel 11.0% with path 11.0% (best of 8 sockets x 3 jewels) M 418235 -> 464089
+  jalt-dps widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 3 pts
+  jalt-dps stop: no gain left (cands 683)
+  jalt-dps done used 0/3 evals 1130 t=348s
+JEWEL2 beats tree: Gear Gen, Diamond 10.4% for 3 pts vs tree 0.0% (dps)
+JEWEL2 +3 (main 115) Gear Gen, Diamond socket 28475 jewel 10.4% with path 10.4% (best of 8 sockets x 2 jewels) M 464089 -> 512321
+  jalt-dps widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 4 pts
+  jalt-dps stop: no gain left (cands 965)
+  jalt-dps done used 0/4 evals 1503 t=364s
+JEWEL2 beats tree: Gear Gen, Diamond 9.9% for 4 pts vs tree 0.0% (dps)
+JEWEL2 +4 (main 119) Gear Gen, Diamond socket 36634 jewel 9.9% with path 9.9% (best of 8 sockets x 1 jewels) M 512321 -> 562935
+DPS3 widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 28 pts
+DPS3 +25 (25/28) Grip of Evil [Notable] -> M 650510 ehp 39869 D 0.000 t=406s | cost 25 delta 25 leak 0 cands 4068/4068 full
+DPS3 +1 (26/28) Entropic Incarnation [Notable] -> M 687515 ehp 39869 D 0.000 t=409s | cost 1 delta 1 leak 0 cands 355/991
+DPS3 +1 (27/28) Minion Critical Damage [Normal] -> M 705198 ehp 39869 D 0.000 t=410s | cost 1 delta 1 leak 0 cands 30/564
+DPS3 +1 (28/28) Minion Critical Damage [Normal] -> M 722882 ehp 39869 D 0.000 t=410s | cost 1 delta 1 leak 0 cands 30/211
+DPS3 done used 28/28 evals 5332 t=410s
+  regrow stop: no gain left (cands 211)
+  regrow done used 0/1 evals 211 t=412s
+REFINE no: Trained Deflection (removed 1) M 722882 vs 722882 D 0.000 vs 0.000
+  regrow stop: no gain left (cands 210)
+  regrow done used 0/1 evals 210 t=415s
+REFINE no: Captivating Companionship (removed 1) M 722882 vs 722882 D 0.000 vs 0.000
+  regrow widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 3 pts
+  regrow +3 (3/3) Spell and Minion Damage [Normal] -> M 733604 ehp 36053 D 0.000 t=427s | cost 3 delta 3 leak 0 cands 991/991 full
+  regrow done used 3/3 evals 1648 t=427s
+REFINE ok: dropped Brother in Arms (removed 3) M 722882 -> 733604 D 0.000 -> 0.000 t=427s
+  regrow +1 (1/1) Spell and Minion Damage [Normal] -> M 744325 ehp 34750 D 0.000 t=429s | cost 1 delta 1 leak 0 cands 216/216 full
+  regrow done used 1/1 evals 216 t=429s
+REFINE ok: dropped Escape Velocity (removed 1) M 733604 -> 744325 D 0.000 -> 0.000 t=430s
+  regrow +1 (1/1) Emboldening Lead [Notable] -> M 776488 ehp 31241 D 0.000 t=432s | cost 1 delta 1 leak 0 cands 217/217 full
+  regrow done used 1/1 evals 217 t=432s
+REFINE ok: dropped Careful Consideration (removed 1) M 744325 -> 776488 D 0.000 -> 0.000 t=432s
+  regrow +1 (1/1) Spell and Minion Damage [Normal] -> M 787210 ehp 30107 D 0.000 t=434s | cost 1 delta 1 leak 0 cands 216/216 full
+  regrow done used 1/1 evals 216 t=434s
+REFINE ok: dropped Defences and Companion Life (removed 1) M 776488 -> 787210 D 0.000 -> 0.000 t=435s
+  regrow stop: no gain left (cands 216)
+  regrow done used 0/1 evals 216 t=437s
+REFINE no: Strength (removed 1) M 787210 vs 787210 D 0.000 vs 0.000
+  regrow stop: no gain left (cands 216)
+  regrow done used 0/1 evals 216 t=439s
+REFINE no: Evasion (removed 1) M 787210 vs 787210 D 0.000 vs 0.000
+  regrow stop: no gain left (cands 216)
+  regrow done used 0/1 evals 216 t=441s
+REFINE no: Evasion (removed 1) M 787210 vs 787210 D 0.000 vs 0.000
+  regrow widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 4 pts
+  regrow +4 (4/4) Life Leech and Companion Damage [Normal] -> M 787210 ehp 30107 D 0.000 t=457s | cost 4 delta 4 leak 0 cands 1393/1393 full
+  regrow done used 4/4 evals 2164 t=457s
+REFINE no: Strength (removed 4) M 787210 vs 787210 D 0.000 vs 0.000
+  regrow +1 (1/1) Attack Damage with Ally [Normal] -> M 787210 ehp 30107 D 0.000 t=460s | cost 1 delta 1 leak 0 cands 216/216 full
+  regrow done used 1/1 evals 216 t=460s
+REFINE no: Attack Damage with Ally (removed 1) M 787210 vs 787210 D 0.000 vs 0.000
+  regrow +2 (2/3) Damage and Companion Damage [Normal] -> M 774344 ehp 30107 D 0.000 t=466s | cost 2 delta 2 leak 0 cands 656/656 full
+  regrow +1 (3/3) Life Leech and Companion Damage [Normal] -> M 787210 ehp 30107 D 0.000 t=467s | cost 1 delta 1 leak 0 cands 36/216
+  regrow done used 3/3 evals 692 t=467s
+REFINE no: Strength (removed 3) M 787210 vs 787210 D 0.000 vs 0.000
+REFINE done ok 4 tries 12 t=467s
+  swapcand Bringer of Order [Notable] dist 15 need 15 gain 8.2% loss 15.8% freeable 108
+  swapcand Left Hand of Darkness [Notable] dist 16 need 16 gain 6.5% loss 15.8% freeable 108
+  swapcand Holy Protector [Notable] dist 15 need 15 gain 5.4% loss 15.8% freeable 108
+  swapcand Right Hand of Darkness [Notable] dist 16 need 16 gain 6.5% loss 15.8% freeable 108
+  swapcand Lord of Horrors [Notable] dist 13 need 13 gain 6.5% loss 15.8% freeable 108
+BIGSWAP stop: no target beats its cost
+BIGSWAP done ok 0 tries 0 t=473s
+  jregrow stop: no gain left (cands 215)
+  jregrow done used 0/1 evals 215 t=474s
+JEWELDROP no: Prism of Belief, Diamond (socket 6230, removed 1) M 483486 vs 787210 D 0.000 vs 0.000
+  jrefix +1 (1/1) Careful Consideration [Notable] -> M 725494 ehp 32125 D 0.000 t=477s | cost 1 delta 1 leak 0 cands 216/216 full
+  jrefix done used 1/1 evals 216 t=477s
+  jregrow done used 0/0 evals 0 t=477s
+JEWELDROP no: Gear Gen, Diamond (socket 36044, removed 1) M 725494 vs 787210 D 0.000 vs 0.000
+  jrefix +1 (1/1) Careful Consideration [Notable] -> M 725494 ehp 32125 D 0.000 t=479s | cost 1 delta 1 leak 0 cands 215/215 full
+  jrefix done used 1/1 evals 215 t=479s
+  jregrow done used 0/0 evals 0 t=479s
+JEWELDROP no: Gear Gen, Diamond (socket 28475, removed 1) M 725494 vs 787210 D 0.000 vs 0.000
+  jrefix +1 (1/1) Careful Consideration [Notable] -> M 725494 ehp 32125 D 0.000 t=481s | cost 1 delta 1 leak 0 cands 215/215 full
+  jrefix done used 1/1 evals 215 t=481s
+  jregrow done used 0/0 evals 0 t=481s
+JEWELDROP no: Gear Gen, Diamond (socket 36634, removed 1) M 725494 vs 787210 D 0.000 vs 0.000
+JEWELDROP done ok 0 tries 4 t=482s
+CONVERT Strength (+24 to ws1, total 24) M 787210 -> 787210
+CONVERT done main 123/123 ws1 24/24 cuts 0 M 787210 D 0.000 t=482s
+WS2 stop: no gain left (cands 1256)
+WS2 done used 0/24 evals 1256 t=492s
+ASC2 stop: no gain left (cands 9)
+ASC2 done used 0/3 evals 9 t=492s
+ASC3 stop: no gain left (cands 9)
+ASC3 done used 0/3 evals 9 t=492s
+REPICK attr nodes 63: opt1/2/3 63/0/0 -> 63/0/0 (block nil, node changes 0) M 787210 -> 787210 EHP 30107 -> 30107 D 0.000 -> 0.000
+POINTS	main 123/123 ws1 24/24 ws2 0/24 ws3 0/0 asc 5/8	CountAllocNodes used 147 (incl. ws 24/0/0)	OK
+SPIRITCHK	M before fallback 787210 after 787210
+NOTABLES	19	Bond of the Mamba; Bond of the Owl; Brinerot Ferocity; Conductive Embrace; Deep Chalice; Emboldening Lead; Entropic Incarnation; Feathered Fletching; Grip of Evil; Insulated Treads; Lifelong Friend; Mutewind Agility; Redblade Discipline; Strong Chin; Tempered Chalice; The Winter Owl; Tolerant Equipment; Trained Deflection; Warlord Leader
+ASCNODES	Idolatry; Wild Protector
+KEYSTONES	
+RESULT	0048_DemonMagusUntether_SpiritWalker	Huntress/Spirit Walker	Summon Demon Magus	lv 100	orig 116076	new 787210	dps% 678.2	ehp% 283.2	ehpT 30000	surv OK	points OK main 123/123 ws 24/24 0/24	notables 19/0	attrExcess 385	jewels 4/4	evals 58098 steps 46	t 517s	M 787210 | life 2985 es 522 mana 863 ehp 30107 | res 75/75/75/75 | str 405/62 dex 65/62 int 196/157 | spirit 181/210 | armour 1975 eva 10306
+DONE t=517s

@@ -1,0 +1,211 @@
+BUILD	0025_IceStrike_Invoker	Monk/Invoker	lv 100	tree 1_0 -> 1_0	main Ice Strike	metric FullDPS
+NORM	off: presetBossSkills=None	count->1: 
+ORIG	nodes 0+8 ws 0/0/0 (main = nodes - ws = 0) notables 0	M 307102 | life 2201 es 1484 mana 890 ehp 11367 | res 82/82/82/81 | str 83/45 dex 87/86 int 189/157 | spirit 40/100 | armour 2248 eva 7
+JEWELPOOL	4 (socketed 0, item list 4)	Gear Gen, Diamond; Gear Gen, Diamond; Heart of the Well, Diamond; Gear Gen, Diamond
+TARGETS	ehp 30000 (minehp 30000, ehprel 0.70 x orig 11367)	res 75/75/75 (minres 75, capped at orig)	spirit free >= 0
+EMPTY	asc kept 8	main 0	M 307102 | life 2201 es 1484 mana 890 ehp 11367 | res 82/82/82/81 | str 83/45 dex 87/86 int 189/157 | spirit 40/100 | armour 2248 eva 7
+BUDGET	main 123	ws 24/24/0
+PLAN	main skill weapon set 1	joint true	search cap 147
+DPS1 +1 (1/66) Attack Damage [Normal] -> M 317409 ehp 11367 D 6.211 t=1s | cost 1 delta 1 leak 0 cands 45/45 full
+DPS1 +2 (3/66) Critical Damage [Normal] -> M 342185 ehp 11367 D 6.211 t=2s | cost 2 delta 2 leak 0 cands 57/57
+DPS1 +1 (4/66) Critical Damage [Normal] -> M 356657 ehp 11367 D 6.211 t=2s | cost 1 delta 1 leak 0 cands 39/57
+DPS1 +2 (6/66) Critical Damage [Normal] -> M 382530 ehp 11367 D 6.211 t=3s | cost 2 delta 2 leak 0 cands 76/76
+DPS1 +6 (12/66) Moment of Truth [Notable] -> M 452607 ehp 11475 D 6.175 t=4s | cost 6 delta 6 leak 0 cands 91/91
+DPS1 +1 (13/66) Critical Damage [Normal] -> M 472516 ehp 11475 D 6.175 t=5s | cost 1 delta 1 leak 0 cands 168/168 full
+DPS1 +5 (18/66) Concussive Attack [Notable] -> M 554470 ehp 11510 D 6.163 t=6s | cost 5 delta 5 leak 0 cands 30/167
+DPS1 +1 (19/66) Critical Damage [Normal] -> M 571959 ehp 11510 D 6.163 t=7s | cost 1 delta 1 leak 0 cands 145/203
+DPS1 +2 (21/66) Flow State [Notable] -> M 600333 ehp 11510 D 6.163 t=7s | cost 2 delta 2 leak 0 cands 30/202
+DPS1 +1 (22/66) Attack Damage [Normal] -> M 613164 ehp 11510 D 6.163 t=7s | cost 1 delta 1 leak 0 cands 30/200
+DPS1 +1 (23/66) Attack Damage [Normal] -> M 625984 ehp 11510 D 6.163 t=8s | cost 1 delta 1 leak 0 cands 199/199 full
+DPS1 +6 (29/66) Blinding Strike [Notable] -> M 690853 ehp 11618 D 6.127 t=9s | cost 6 delta 6 leak 0 cands 30/198
+DPS1 +8 (37/66) Honed Blade [Notable] -> M 805723 ehp 11799 D 6.067 t=11s | cost 8 delta 8 leak 0 cands 143/257
+DPS1 +7 (44/66) Cooked [Notable] -> M 979761 ehp 10412 D 6.529 t=14s | cost 7 delta 7 leak 0 cands 254/375
+DPS1 +2 (46/66) Critical Damage [Normal] -> M 1029010 ehp 10412 D 6.529 t=15s | cost 2 delta 2 leak 0 cands 166/443
+DPS1 +1 (47/66) Critical Damage [Normal] -> M 1053634 ehp 10412 D 6.529 t=17s | cost 1 delta 1 leak 0 cands 440/440 full
+DPS1 +1 (48/66) Critical Damage [Normal] -> M 1078258 ehp 10412 D 6.529 t=17s | cost 1 delta 1 leak 0 cands 30/438
+DPS1 +3 (51/66) Nature's Bite [Notable] -> M 1138620 ehp 10412 D 6.529 t=17s | cost 3 delta 3 leak 0 cands 30/437
+DPS1 +5 (56/66) Chakra of Impact [Notable] -> M 1236704 ehp 10446 D 6.518 t=18s | cost 5 delta 5 leak 0 cands 30/429
+DPS1 +2 (58/66) Essence of the Mountain [Notable] -> M 1275703 ehp 10446 D 6.518 t=18s | cost 2 delta 2 leak 0 cands 80/433
+DPS1 +6 (64/66) Reaching Strike [Notable] -> M 1394318 ehp 10518 D 6.494 t=20s | cost 6 delta 6 leak 0 cands 362/362 full
+DPS1 +2 (66/66) Rapid Strike [Notable] -> M 1469988 ehp 10518 D 6.494 t=21s | cost 2 delta 2 leak 0 cands 59/178
+DPS1 done used 66/66 evals 2534 t=21s
+  jalt-dps +1 (1/1) Skill Speed [Normal] -> M 1483373 ehp 10518 D 6.494 t=46s | cost 1 delta 1 leak 0 cands 66/66 full
+  jalt-dps done used 1/1 evals 66 t=46s
+  jalt-fix +1 (1/1) Evasion and Energy Shield [Normal] -> M 1469988 ehp 10889 D 6.370 t=47s | cost 1 delta 1 leak 0 cands 66/66 full
+  jalt-fix done used 1/1 evals 66 t=47s
+JEWEL beats tree: Heart of the Well, Diamond 17.7% for 1 pts vs tree 6.2% (fix)
+JEWEL +1 (main 67) Heart of the Well, Diamond socket 53779 jewel 17.7% with path 17.7% (best of 8 sockets x 4 jewels) M 1469988 -> 1729896
+  jalt-dps +1 (1/7) Chakra of Rhythm [Notable] -> M 1775520 ehp 10518 D 6.494 t=71s | cost 1 delta 1 leak 0 cands 338/338 full
+  jalt-dps +5 (6/7) Martial Artistry [Notable] -> M 1905574 ehp 10587 D 6.471 t=72s | cost 5 delta 5 leak 0 cands 30/296
+  jalt-dps +1 (7/7) Quarterstaff Critical Damage [Normal] -> M 1946856 ehp 10587 D 6.471 t=73s | cost 1 delta 1 leak 0 cands 41/76
+  jalt-dps done used 7/7 evals 409 t=73s
+  jalt-fix +2 (2/7) Mindful Awareness [Notable] -> M 1729896 ehp 11627 D 6.124 t=76s | cost 2 delta 2 leak 0 cands 338/338 full
+  jalt-fix +3 (5/7) Subterfuge Mask [Notable] -> M 1729896 ehp 12674 D 5.775 t=78s | cost 3 delta 3 leak 0 cands 270/270 full
+  jalt-fix +2 (7/7) Evasion and Energy Shield [Normal] -> M 1729896 ehp 13588 D 5.471 t=80s | cost 2 delta 2 leak 0 cands 173/173 full
+  jalt-fix done used 7/7 evals 781 t=80s
+JEWEL alt Gear Gen, Diamond: jewel+path 20.9% for 7 pts < tree 51.2% (fix) for the same points
+  jalt-dps +1 (1/7) Chakra of Rhythm [Notable] -> M 1775520 ehp 10518 D 6.494 t=97s | cost 1 delta 1 leak 0 cands 338/338 full
+  jalt-dps +5 (6/7) Martial Artistry [Notable] -> M 1905574 ehp 10587 D 6.471 t=98s | cost 5 delta 5 leak 0 cands 30/296
+  jalt-dps +1 (7/7) Quarterstaff Critical Damage [Normal] -> M 1946856 ehp 10587 D 6.471 t=98s | cost 1 delta 1 leak 0 cands 41/76
+  jalt-dps done used 7/7 evals 409 t=98s
+  jalt-fix +2 (2/7) Mindful Awareness [Notable] -> M 1729896 ehp 11627 D 6.124 t=102s | cost 2 delta 2 leak 0 cands 338/338 full
+  jalt-fix +3 (5/7) Subterfuge Mask [Notable] -> M 1729896 ehp 12674 D 5.775 t=104s | cost 3 delta 3 leak 0 cands 270/270 full
+  jalt-fix +2 (7/7) Evasion and Energy Shield [Normal] -> M 1729896 ehp 13588 D 5.471 t=105s | cost 2 delta 2 leak 0 cands 173/173 full
+  jalt-fix done used 7/7 evals 781 t=105s
+JEWEL alt Gear Gen, Diamond: jewel+path 20.9% for 7 pts < tree 51.2% (fix) for the same points
+  jalt-dps +1 (1/7) Chakra of Rhythm [Notable] -> M 1775520 ehp 10518 D 6.494 t=114s | cost 1 delta 1 leak 0 cands 338/338 full
+  jalt-dps +5 (6/7) Martial Artistry [Notable] -> M 1905574 ehp 10587 D 6.471 t=115s | cost 5 delta 5 leak 0 cands 30/296
+  jalt-dps +1 (7/7) Quarterstaff Critical Damage [Normal] -> M 1946856 ehp 10587 D 6.471 t=115s | cost 1 delta 1 leak 0 cands 41/76
+  jalt-dps done used 7/7 evals 409 t=115s
+  jalt-fix +2 (2/7) Mindful Awareness [Notable] -> M 1729896 ehp 11627 D 6.124 t=119s | cost 2 delta 2 leak 0 cands 338/338 full
+  jalt-fix +3 (5/7) Subterfuge Mask [Notable] -> M 1729896 ehp 12674 D 5.775 t=121s | cost 3 delta 3 leak 0 cands 270/270 full
+  jalt-fix +2 (7/7) Evasion and Energy Shield [Normal] -> M 1729896 ehp 13588 D 5.471 t=122s | cost 2 delta 2 leak 0 cands 173/173 full
+  jalt-fix done used 7/7 evals 781 t=122s
+JEWEL alt Gear Gen, Diamond: jewel+path 20.9% for 7 pts < tree 51.2% (fix) for the same points
+FIXKS	Ancestral Bond 20; Arcane Archery 2; Avatar of Fire 27; Blackflame Covenant 13; Blood Magic 25; Bulwark 20; Chaos Inoculation 9; Conduit 14; Crimson Assault 11; Eldritch Battery 9; Elemental Equilibrium 18; Embrace the Night 5; Emergency Aid 12; Eternal Youth 6; Giant's Blood 23; Glancing Blows 13; Heartstopper 1; Hollow Palm Technique 5; Indomitable Will 16; Iron Reflexes 16; Lord of the Wilds 23; Mind Over Matter 16; Necromantic Talisman 16; Oasis 9; Pain Attunement 22; Primal Hunger 25; Resolute Technique 26; Resonance 6; Ritual Cadence 10; Scarred Faith 17; Trarthan Ingenuity 16; Trusted Kinship 3; Unwavering Stance 24; Vaal Pact 18; Whispers of Doom 14; Wildsurge Incantation 17; Withering Disintegration 13; Zealot's Oath 21
+FIX start D 6.494 (ehp-65%) main left 80 (DPS1 share 0.6 of 147 free)
+FIX1 +2 (2/80) Mindful Awareness [Notable] -> M 1729896 ehp 11627 D 6.124 t=127s | cost 2 delta 2 leak 0 cands 478/478 full
+FIX1 +3 (5/80) Subterfuge Mask [Notable] -> M 1729896 ehp 12674 D 5.775 t=130s | cost 3 delta 3 leak 0 cands 477/477 full
+FIX1 +2 (7/80) Evasion and Energy Shield [Normal] -> M 1729896 ehp 13588 D 5.471 t=134s | cost 2 delta 2 leak 0 cands 474/474 full
+FIX1 +2 (9/80) Evasion and Energy Shield [Normal] -> M 1729896 ehp 14524 D 5.159 t=138s | cost 2 delta 2 leak 0 cands 474/474 full
+FIX1 +1 (10/80) Evasion and Energy Shield [Normal] -> M 1729896 ehp 14915 D 5.028 t=142s | cost 1 delta 1 leak 0 cands 472/472 full
+FIX1 +8 (18/80) Melding [Notable] -> M 1735212 ehp 17299 D 4.234 t=148s | cost 8 delta 8 leak 0 cands 475/475 full
+FIX1 +3 (21/80) Insightfulness [Notable] -> M 1735212 ehp 18422 D 3.859 t=152s | cost 3 delta 3 leak 0 cands 585/585 full
+FIX1 +3 (24/80) Dampening Shield [Notable] -> M 1735212 ehp 19377 D 3.541 t=157s | cost 3 delta 3 leak 0 cands 582/582 full
+FIX1 +2 (26/80) Pure Energy [Notable] -> M 1735212 ehp 20363 D 3.212 t=161s | cost 2 delta 2 leak 0 cands 600/600 full
+FIX1 +2 (28/80) Energy Shield [Normal] -> M 1735212 ehp 21348 D 2.884 t=166s | cost 2 delta 2 leak 0 cands 607/607 full
+FIX1 +10 (38/80) Mind Over Matter [Keystone] -> M 1744068 ehp 24529 D 1.824 t=175s | cost 10 delta 10 leak 0 cands 607/607 full
+FIX1 +3 (41/80) Heavy Buffer [Notable] -> M 1744068 ehp 26647 D 1.118 t=181s | cost 3 delta 3 leak 0 cands 807/807 full
+FIX1 +3 (44/80) Illuminated Crown [Notable] -> M 1744068 ehp 28369 D 0.544 t=188s | cost 3 delta 3 leak 0 cands 808/808 full
+FIX1 +2 (46/80) Energy Shield and Armour applies to Elemental Damage Hits [Normal] -> M 1744068 ehp 28996 D 0.335 t=195s | cost 2 delta 2 leak 0 cands 811/811 full
+FIX1 +1 (47/80) Energy Shield and Armour applies to Elemental Damage Hits [Normal] -> M 1744068 ehp 29513 D 0.162 t=201s | cost 1 delta 1 leak 0 cands 811/811 full
+FIX1 +1 (48/80) Shimmering [Notable] -> M 1744068 ehp 29835 D 0.055 t=208s | cost 1 delta 1 leak 0 cands 810/810 full
+FIX1 +1 (49/80) Attribute [Normal] -> M 1745834 ehp 29872 D 0.000 t=216s | cost 1 delta 1 leak 0 cands 809/809 full
+FIX1 stop: constraints met
+FIX1 done used 49/80 evals 10687 t=216s
+FIX end D 0.000 () ok true main 116/147	M 1745834 | life 2585 es 5711 mana 857 ehp 29872 | res 82/82/82/81 | str 253/45 dex 92/86 int 216/157 | spirit 40/100 | armour 1933 eva 632
+  jalt-dps +3 (3/5) Direct Approach [Notable] -> M 1930331 ehp 29872 D 0.000 t=237s | cost 3 delta 3 leak 0 cands 493/493 full
+  jalt-dps +1 (4/5) Chakra of Rhythm [Notable] -> M 1981237 ehp 29872 D 0.000 t=238s | cost 1 delta 1 leak 0 cands 32/316
+  jalt-dps +1 (5/5) Critical Damage [Normal] -> M 2021813 ehp 29872 D 0.000 t=239s | cost 1 delta 1 leak 0 cands 30/120
+  jalt-dps done used 5/5 evals 555 t=239s
+JEWEL2 alt Gear Gen, Diamond: jewel+path 12.2% for 5 pts < tree 15.8% (dps) for the same points
+  jalt-dps +3 (3/5) Direct Approach [Notable] -> M 1930331 ehp 29872 D 0.000 t=254s | cost 3 delta 3 leak 0 cands 493/493 full
+  jalt-dps +1 (4/5) Chakra of Rhythm [Notable] -> M 1981237 ehp 29872 D 0.000 t=254s | cost 1 delta 1 leak 0 cands 32/316
+  jalt-dps +1 (5/5) Critical Damage [Normal] -> M 2021813 ehp 29872 D 0.000 t=254s | cost 1 delta 1 leak 0 cands 30/120
+  jalt-dps done used 5/5 evals 555 t=254s
+JEWEL2 alt Gear Gen, Diamond: jewel+path 12.2% for 5 pts < tree 15.8% (dps) for the same points
+  jalt-dps +3 (3/5) Direct Approach [Notable] -> M 1930331 ehp 29872 D 0.000 t=263s | cost 3 delta 3 leak 0 cands 493/493 full
+  jalt-dps +1 (4/5) Chakra of Rhythm [Notable] -> M 1981237 ehp 29872 D 0.000 t=264s | cost 1 delta 1 leak 0 cands 32/316
+  jalt-dps +1 (5/5) Critical Damage [Normal] -> M 2021813 ehp 29872 D 0.000 t=264s | cost 1 delta 1 leak 0 cands 30/120
+  jalt-dps done used 5/5 evals 555 t=264s
+JEWEL2 alt Gear Gen, Diamond: jewel+path 12.2% for 5 pts < tree 15.8% (dps) for the same points
+DPS3 +3 (3/31) Direct Approach [Notable] -> M 1930331 ehp 29872 D 0.000 t=272s | cost 3 delta 3 leak 0 cands 812/812 full
+DPS3 +1 (4/31) Chakra of Rhythm [Notable] -> M 1981237 ehp 29872 D 0.000 t=272s | cost 1 delta 1 leak 0 cands 32/809
+DPS3 +1 (5/31) Critical Damage [Normal] -> M 2021813 ehp 29872 D 0.000 t=273s | cost 1 delta 1 leak 0 cands 30/808
+DPS3 +3 (8/31) All Natural [Notable] -> M 2135893 ehp 29872 D 0.000 t=273s | cost 3 delta 3 leak 0 cands 31/807
+DPS3 +4 (12/31) Stormcharged [Notable] -> M 2291665 ehp 29872 D 0.000 t=274s | cost 4 delta 4 leak 0 cands 65/815
+DPS3 +6 (18/31) Dimensional Weakspot [Notable] -> M 2472053 ehp 29950 D 0.000 t=282s | cost 6 delta 6 leak 0 cands 830/830 full
+DPS3 +5 (23/31) Bringer of Order [Notable] -> M 2686781 ehp 29950 D 0.000 t=283s | cost 5 delta 5 leak 0 cands 122/862
+DPS3 +1 (24/31) Sentinels [Normal] -> M 2722563 ehp 29950 D 0.000 t=284s | cost 1 delta 1 leak 0 cands 33/741
+DPS3 +2 (26/31) Essence of the Storm [Notable] -> M 2791469 ehp 29950 D 0.000 t=285s | cost 2 delta 2 leak 0 cands 31/668
+DPS3 +5 (31/31) Whirling Assault [Notable] -> M 2952424 ehp 30028 D 0.000 t=286s | cost 5 delta 5 leak 0 cands 30/536
+DPS3 done used 31/31 evals 2016 t=286s
+  regrow +1 (1/1) Elemental Damage [Normal] -> M 2978764 ehp 29987 D 0.000 t=288s | cost 1 delta 1 leak 0 cands 143/143 full
+  regrow done used 1/1 evals 143 t=288s
+REFINE ok: dropped Strength (removed 1) M 2952424 -> 2978764 D 0.000 -> 0.000 t=288s
+  regrow +1 (1/1) Elemental Damage [Normal] -> M 2978764 ehp 29987 D 0.000 t=290s | cost 1 delta 1 leak 0 cands 143/143 full
+  regrow done used 1/1 evals 143 t=290s
+REFINE no: Elemental Damage (removed 1) M 2978764 vs 2978764 D 0.000 vs 0.000
+  regrow +1 (1/1) Attack Damage [Normal] -> M 2978764 ehp 29987 D 0.000 t=293s | cost 1 delta 1 leak 0 cands 144/144 full
+  regrow done used 1/1 evals 144 t=293s
+REFINE no: Attack Damage (removed 1) M 2978764 vs 2978764 D 0.000 vs 0.000
+  regrow +1 (1/1) Attack Damage [Normal] -> M 2978764 ehp 29987 D 0.000 t=296s | cost 1 delta 1 leak 0 cands 144/144 full
+  regrow done used 1/1 evals 144 t=296s
+REFINE no: Attack Damage (removed 1) M 2978764 vs 2978764 D 0.000 vs 0.000
+  regrow +5 (5/5) Whirling Assault [Notable] -> M 2978764 ehp 29987 D 0.000 t=302s | cost 5 delta 5 leak 0 cands 532/532 full
+  regrow done used 5/5 evals 532 t=302s
+REFINE no: Strength (removed 5) M 2978764 vs 2978764 D 0.000 vs 0.000
+  regrow +2 (2/2) Martial Artistry [Notable] -> M 3041564 ehp 29987 D 0.000 t=307s | cost 2 delta 2 leak 0 cands 367/367 full
+  regrow done used 2/2 evals 367 t=307s
+REFINE ok: dropped Shock Chance (removed 2) M 2978764 -> 3041564 D 0.000 -> 0.000 t=307s
+  regrow +1 (1/1) Quarterstaff Critical Damage [Normal] -> M 3068434 ehp 29987 D 0.000 t=309s | cost 1 delta 1 leak 0 cands 145/145 full
+  regrow done used 1/1 evals 145 t=309s
+REFINE ok: dropped Elemental Damage (removed 1) M 3041564 -> 3068434 D 0.000 -> 0.000 t=309s
+  regrow +1 (1/1) Skill Speed [Normal] -> M 3082272 ehp 29987 D 0.000 t=312s | cost 1 delta 1 leak 0 cands 145/145 full
+  regrow done used 1/1 evals 145 t=312s
+REFINE ok: dropped Attack Damage (removed 1) M 3068434 -> 3082272 D 0.000 -> 0.000 t=312s
+  regrow +1 (1/1) Attack Damage [Normal] -> M 3115023 ehp 29950 D 0.000 t=315s | cost 1 delta 1 leak 0 cands 145/145 full
+  regrow done used 1/1 evals 145 t=315s
+REFINE ok: dropped Strength (removed 1) M 3082272 -> 3115023 D 0.000 -> 0.000 t=315s
+  regrow +1 (1/1) Elemental Damage [Normal] -> M 3142607 ehp 29913 D 0.000 t=317s | cost 1 delta 1 leak 0 cands 143/143 full
+  regrow done used 1/1 evals 143 t=317s
+REFINE ok: dropped Strength (removed 1) M 3115023 -> 3142607 D 0.000 -> 0.000 t=317s
+  regrow +1 (1/1) Elemental Damage [Normal] -> M 3142607 ehp 29913 D 0.000 t=320s | cost 1 delta 1 leak 0 cands 143/143 full
+  regrow done used 1/1 evals 143 t=320s
+REFINE no: Elemental Damage (removed 1) M 3142607 vs 3142607 D 0.000 vs 0.000
+  regrow +1 (1/1) Attack Damage [Normal] -> M 3142607 ehp 29913 D 0.000 t=323s | cost 1 delta 1 leak 0 cands 144/144 full
+  regrow done used 1/1 evals 144 t=323s
+REFINE no: Attack Damage (removed 1) M 3142607 vs 3142607 D 0.000 vs 0.000
+  regrow +1 (1/1) Attack Damage [Normal] -> M 3142607 ehp 29913 D 0.000 t=325s | cost 1 delta 1 leak 0 cands 144/144 full
+  regrow done used 1/1 evals 144 t=325s
+REFINE no: Attack Damage (removed 1) M 3142607 vs 3142607 D 0.000 vs 0.000
+  regrow +1 (1/1) Sentinels [Normal] -> M 3142607 ehp 29913 D 0.000 t=328s | cost 1 delta 1 leak 0 cands 143/143 full
+  regrow done used 1/1 evals 143 t=328s
+REFINE no: Sentinels (removed 1) M 3142607 vs 3142607 D 0.000 vs 0.000
+  regrow +3 (3/3) Nature's Bite [Notable] -> M 3142607 ehp 29913 D 0.000 t=333s | cost 3 delta 3 leak 0 cands 432/432 full
+  regrow done used 3/3 evals 432 t=333s
+REFINE no: Ailment Chance and Elemental Damage (removed 3) M 3142607 vs 3142607 D 0.000 vs 0.000
+  regrow +2 (2/2) Essence of the Mountain [Notable] -> M 3142607 ehp 29913 D 0.000 t=338s | cost 2 delta 2 leak 0 cands 370/370 full
+  regrow done used 2/2 evals 370 t=338s
+REFINE no: Freeze Buildup (removed 2) M 3142607 vs 3142607 D 0.000 vs 0.000
+REFINE done ok 6 tries 16 t=338s
+  swapcand Inspiring Ally [Notable] dist 6 need 6 gain 6.2% loss 8.3% freeable 157
+  swapcand Curved Weapon [Notable] dist 18 need 18 gain 5.2% loss 31.0% freeable 157
+  swapcand Sand in the Eyes [Notable] dist 17 need 17 gain 6.7% loss 23.1% freeable 157
+  swapcand Bond of the Owl [Notable] dist 7 need 7 gain 5.8% loss 8.3% freeable 157
+  swapcand Barbaric Strength [Notable] dist 13 need 13 gain 10.1% loss 23.1% freeable 157
+  swapcand Maiming Strike [Notable] dist 8 need 8 gain 5.6% loss 11.1% freeable 157
+  swapcand Chakra of Thought [Notable] dist 9 need 9 gain 6.7% loss 11.1% freeable 157
+  swapcand Jack of all Trades [Notable] dist 19 need 19 gain 6.7% loss 31.0% freeable 157
+  swapcand Cruel Fate [Notable] dist 7 need 7 gain 5.5% loss 8.3% freeable 157
+  swapcand Crushing Judgement [Notable] dist 19 need 19 gain 5.3% loss 31.0% freeable 157
+  swapcand Colossal Weapon [Notable] dist 18 need 18 gain 5.3% loss 31.0% freeable 157
+  swapcand Singular Purpose [Notable] dist 17 need 17 gain 7.9% loss 23.1% freeable 157
+  swapcand Mass Hysteria [Notable] dist 22 need 22 gain 5.2% loss 31.0% freeable 157
+  swapcand Overwhelming Strike [Notable] dist 18 need 18 gain 8.0% loss 31.0% freeable 157
+  swapcand Giantslayer [Notable] dist 16 need 16 gain 9.7% loss 23.1% freeable 157
+  swapcand Wild Storm [Notable] dist 6 need 6 gain 5.3% loss 8.3% freeable 157
+  swapcand In Your Face [Notable] dist 9 need 9 gain 9.1% loss 11.1% freeable 157
+  swapcand Cold Nature [Notable] dist 16 need 16 gain 6.3% loss 23.1% freeable 157
+  swapcand Overwhelm [Notable] dist 19 need 19 gain 9.8% loss 31.0% freeable 157
+  swapcand Unexpected Finesse [Notable] dist 19 need 19 gain 5.7% loss 31.0% freeable 157
+  swapcand Greatsword [Notable] dist 22 need 22 gain 24.4% loss 31.0% freeable 157
+  swapcand Crushing Verdict [Notable] dist 18 need 18 gain 8.7% loss 31.0% freeable 157
+  swapcand Cull the Hordes [Notable] dist 16 need 16 gain 8.0% loss 23.1% freeable 157
+  swapcand Primal Sundering [Notable] dist 10 need 10 gain 5.2% loss 14.0% freeable 157
+  swapcand Endless Blizzard [Notable] dist 10 need 10 gain 7.6% loss 14.0% freeable 157
+  swapcand Deep Trance [Notable] dist 8 need 8 gain 5.2% loss 11.1% freeable 157
+  swapcand Volcanic Skin [Notable] dist 11 need 11 gain 5.1% loss 14.0% freeable 157
+  swapcand Impact Force [Notable] dist 13 need 13 gain 5.9% loss 23.1% freeable 157
+  swapcand Stomped [Notable] dist 23 need 23 gain 7.4% loss 41.9% freeable 157
+  swapcand Shockwaves [Notable] dist 17 need 17 gain 5.2% loss 23.1% freeable 157
+BIGSWAP stop: no target beats its cost
+BIGSWAP done ok 0 tries 0 t=346s
+  jregrow +1 (1/2) Melee Attack Speed [Normal] -> M 2645475 ehp 29913 D 0.000 t=350s | cost 1 delta 1 leak 0 cands 369/369 full
+  jregrow +1 (2/2) Melee Attack Speed [Normal] -> M 2686873 ehp 29913 D 0.000 t=350s | cost 1 delta 1 leak 0 cands 30/142
+  jregrow done used 2/2 evals 399 t=350s
+JEWELDROP no: Heart of the Well, Diamond (socket 53779, removed 2) M 2686873 vs 3142607 D 0.000 vs 0.000
+JEWELDROP done ok 0 tries 1 t=350s
+CONVERT Elemental Damage (+20 to ws1, total 20) M 3142607 -> 3142607
+CONVERT Heavy Buffer (+4 to ws1, total 24) M 3142607 -> 3142607
+CONVERT done main 123/123 ws1 24/24 cuts 0 M 3142607 D 0.000 t=350s
+WS2 stop: no gain left (cands 873)
+WS2 done used 0/24 evals 873 t=359s
+REPICK attr nodes 35: opt1/2/3 35/0/0 -> 35/0/0 (block nil, node changes 0) M 3142607 -> 3142607 EHP 29913 -> 29913 D 0.000 -> 0.000
+POINTS	main 123/123 ws1 24/24 ws2 0/24 ws3 0/0 asc 8/8	CountAllocNodes used 147 (incl. ws 24/0/0)	OK
+SPIRITCHK	M before fallback 3142607 after 3142607
+NOTABLES	29	All Natural; Blinding Strike; Bringer of Order; Chakra of Impact; Chakra of Rhythm; Concussive Attack; Cooked; Dampening Shield; Dimensional Weakspot; Direct Approach; Essence of the Mountain; Flow Like Water; Flow State; Heavy Buffer; Honed Blade; Illuminated Crown; Insightfulness; Martial Artistry; Melding; Mindful Awareness; Moment of Truth; Nature's Bite; Pure Energy; Rapid Strike; Reaching Strike; Shimmering; Stormcharged; Subterfuge Mask; Whirling Assault
+ASCNODES	I am the Blizzard...; I am the Thunder...; Sunder my Enemies...
+KEYSTONES	Mind Over Matter
+RESULT	0025_IceStrike_Invoker	Monk/Invoker	Ice Strike	lv 100	orig 307102	new 3142607	dps% 1023.3	ehp% 263.2	ehpT 30000	surv OK	points OK main 123/123 ws 24/24 0/24	notables 29/0	attrExcess 303	jewels 1/4	evals 28152 steps 96	t 370s	M 3142607 | life 2597 es 5711 mana 857 ehp 29913 | res 82/82/82/81 | str 258/45 dex 117/86 int 216/157 | spirit 40/100 | armour 1933 eva 632
+DONE t=370s

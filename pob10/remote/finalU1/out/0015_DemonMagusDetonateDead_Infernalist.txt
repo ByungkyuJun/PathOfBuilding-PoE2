@@ -1,0 +1,179 @@
+BUILD	0015_DemonMagusDetonateDead_Infernalist	Witch/Infernalist	lv 100	tree 1_0 -> 1_0	main Summon Demon Magus	metric CombinedDPS(main/minion)
+NORM	off: presetBossSkills=None	count->1: 
+ORIG	nodes 0+1 ws 0/0/0 (main = nodes - ws = 0) notables 0	M 289548 | life 2265 es 1202 mana 823 ehp 13469 | res 76/76/76/54 | str 83/73 dex 83/32 int 157/157 | spirit 270/300 | armour 4185 eva 3914
+JEWELPOOL	4 (socketed 0, item list 4)	Gear Gen, Diamond; Gear Gen, Diamond; Gear Gen, Diamond; Gear Gen, Diamond
+TARGETS	ehp 30000 (minehp 30000, ehprel 0.70 x orig 13469)	res 75/75/75 (minres 75, capped at orig)	spirit free >= 0
+EMPTY	asc kept 1	main 0	M 289548 | life 2265 es 1202 mana 823 ehp 13469 | res 76/76/76/54 | str 83/73 dex 83/32 int 157/157 | spirit 270/300 | armour 4185 eva 3914
+BUDGET	main 123	ws 24/24/0
+PLAN	main skill weapon set 1	joint true	search cap 147
+ASC stop: no gain left (cands 21)
+ASC done used 0/7 evals 21 t=1s
+DPS1 +2 (2/66) Spell and Minion Damage [Normal] -> M 301331 ehp 13469 D 5.510 t=2s | cost 2 delta 2 leak 0 cands 43/43 full
+DPS1 +6 (8/66) Power of the Dead [Notable] -> M 339770 ehp 13469 D 5.510 t=2s | cost 6 delta 6 leak 0 cands 62/62
+DPS1 +1 (9/66) Minion Damage [Normal] -> M 345779 ehp 13469 D 5.510 t=3s | cost 1 delta 1 leak 0 cands 98/98
+DPS1 +6 (15/66) Emboldening Lead [Notable] -> M 380633 ehp 13555 D 5.482 t=4s | cost 6 delta 6 leak 0 cands 79/108
+DPS1 +1 (16/66) Spell and Minion Damage [Normal] -> M 386642 ehp 13555 D 5.482 t=5s | cost 1 delta 1 leak 0 cands 190/190
+DPS1 +1 (17/66) Spell and Minion Damage [Normal] -> M 391449 ehp 13555 D 5.482 t=6s | cost 1 delta 1 leak 0 cands 189/189 full
+DPS1 +1 (18/66) Spell and Minion Damage [Normal] -> M 396261 ehp 13555 D 5.482 t=7s | cost 1 delta 1 leak 0 cands 30/188
+DPS1 +10 (28/66) Entropic Incarnation [Notable] -> M 433952 ehp 13813 D 5.396 t=8s | cost 10 delta 10 leak 0 cands 30/187
+DPS1 +2 (30/66) Grip of Evil [Notable] -> M 473525 ehp 13813 D 5.396 t=10s | cost 2 delta 2 leak 0 cands 270/318
+DPS1 +1 (31/66) Minion Critical Damage [Normal] -> M 484319 ehp 13813 D 5.396 t=10s | cost 1 delta 1 leak 0 cands 31/316
+DPS1 +1 (32/66) Minion Critical Damage [Normal] -> M 495114 ehp 13813 D 5.396 t=13s | cost 1 delta 1 leak 0 cands 315/315 full
+DPS1 +6 (38/66) Relentless Fallen [Notable] -> M 521644 ehp 13854 D 5.382 t=13s | cost 6 delta 6 leak 0 cands 30/314
+DPS1 +2 (40/66) Minion Damage [Normal] -> M 536555 ehp 13854 D 5.382 t=14s | cost 2 delta 2 leak 0 cands 121/337
+DPS1 +2 (42/66) Armed Force [Notable] -> M 549548 ehp 13854 D 5.382 t=14s | cost 2 delta 2 leak 0 cands 84/351
+DPS1 +7 (49/66) Deadly Swarm [Notable] -> M 568185 ehp 14071 D 5.310 t=16s | cost 7 delta 7 leak 0 cands 30/348
+DPS1 +1 (50/66) Minion Damage [Normal] -> M 575642 ehp 14071 D 5.310 t=18s | cost 1 delta 1 leak 0 cands 445/445 full
+DPS1 +7 (57/66) Gigantic Following [Notable] -> M 593532 ehp 14156 D 5.281 t=20s | cost 7 delta 7 leak 0 cands 38/446
+DPS1 +7 (64/66) At your Command [Notable] -> M 608446 ehp 14283 D 5.239 t=21s | cost 7 delta 7 leak 0 cands 70/416
+DPS1 +1 (65/66) Minion Attack and Cast Speed [Normal] -> M 622504 ehp 14283 D 5.239 t=22s | cost 1 delta 1 leak 0 cands 67/191
+DPS1 +1 (66/66) Minion Attack and Cast Speed [Normal] -> M 636549 ehp 14283 D 5.239 t=22s | cost 1 delta 1 leak 0 cands 31/71
+DPS1 done used 66/66 evals 2253 t=22s
+  jalt-dps stop: no gain left (cands 70)
+  jalt-dps done used 0/1 evals 70 t=47s
+  jalt-fix +1 (1/1) Energy Shield [Normal] -> M 636549 ehp 14774 D 5.075 t=47s | cost 1 delta 1 leak 0 cands 70/70 full
+  jalt-fix done used 1/1 evals 70 t=47s
+JEWEL beats tree: Gear Gen, Diamond 9.1% for 1 pts vs tree 8.2% (fix)
+JEWEL +1 (main 67) Gear Gen, Diamond socket 29123 jewel 9.1% with path 9.1% (best of 8 sockets x 4 jewels) M 636549 -> 694773
+  jalt-dps stop: no gain left (cands 71)
+  jalt-dps done used 0/1 evals 71 t=66s
+  jalt-fix +1 (1/1) Energy Shield [Normal] -> M 694773 ehp 14774 D 5.075 t=68s | cost 1 delta 1 leak 0 cands 71/71 full
+  jalt-fix done used 1/1 evals 71 t=68s
+JEWEL beats tree: Gear Gen, Diamond 8.8% for 1 pts vs tree 8.2% (fix)
+JEWEL +1 (main 68) Gear Gen, Diamond socket 28544 jewel 8.8% with path 8.8% (best of 8 sockets x 3 jewels) M 694773 -> 756176
+  jalt-dps +7 (7/7) Expendable Army [Notable] -> M 769995 ehp 14455 D 5.182 t=86s | cost 7 delta 7 leak 0 cands 374/374 full
+  jalt-dps done used 7/7 evals 374 t=86s
+  jalt-fix +2 (2/7) Mind Over Matter [Keystone] -> M 756176 ehp 17781 D 4.073 t=89s | cost 2 delta 2 leak 0 cands 374/374 full
+  jalt-fix +3 (5/7) Heavy Buffer [Notable] -> M 756176 ehp 19724 D 3.425 t=90s | cost 3 delta 3 leak 0 cands 306/306 full
+  jalt-fix +2 (7/7) Armour and Energy Shield [Normal] -> M 756176 ehp 20585 D 3.138 t=92s | cost 2 delta 2 leak 0 cands 199/199 full
+  jalt-fix done used 7/7 evals 879 t=92s
+JEWEL alt Gear Gen, Diamond: jewel+path 20.3% for 7 pts < tree 105.0% (fix) for the same points
+  jalt-dps +7 (7/7) Expendable Army [Notable] -> M 769995 ehp 14455 D 5.182 t=103s | cost 7 delta 7 leak 0 cands 374/374 full
+  jalt-dps done used 7/7 evals 374 t=103s
+  jalt-fix +2 (2/7) Mind Over Matter [Keystone] -> M 756176 ehp 17781 D 4.073 t=106s | cost 2 delta 2 leak 0 cands 374/374 full
+  jalt-fix +3 (5/7) Heavy Buffer [Notable] -> M 756176 ehp 19724 D 3.425 t=108s | cost 3 delta 3 leak 0 cands 306/306 full
+  jalt-fix +2 (7/7) Armour and Energy Shield [Normal] -> M 756176 ehp 20585 D 3.138 t=109s | cost 2 delta 2 leak 0 cands 199/199 full
+  jalt-fix done used 7/7 evals 879 t=109s
+JEWEL alt Gear Gen, Diamond: jewel+path 20.3% for 7 pts < tree 105.0% (fix) for the same points
+FIXKS	Ancestral Bond 6; Arcane Archery 14; Avatar of Fire 15; Blackflame Covenant 1; Blood Magic 11; Bulwark 17; Chaos Inoculation 8; Conduit 2; Crimson Assault 23; Eldritch Battery 4; Elemental Equilibrium 5; Embrace the Night 12; Emergency Aid 27; Eternal Youth 12; Giant's Blood 18; Glancing Blows 25; Heartstopper 18; Hollow Palm Technique 12; Indomitable Will 1; Iron Reflexes 24; Lord of the Wilds 9; Mind Over Matter 2; Necromantic Talisman 2; Oasis 23; Pain Attunement 8; Primal Hunger 11; Resolute Technique 13; Resonance 8; Ritual Cadence 3; Scarred Faith 3; Trarthan Ingenuity 22; Trusted Kinship 20; Unwavering Stance 13; Vaal Pact 21; Whispers of Doom 5; Wildsurge Incantation 3; Withering Disintegration 6; Zealot's Oath 7
+FIX start D 5.239 (ehp-52%) main left 79 (DPS1 share 0.6 of 147 free)
+FIX1 +2 (2/79) Mind Over Matter [Keystone] -> M 756176 ehp 17781 D 4.073 t=112s | cost 2 delta 2 leak 0 cands 513/513 full
+FIX1 +3 (5/79) Heavy Buffer [Notable] -> M 756176 ehp 19724 D 3.425 t=115s | cost 3 delta 3 leak 0 cands 523/523 full
+FIX1 +5 (10/79) Spiral into Depression [Notable] -> M 756176 ehp 23066 D 2.311 t=118s | cost 5 delta 5 leak 0 cands 523/523 full
+FIX1 +4 (14/79) Ruinic Helm [Notable] -> M 756176 ehp 25911 D 1.363 t=122s | cost 4 delta 4 leak 0 cands 520/520 full
+FIX1 +3 (17/79) All Natural [Notable] -> M 756176 ehp 27813 D 0.729 t=124s | cost 3 delta 3 leak 0 cands 518/518 full
+FIX1 +4 (21/79) Melding [Notable] -> M 756176 ehp 29985 D 0.000 t=128s | cost 4 delta 4 leak 0 cands 523/523 full
+FIX1 stop: constraints met
+FIX1 done used 21/79 evals 3120 t=128s
+FIX end D 0.000 () ok true main 89/147	M 756176 | life 2485 es 3490 mana 764 ehp 29985 | res 81/81/81/54 | str 188/73 dex 83/32 int 167/157 | spirit 260/300 | armour 5574 eva 3914
+  jalt-dps +5 (5/5) Necrotic Touch [Notable] -> M 764809 ehp 30139 D 0.000 t=146s | cost 5 delta 5 leak 0 cands 309/309 full
+  jalt-dps done used 5/5 evals 309 t=146s
+JEWEL2 beats tree: Gear Gen, Diamond 8.6% for 5 pts vs tree 1.1% (dps)
+JEWEL2 +5 (main 94) Gear Gen, Diamond socket 13511 jewel 8.6% with path 8.6% (best of 8 sockets x 2 jewels) M 756176 -> 820851
+  jalt-dps +5 (5/6) Necrotic Touch [Notable] -> M 829910 ehp 30139 D 0.000 t=159s | cost 5 delta 5 leak 0 cands 344/344 full
+  jalt-dps +1 (6/6) Minion Critical Damage [Normal] -> M 846069 ehp 30139 D 0.000 t=159s | cost 1 delta 1 leak 0 cands 40/88
+  jalt-dps done used 6/6 evals 384 t=159s
+JEWEL2 beats tree: Gear Gen, Diamond 8.3% for 6 pts vs tree 3.1% (dps)
+JEWEL2 +6 (main 100) Gear Gen, Diamond socket 60028 jewel 8.3% with path 8.3% (best of 8 sockets x 1 jewels) M 820851 -> 888860
+DPS3 +9 (9/47) Bringer of Order [Notable] -> M 945826 ehp 30086 D 0.000 t=163s | cost 9 delta 9 leak 0 cands 532/532 full
+DPS3 +1 (10/47) Sentinels [Normal] -> M 955320 ehp 30086 D 0.000 t=164s | cost 1 delta 1 leak 0 cands 121/578
+DPS3 +5 (15/47) Pack Encouragement [Notable] -> M 989508 ehp 30139 D 0.000 t=165s | cost 5 delta 5 leak 0 cands 31/577
+DPS3 +9 (24/47) Lord of Horrors [Notable] -> M 1035085 ehp 30288 D 0.000 t=167s | cost 9 delta 9 leak 0 cands 89/589
+DPS3 +1 (25/47) Minion Damage [Normal] -> M 1046482 ehp 30288 D 0.000 t=168s | cost 1 delta 1 leak 0 cands 92/617
+DPS3 +1 (26/47) Minion Damage [Normal] -> M 1055977 ehp 30288 D 0.000 t=171s | cost 1 delta 1 leak 0 cands 616/616 full
+DPS3 +1 (27/47) Minion Damage and Duration [Normal] -> M 1061670 ehp 30288 D 0.000 t=171s | cost 1 delta 1 leak 0 cands 32/613
+DPS3 +2 (29/47) Minion Damage [Normal] -> M 1076863 ehp 30288 D 0.000 t=172s | cost 2 delta 2 leak 0 cands 34/613
+DPS3 +1 (30/47) Minion Damage and Duration [Normal] -> M 1084465 ehp 30288 D 0.000 t=172s | cost 1 delta 1 leak 0 cands 32/611
+DPS3 +8 (38/47) Archon of Undeath [Notable] -> M 1107253 ehp 30441 D 0.000 t=174s | cost 8 delta 8 leak 0 cands 30/610
+DPS3 +2 (40/47) Minion Damage [Normal] -> M 1116749 ehp 30489 D 0.000 t=178s | cost 2 delta 2 leak 0 cands 604/604 full
+DPS3 +1 (41/47) Minion Critical Damage [Normal] -> M 1137784 ehp 30489 D 0.000 t=178s | cost 1 delta 1 leak 0 cands 73/553
+DPS3 +1 (42/47) Minion Critical Damage [Normal] -> M 1158820 ehp 30489 D 0.000 t=179s | cost 1 delta 1 leak 0 cands 30/502
+DPS3 widen: no gain within reach 10 (normal nodes 2), scanning all nodes within 5 pts
+DPS3 +5 (47/47) Minion Damage [Normal] -> M 1168677 ehp 30542 D 0.000 t=187s | cost 5 delta 5 leak 0 cands 923/923 full
+DPS3 done used 47/47 evals 3729 t=187s
+  regrow +1 (1/1) Minion Damage [Normal] -> M 1178529 ehp 30542 D 0.000 t=189s | cost 1 delta 1 leak 0 cands 126/126 full
+  regrow done used 1/1 evals 126 t=189s
+REFINE ok: dropped Minion Resistances (removed 1) M 1168677 -> 1178529 D 0.000 -> 0.000 t=189s
+  regrow +1 (1/1) Minion Damage [Normal] -> M 1188381 ehp 30542 D 0.000 t=191s | cost 1 delta 1 leak 0 cands 127/127 full
+  regrow done used 1/1 evals 127 t=191s
+REFINE ok: dropped Gigantic Following (removed 1) M 1178529 -> 1188381 D 0.000 -> 0.000 t=191s
+  regrow stop: no gain left (cands 127)
+  regrow done used 0/1 evals 127 t=192s
+REFINE no: Archon of Undeath (removed 1) M 1188381 vs 1188381 D 0.000 vs 0.000
+  regrow stop: no gain left (cands 128)
+  regrow done used 0/1 evals 128 t=194s
+REFINE no: Lord of Horrors (removed 1) M 1188381 vs 1188381 D 0.000 vs 0.000
+  regrow stop: no gain left (cands 128)
+  regrow done used 0/1 evals 128 t=196s
+REFINE no: Minion Life (removed 1) M 1188381 vs 1188381 D 0.000 vs 0.000
+  regrow stop: no gain left (cands 128)
+  regrow done used 0/1 evals 128 t=197s
+REFINE no: Minion Life (removed 1) M 1188381 vs 1188381 D 0.000 vs 0.000
+  regrow stop: no gain left (cands 311)
+  regrow done used 0/2 evals 311 t=200s
+REFINE no: Command Skill Damage (removed 2) M 1188381 vs 1188381 D 0.000 vs 0.000
+  regrow stop: no gain left (cands 127)
+  regrow done used 0/1 evals 127 t=201s
+REFINE no: Pack Encouragement (removed 1) M 1188381 vs 1188381 D 0.000 vs 0.000
+REFINE done ok 2 tries 8 t=201s
+  swapcand Warlord Leader [Notable] dist 19 need 19 gain 5.3% loss 4.0% freeable 187
+  swapcand Bond of the Viper [Notable] dist 25 need 25 gain 19.8% loss 7.5% freeable 187
+  swapcand Bond of the Mamba [Notable] dist 23 need 23 gain 11.0% loss 5.5% freeable 187
+  swapgrow +1 (1/2) Companion Damage [Normal] -> M 1282233 ehp 31397 D 0.000 t=218s | cost 1 delta 1 leak 0 cands 501/501 full
+  swapgrow +1 (2/2) Companion Damage [Normal] -> M 1296416 ehp 31397 D 0.000 t=218s | cost 1 delta 1 leak 0 cands 32/198
+  swapgrow done used 2/2 evals 533 t=218s
+BIGSWAP ok: +Bond of the Viper (est gain 19.8% loss 7.5%) dropped Lord of Horrors,Minion Life,Archon of Undeath,Minion Life,Pack Encouragement,Command Skill Damage,Minion Damage and Command Skill Cooldown,Minion Damage and Command Speed,Attribute,Minion Damage and Command Speed,Minion Damage and Command Speed,Minion Damage,Damage and Companion Damage,Attribute,Minion Damage and Duration M 1188381 -> 1296416 t=218s
+  swapcand Warlord Leader [Notable] dist 19 need 19 gain 5.8% loss 12.9% freeable 139
+  swapfix done used 0/0 evals 0 t=224s
+  swapgrow done used 0/0 evals 0 t=224s
+BIGSWAP no: +Pack Encouragement (est gain 3.3% loss 1.4%) M 1320768 vs 1296416 D 0.571
+  swapcand Warlord Leader [Notable] dist 19 need 19 gain 5.8% loss 12.9% freeable 139
+BIGSWAP stop: no target beats its cost
+BIGSWAP done ok 1 tries 2 t=230s
+  jregrow +1 (1/1) Companion Damage [Normal] -> M 1219019 ehp 31397 D 0.000 t=231s | cost 1 delta 1 leak 0 cands 197/197 full
+  jregrow done used 1/1 evals 197 t=231s
+JEWELDROP no: Gear Gen, Diamond (socket 29123, removed 1) M 1219019 vs 1296416 D 0.000 vs 0.000
+  jregrow +1 (1/1) Companion Damage [Normal] -> M 1219019 ehp 31397 D 0.000 t=233s | cost 1 delta 1 leak 0 cands 197/197 full
+  jregrow done used 1/1 evals 197 t=233s
+JEWELDROP no: Gear Gen, Diamond (socket 28544, removed 1) M 1219019 vs 1296416 D 0.000 vs 0.000
+  jregrow +1 (1/1) Companion Damage [Normal] -> M 1219019 ehp 31397 D 0.000 t=235s | cost 1 delta 1 leak 0 cands 198/198 full
+  jregrow done used 1/1 evals 198 t=235s
+JEWELDROP no: Gear Gen, Diamond (socket 13511, removed 1) M 1219019 vs 1296416 D 0.000 vs 0.000
+  jregrow +2 (2/2) Companion Damage [Normal] -> M 1232580 ehp 31397 D 0.000 t=238s | cost 2 delta 2 leak 0 cands 502/502 full
+  jregrow done used 2/2 evals 502 t=238s
+JEWELDROP no: Gear Gen, Diamond (socket 60028, removed 2) M 1232580 vs 1296416 D 0.000 vs 0.000
+JEWELDROP done ok 0 tries 4 t=239s
+  regrow2 +1 (1/1) Companion Damage [Normal] -> M 1310609 ehp 29967 D 0.000 t=241s | cost 1 delta 1 leak 0 cands 199/199 full
+  regrow2 done used 1/1 evals 199 t=241s
+REFINE2 ok: dropped Spiral into Depression M 1296416 -> 1310609
+  regrow2 +1 (1/2) Companion Damage [Normal] -> M 1306581 ehp 29967 D 0.000 t=244s | cost 1 delta 1 leak 0 cands 505/505 full
+  regrow2 +1 (2/2) Minion Damage [Normal] -> M 1320768 ehp 29967 D 0.000 t=244s | cost 1 delta 1 leak 0 cands 31/200
+  regrow2 done used 2/2 evals 536 t=244s
+REFINE2 ok: dropped Minion Stun Buildup M 1310609 -> 1320768
+  regrow2 +3 (3/4) Deadly Swarm [Notable] -> M 1308949 ehp 29967 D 0.000 t=250s | cost 3 delta 3 leak 0 cands 691/691 full
+  regrow2 +1 (4/4) Minion Damage [Normal] -> M 1320768 ehp 29967 D 0.000 t=250s | cost 1 delta 1 leak 0 cands 34/202
+  regrow2 done used 4/4 evals 725 t=250s
+  regrow2 +1 (1/1) Minion Damage [Normal] -> M 1320768 ehp 29967 D 0.000 t=252s | cost 1 delta 1 leak 0 cands 202/202 full
+  regrow2 done used 1/1 evals 202 t=252s
+  regrow2 +1 (1/1) Spell and Minion Damage [Normal] -> M 1320768 ehp 29967 D 0.000 t=254s | cost 1 delta 1 leak 0 cands 202/202 full
+  regrow2 done used 1/1 evals 202 t=254s
+CONVERT Strength (+24 to ws1, total 24) M 1320768 -> 1320768
+CONVERT done main 123/123 ws1 24/24 cuts 0 M 1320768 D 0.000 t=255s
+WS2 stop: no gain left (cands 1045)
+WS2 done used 0/24 evals 1045 t=262s
+ASC2 stop: no gain left (cands 21)
+ASC2 done used 0/7 evals 21 t=262s
+ASC3 +2 (2/7) Altered Flesh [Notable] -> M 1320768 ehp 32451 D 0.000 t=263s | cost 2 delta 2 leak 0 cands 21/21 full
+ASC3 +2 (4/7) Beidat's Hand [Notable] -> M 1320768 ehp 34015 D 0.000 t=263s | cost 2 delta 2 leak 0 cands 19/19
+ASC3 +1 (5/7) Life [Normal] -> M 1320768 ehp 34477 D 0.000 t=263s | cost 1 delta 1 leak 0 cands 15/15
+ASC3 +1 (6/7) Life [Normal] -> M 1320768 ehp 34934 D 0.000 t=264s | cost 1 delta 1 leak 0 cands 12/12
+ASC3 +1 (7/7) Mana [Normal] -> M 1320768 ehp 35055 D 0.000 t=264s | cost 1 delta 1 leak 0 cands 7/7
+ASC3 done used 7/7 evals 74 t=264s
+REPICK attr nodes 49: opt1/2/3 49/0/0 -> 49/0/0 (block nil, node changes 0) M 1320768 -> 1320768 EHP 35055 -> 35055 D 0.000 -> 0.000
+POINTS	main 123/123 ws1 24/24 ws2 0/24 ws3 0/0 asc 8/8	CountAllocNodes used 147 (incl. ws 24/0/0)	OK
+SPIRITCHK	M before fallback 1320768 after 1320768
+NOTABLES	16	All Natural; Bond of the Mamba; Bond of the Viper; Boundless Growth; Bringer of Order; Deadly Swarm; Emboldening Lead; Entropic Incarnation; Everlasting Infusions; Grip of Evil; Heavy Buffer; Melding; Power of the Dead; Raw Destruction; Relentless Fallen; Ruinic Helm
+ASCNODES	Altered Flesh; Beidat's Hand
+KEYSTONES	Mind Over Matter
+RESULT	0015_DemonMagusDetonateDead_Infernalist	Witch/Infernalist	Summon Demon Magus	lv 100	orig 289548	new 1320768	dps% 456.1	ehp% 260.3	ehpT 30000	surv OK	points OK main 123/123 ws 24/24 0/24	notables 16/0	attrExcess 316	jewels 4/4	evals 22495 steps 73	t 279s	M 1320768 | life 3097 es 4710 mana 788 ehp 35055 | res 81/81/81/54 | str 328/73 dex 83/32 int 167/157 | spirit 270/300 | armour 5156 eva 3914
+DONE t=279s

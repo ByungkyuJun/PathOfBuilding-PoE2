@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding2>
+	<Build ascendClassName="Infernalist" characterLevelAutoMode="false" className="Witch" level="100" mainSocketGroup="1" targetVersion="0_1" viewMode="CALCS">
+		<PlayerStat stat="AverageHit" value="0"/>
+		<PlayerStat stat="AverageBurstDamage" value="0"/>
+		<PlayerStat stat="Speed" value="0"/>
+		<PlayerStat stat="CritMultiplier" value="2"/>
+		<PlayerStat stat="HitChance" value="100"/>
+		<PlayerStat stat="TotalDPS" value="0"/>
+		<PlayerStat stat="TotalDot" value="0"/>
+		<PlayerStat stat="WithBleedDPS" value="0"/>
+		<PlayerStat stat="WithIgniteDPS" value="0"/>
+		<PlayerStat stat="WithPoisonDPS" value="0"/>
+		<PlayerStat stat="TotalDotDPS" value="0"/>
+		<PlayerStat stat="CullingDPS" value="0"/>
+		<PlayerStat stat="ReservationDPS" value="0"/>
+		<PlayerStat stat="CombinedDPS" value="0"/>
+		<PlayerStat stat="ManaCost" value="0"/>
+		<PlayerStat stat="ManaPercentCost" value="0"/>
+		<PlayerStat stat="ManaPerSecondCost" value="0"/>
+		<PlayerStat stat="ManaPercentPerSecondCost" value="0"/>
+		<PlayerStat stat="LifeCost" value="0"/>
+		<PlayerStat stat="LifePercentCost" value="0"/>
+		<PlayerStat stat="LifePerSecondCost" value="0"/>
+		<PlayerStat stat="LifePercentPerSecondCost" value="0"/>
+		<PlayerStat stat="ESCost" value="0"/>
+		<PlayerStat stat="ESPerSecondCost" value="0"/>
+		<PlayerStat stat="ESPercentPerSecondCost" value="0"/>
+		<PlayerStat stat="WardCost" value="0"/>
+		<PlayerStat stat="WardPercentCost" value="0"/>
+		<PlayerStat stat="WardPerSecondCost" value="0"/>
+		<PlayerStat stat="RageCost" value="0"/>
+		<PlayerStat stat="SoulCost" value="0"/>
+		<PlayerStat stat="Str" value="152"/>
+		<PlayerStat stat="ReqStr" value="32"/>
+		<PlayerStat stat="Dex" value="83"/>
+		<PlayerStat stat="ReqDex" value="80"/>
+		<PlayerStat stat="Int" value="91"/>
+		<PlayerStat stat="ReqInt" value="87"/>
+		<PlayerStat stat="Devotion" value="0"/>
+		<PlayerStat stat="Tribute" value="0"/>
+		<PlayerStat stat="TotalEHP" value="17452.863616138"/>
+		<PlayerStat stat="PhysicalMaximumHitTaken" value="4637"/>
+		<PlayerStat stat="LightningMaximumHitTaken" value="16537"/>
+		<PlayerStat stat="FireMaximumHitTaken" value="16537"/>
+		<PlayerStat stat="ColdMaximumHitTaken" value="16537"/>
+		<PlayerStat stat="ChaosMaximumHitTaken" value="16201"/>
+		<PlayerStat stat="Nightguard" value="0"/>
+		<PlayerStat stat="Darkness" value="0"/>
+		<PlayerStat stat="ReservedDarkness" value="0"/>
+		<PlayerStat stat="Spirit" value="300"/>
+		<PlayerStat stat="SpiritUnreserved" value="300"/>
+		<PlayerStat stat="SpiritUnreservedPercent" value="100"/>
+		<PlayerStat stat="Life" value="2818"/>
+		<PlayerStat stat="Spec:LifeInc" value="13"/>
+		<PlayerStat stat="LifeUnreserved" value="2818"/>
+		<PlayerStat stat="LifeRecoverable" value="2818"/>
+		<PlayerStat stat="LifeUnreservedPercent" value="100"/>
+		<PlayerStat stat="LifeRegenRecovery" value="0"/>
+		<PlayerStat stat="LifeLeechGainRate" value="0"/>
+		<PlayerStat stat="LifeLeechAmountTotal" value="0"/>
+		<PlayerStat stat="LifeLeechDuration" value="1"/>
+		<PlayerStat stat="Mana" value="643"/>
+		<PlayerStat stat="Spec:ManaInc" value="0"/>
+		<PlayerStat stat="ManaUnreserved" value="643"/>
+		<PlayerStat stat="ManaUnreservedPercent" value="100"/>
+		<PlayerStat stat="ManaRegenRecovery" value="25.7"/>
+		<PlayerStat stat="ManaLeechGainRate" value="0"/>
+		<PlayerStat stat="ManaLeechAmountTotal" value="0"/>
+		<PlayerStat stat="ManaLeechDuration" value="1"/>
+		<PlayerStat stat="EnergyShield" value="1160"/>
+		<PlayerStat stat="EnergyShieldRecoveryCap" value="1160"/>
+		<PlayerStat stat="Spec:EnergyShieldInc" value="0"/>
+		<PlayerStat stat="EnergyShieldRegenRecovery" value="0"/>
+		<PlayerStat stat="EnergyShieldLeechGainRate" value="0"/>
+		<PlayerStat stat="EnergyShieldLeechAmountTotal" value="0"/>
+		<PlayerStat stat="EnergyShieldLeechDuration" value="1"/>
+		<PlayerStat stat="Ward" value="155"/>
+		<PlayerStat stat="WardRegenRecovery" value="7.8"/>
+		<PlayerStat stat="RageRegenRecovery" value="0"/>
+		<PlayerStat stat="Evasion" value="4901"/>
+		<PlayerStat stat="Spec:EvasionInc" value="0"/>
+		<PlayerStat stat="EvadeChance" value="35"/>
+		<PlayerStat stat="MeleeEvadeChance" value="35"/>
+		<PlayerStat stat="ProjectileEvadeChance" value="35"/>
+		<PlayerStat stat="SpellEvadeChance" value="35"/>
+		<PlayerStat stat="SpellProjectileEvadeChance" value="35"/>
+		<PlayerStat stat="DeflectionRating" value="3381.69"/>
+		<PlayerStat stat="DeflectChance" value="24"/>
+		<PlayerStat stat="Armour" value="72"/>
+		<PlayerStat stat="Spec:ArmourInc" value="0"/>
+		<PlayerStat stat="PhysicalDamageReduction" value="1"/>
+		<PlayerStat stat="EffectiveBlockChance" value="0"/>
+		<PlayerStat stat="EffectiveSpellBlockChance" value="0"/>
+		<PlayerStat stat="AttackDodgeChance" value="0"/>
+		<PlayerStat stat="SpellDodgeChance" value="0"/>
+		<PlayerStat stat="EffectiveSpellSuppressionChance" value="0"/>
+		<PlayerStat stat="FireResist" value="75"/>
+		<PlayerStat stat="FireResistOverCap" value="15"/>
+		<PlayerStat stat="ColdResist" value="75"/>
+		<PlayerStat stat="ColdResistOverCap" value="15"/>
+		<PlayerStat stat="LightningResist" value="75"/>
+		<PlayerStat stat="LightningResistOverCap" value="15"/>
+		<PlayerStat stat="ChaosResist" value="75"/>
+		<PlayerStat stat="ChaosResistOverCap" value="6"/>
+		<PlayerStat stat="EffectiveMovementSpeedMod" value="0.97"/>
+		<PlayerStat stat="PresenceRadiusMetres" value="4"/>
+		<PlayerStat stat="FullDPS" value="45784.406463344"/>
+		<PlayerStat stat="FullDotDPS" value="14523.666645581"/>
+		<FullDPSSkill skillPart="Infernal Hound: Basic Attack" source="" stat="Summon Infernal Hound" value="28971.519494595"/>
+		<FullDPSSkill skillPart="" source="Summon Infernal Hound" stat="Best Bleed DPS" value="7563.4344325248"/>
+		<FullDPSSkill skillPart="" source="Summon Infernal Hound" stat="Best Poison DPS" value="4614.0322130564"/>
+		<FullDPSSkill skillPart="" source="Summon Infernal Hound (Infernal Legion)" stat="Best Ignite DPS" value="2346.2"/>
+		<FullDPSSkill skillPart="" source="" stat="Full Culling DPS" value="2289.2203231672"/>
+		<PlayerStat stat="PowerCharges" value="0"/>
+		<PlayerStat stat="PowerChargesMax" value="3"/>
+		<PlayerStat stat="FrenzyCharges" value="0"/>
+		<PlayerStat stat="FrenzyChargesMax" value="3"/>
+		<PlayerStat stat="EnduranceCharges" value="0"/>
+		<PlayerStat stat="EnduranceChargesMax" value="3"/>
+		<MinionStat stat="AverageDamage" value="14295.157645359"/>
+		<MinionStat stat="Speed" value="2.0266666666667"/>
+		<MinionStat stat="Speed" value="2.0266666666667"/>
+		<MinionStat stat="TotalDPS" value="28971.519494595"/>
+		<MinionStat stat="TotalDot" value="0"/>
+		<MinionStat stat="BleedDPS" value="7563.4344325248"/>
+		<MinionStat stat="WithBleedDPS" value="36534.95392712"/>
+		<MinionStat stat="WithIgniteDPS" value="28971.519494595"/>
+		<MinionStat stat="PoisonDPS" value="4614.0322130564"/>
+		<MinionStat stat="PoisonDamage" value="18456.128852226"/>
+		<MinionStat stat="WithPoisonDPS" value="33585.551707652"/>
+		<MinionStat stat="TotalDotDPS" value="12177.466645581"/>
+		<MinionStat stat="CullingDPS" value="0"/>
+		<MinionStat stat="ReservationDPS" value="0"/>
+		<MinionStat stat="CombinedDPS" value="41148.986140176"/>
+		<MinionStat stat="Life" value="14629"/>
+		<MinionStat stat="LifeRegenRecovery" value="0"/>
+		<MinionStat stat="LifeLeechGainRate" value="0"/>
+		<MinionStat stat="EnergyShield" value="0"/>
+		<MinionStat stat="EnergyShieldRegenRecovery" value="0"/>
+		<MinionStat stat="EnergyShieldLeechGainRate" value="0"/>
+		<Buffs buffList="ArmourBreak" combatList="" curseList=""/>
+		<TimelessData devotionVariant1="1" devotionVariant2="1" searchList="" searchListFallback="" socketFilterDistance="0"/>
+	</Build>
+	<Calcs>
+		<Input name="misc_buffMode" string="EFFECTIVE"/>
+		<Input name="skill_number" number="1"/>
+		<Section collapsed="false" id="SkillSelect" subsection="ViewSkillDetails"/>
+		<Section collapsed="false" id="HitDamage" subsection="SkillHitDamage"/>
+		<Section collapsed="false" id="Warcries" subsection="EmpoweredStats"/>
+		<Section collapsed="false" id="Dot" subsection="SkillDamageoverTime"/>
+		<Section collapsed="false" id="Speed" subsection="AttackCastRate"/>
+		<Section collapsed="false" id="Crit" subsection="Crits"/>
+		<Section collapsed="false" id="Impale" subsection="Impale"/>
+		<Section collapsed="false" id="SkillTypeStats" subsection="SkilltypespecificStats"/>
+		<Section collapsed="false" id="HitChance" subsection="Accuracy"/>
+		<Section collapsed="false" id="Bleed" subsection="Bleed"/>
+		<Section collapsed="false" id="Poison" subsection="Poison"/>
+		<Section collapsed="false" id="Ignite" subsection="Ignite"/>
+		<Section collapsed="false" id="Decay" subsection="Decay"/>
+		<Section collapsed="false" id="LeechGain" subsection="LeechGainonHit"/>
+		<Section collapsed="false" id="EleAilments" subsection="NonDamagingAilments"/>
+		<Section collapsed="false" id="MiscEffects" subsection="OtherEffects"/>
+		<Section collapsed="false" id="Attributes" subsection="Attributes"/>
+		<Section collapsed="false" id="Life" subsection="Life"/>
+		<Section collapsed="false" id="Mana" subsection="Mana"/>
+		<Section collapsed="false" id="Spirit" subsection="Spirit"/>
+		<Section collapsed="false" id="EnergyShield" subsection="EnergyShield"/>
+		<Section collapsed="false" id="Ward" subsection="RunicWard"/>
+		<Section collapsed="false" id="Resist" subsection="Resists"/>
+		<Section collapsed="false" id="Armour" subsection="Armour"/>
+		<Section collapsed="false" id="Evasion" subsection="Evasion"/>
+		<Section collapsed="false" id="DamageAvoidance" subsection="DamageAvoidance"/>
+		<Section collapsed="false" id="DamageAvoidance" subsection="Block"/>
+		<Section collapsed="false" id="DamageAvoidance" subsection="Dodge"/>
+		<Section collapsed="false" id="DamageAvoidance" subsection="Deflection"/>
+		<Section collapsed="false" id="Flasks" subsection="Flasks"/>
+		<Section collapsed="true" id="Flasks" subsection="UtilityFlasks"/>
+		<Section collapsed="true" id="Flasks" subsection="LifeFlasks"/>
+		<Section collapsed="true" id="Flasks" subsection="ManaFlasks"/>
+		<Section collapsed="true" id="Flasks" subsection="Charms"/>
+		<Section collapsed="true" id="Rage" subsection="Rage"/>
+		<Section collapsed="true" id="Charges" subsection="Charges"/>
+		<Section collapsed="true" id="Charges" subsection="Endurance"/>
+		<Section collapsed="true" id="Charges" subsection="Frenzy"/>
+		<Section collapsed="true" id="Charges" subsection="Power"/>
+		<Section collapsed="false" id="MiscDefences" subsection="OtherDefences"/>
+		<Section collapsed="false" id="MiscDefences" subsection="StunDuration"/>
+		<Section collapsed="true" id="MiscDefences" subsection="OtherAvoidance"/>
+		<Section collapsed="true" id="MiscDefences" subsection="OtherAilmentDefences"/>
+		<Section collapsed="false" id="DamageTaken" subsection="DamageTaken"/>
+		<Section collapsed="false" id="DamageTaken" subsection="DamagingHits"/>
+		<Section collapsed="false" id="DamageTaken" subsection="EffectiveHealthPool"/>
+		<Section collapsed="false" id="DamageTaken" subsection="MaximumHitTaken"/>
+		<Section collapsed="true" id="DamageTaken" subsection="RecoupandHitTakenOverTime"/>
+		<Section collapsed="false" id="DamageTaken" subsection="DotsandBuildDegens"/>
+		<Section collapsed="true" id="DamageTaken" subsection="EnemyDegens"/>
+	</Calcs>
+	<Config activeConfigSet="1">
+		<ConfigSet id="1" title="Default">
+			<Placeholder name="ChillStacks" number="1"/>
+			<Placeholder name="ScorchStacks" number="1"/>
+			<Placeholder name="ShockStacks" number="1"/>
+			<Placeholder name="conditionCorruptingCryStages" number="10"/>
+			<Placeholder name="demonFormStacks" number="10"/>
+			<Placeholder name="enemyArmour" number="8063"/>
+			<Placeholder name="enemyChaosDamage" number="386"/>
+			<Placeholder name="enemyChaosResist" number="0"/>
+			<Placeholder name="enemyColdDamage" number="965"/>
+			<Placeholder name="enemyColdPen" number="3"/>
+			<Placeholder name="enemyColdResist" number="50"/>
+			<Placeholder name="enemyCritChance" number="5"/>
+			<Placeholder name="enemyCritDamage" number="30"/>
+			<Placeholder name="enemyCriticalWeaknessStacks" number="10"/>
+			<Placeholder name="enemyDamageRollRange" number="70"/>
+			<Placeholder name="enemyDistance" number="20"/>
+			<Placeholder name="enemyEvasion" number="1175"/>
+			<Placeholder name="enemyFireDamage" number="965"/>
+			<Placeholder name="enemyFirePen" number="3"/>
+			<Placeholder name="enemyFireResist" number="50"/>
+			<Placeholder name="enemyLevel" number="82"/>
+			<Placeholder name="enemyLightningDamage" number="965"/>
+			<Placeholder name="enemyLightningPen" number="3"/>
+			<Placeholder name="enemyLightningResist" number="50"/>
+			<Placeholder name="enemyPhysicalDamage" number="965"/>
+			<Placeholder name="enemySpeed" number="700"/>
+			<Placeholder name="monsterPower" number="20"/>
+			<Placeholder name="multiplierCurrentEnergyShield" number="100"/>
+			<Placeholder name="multiplierDifferentAmmoFired" number="1"/>
+			<Placeholder name="multiplierDifferentGrenadeFired" number="1"/>
+			<Placeholder name="multiplierFrostBombExposurePulse" number="20"/>
+			<Placeholder name="multiplierStunnedRecently" number="1"/>
+			<Placeholder name="multiplierWarcryUsedRecently" number="1"/>
+			<Placeholder name="multiplierWitheredStackCountSelf" number="10"/>
+			<Placeholder name="sigilOfPowerStages" number="1"/>
+			<CustomModifierBlock enabled="true" title="Default">
+				
+			</CustomModifierBlock>
+		</ConfigSet>
+	</Config>
+	<Import exportParty="false" useGeneratedItemText="true"/>
+	<Items activeItemSet="1" showStatDifferences="true" weaponSet="1">
+		<Item id="5">
+			Rarity: UNIQUE
+Kalandra&apos;s Touch
+Ring
+LevelReq: 0
+Implicits: 0
+Reflects opposite Ring
+Mirrored
+			<ModRange id="1" range="1"/>
+		</Item>
+		<Item id="6">
+			Rarity: RARE
+Gear Gen
+Diamond
+Crafted: true
+Prefix: {range:1}JewelMinionDamage
+Prefix: {range:1}JewelEvasion
+Suffix: {range:1}JewelMinionCriticalMultiplier
+Suffix: {range:1}JewelMinionAttackandCastSpeed
+Item Level: 82
+LevelReq: 0
+Implicits: 0
+{tags:defences,evasion}{prefix}18% increased Evasion Rating
+{tags:minion_damage,damage,minion}{prefix}Minions deal 12% increased Damage
+{tags:caster_speed,minion_speed,attack,caster,speed,minion}{suffix}Minions have 4% increased Attack and Cast Speed
+{tags:minion_damage,damage,minion,critical}{suffix}Minions have 24% increased Critical Damage Bonus
+			<ModRange id="1" range="1"/>
+			<ModRange id="2" range="1"/>
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+		</Item>
+		<Item id="1">
+			Rarity: RARE
+Gear Gen
+Wrath Sceptre
+Spirit: 100
+Crafted: true
+Prefix: {range:1}NearbyAlliesAllDamage8
+Prefix: {range:1}GlobalMinionSpellSkillGemLevelWeaponPrefix4
+Prefix: {range:1}NearbyAlliesAddedPhysicalDamage9
+Suffix: {range:1}NearbyAlliesIncreasedAttackSpeed4
+Suffix: {range:1}NearbyAlliesCriticalMultiplier6
+Suffix: {range:1}NearbyAlliesCriticalStrikeChance6
+Item Level: 82
+Quality: 20
+Sockets: S
+Rune: Primate Idol
+LevelReq: 65
+Implicits: 2
+{enchant}{rune}Allies in your Presence deal 40% increased Damage
+{enchant}{rune}Bonded: 40% increased Damage while Shapeshifted
+{tags:damage}{prefix}Allies in your Presence deal 119% increased Damage
+{tags:physical_damage,damage,physical,attack}{prefix}Allies in your Presence deal 19 to 32 added Attack Physical Damage
+{tags:critical}{suffix}Allies in your Presence have 38% increased Critical Hit Chance
+{tags:damage,critical}{suffix}Allies in your Presence have 39% increased Critical Damage Bonus
+{tags:attack,speed}{suffix}Allies in your Presence have 16% increased Attack Speed
+{tags:minion,gem}{prefix}+4 to Level of all Minion Skills
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="1"/>
+			<ModRange id="7" range="1"/>
+			<ModRange id="8" range="1"/>
+		</Item>
+		<Item id="2">
+			Rarity: RARE
+Gear Gen
+Wrath Sceptre
+Spirit: 100
+Crafted: true
+Prefix: {range:1}GlobalMinionSpellSkillGemLevelWeaponPrefix4
+Prefix: {range:1}NearbyAlliesAllDamage8
+Prefix: {range:1}NearbyAlliesAddedPhysicalDamage9
+Suffix: {range:1}NearbyAlliesIncreasedAttackSpeed4
+Suffix: {range:1}NearbyAlliesCriticalMultiplier6
+Suffix: {range:1}NearbyAlliesCriticalStrikeChance6
+Item Level: 82
+Quality: 20
+Sockets: S
+Rune: Primate Idol
+LevelReq: 65
+Implicits: 2
+{enchant}{rune}Allies in your Presence deal 40% increased Damage
+{enchant}{rune}Bonded: 40% increased Damage while Shapeshifted
+{tags:damage}{prefix}Allies in your Presence deal 119% increased Damage
+{tags:physical_damage,damage,physical,attack}{prefix}Allies in your Presence deal 19 to 32 added Attack Physical Damage
+{tags:critical}{suffix}Allies in your Presence have 38% increased Critical Hit Chance
+{tags:damage,critical}{suffix}Allies in your Presence have 39% increased Critical Damage Bonus
+{tags:attack,speed}{suffix}Allies in your Presence have 16% increased Attack Speed
+{tags:minion,gem}{prefix}+4 to Level of all Minion Skills
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="1"/>
+			<ModRange id="7" range="1"/>
+			<ModRange id="8" range="1"/>
+		</Item>
+		<Item id="8">
+			Rarity: RARE
+Gear Gen
+Runeforged Sacrificial Regalia
+Base Type Id: Metadata/Items/Armours/BodyArmours/FourBodyStrDexInt2Verisium3
+Evasion: 1787
+Energy Shield: 312
+Runic Ward: 155
+Crafted: true
+Prefix: {range:1}LocalIncreasedArmourAndEvasionAndEnergyShield8
+Prefix: {range:1}LocalIncreasedEvasionRating11
+Prefix: {range:1}LocalBaseEvasionRatingAndEnergyShield8___
+Suffix: {range:1}ColdResist8
+Suffix: {range:1}FireResist8
+Suffix: {range:1}LightningResist8
+Item Level: 82
+Quality: 20
+Sockets: S S
+Rune: Greater Rune of Leadership
+Rune: Greater Rune of Leadership
+LevelReq: 65
+Implicits: 2
+{enchant}{rune}Bonded: Minions have +20% to all Elemental Resistances
+{enchant}{rune}Minions take 20% of Physical Damage as Lightning Damage
+{tags:defences,evasion}{prefix}+461 to Evasion Rating
+{tags:defences,evasion,energy_shield}{prefix}+48 to maximum Energy Shield
+{tags:defences,armour,evasion,energy_shield}{prefix}110% increased Armour, Evasion and Energy Shield
+{tags:elemental_resistance,fire_resistance,elemental,fire,resistance}{suffix}+45% to Fire Resistance
+{tags:cold_resistance,elemental_resistance,elemental,cold,resistance}{suffix}+45% to Cold Resistance
+{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{suffix}+45% to Lightning Resistance
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="1"/>
+			<ModRange id="7" range="1"/>
+			<ModRange id="8" range="1"/>
+		</Item>
+		<Item id="12">
+			Rarity: RARE
+Gear Gen
+Grinning Mask
+Evasion: 674
+Energy Shield: 206
+Crafted: true
+Prefix: {range:1}IncreasedLife10
+Prefix: {range:1}LocalIncreasedEvasionAndEnergyShield7
+Prefix: {range:1}LocalBaseEvasionRatingAndEnergyShield5_
+Suffix: {range:1}GlobalMinionSpellSkillGemLevel2
+Suffix: {range:1}ChaosResist6
+Suffix: {range:1}EvasionGrantsDeflection5
+Item Level: 82
+Quality: 20
+Sockets: S
+Rune: Legacy of Greymake
+LevelReq: 80
+Implicits: 2
+{enchant}{rune}+50 to all Attributes
+{enchant}{rune}Bonded: +1 Maximum Life per Level
+{tags:defences,evasion,energy_shield}{prefix}+94 to Evasion Rating
+{tags:defences,evasion,energy_shield}{prefix}+29 to maximum Energy Shield
+{tags:defences,evasion,energy_shield}{prefix}100% increased Evasion and Energy Shield
+{tags:resource,life}{prefix}+179 to maximum Life
+{tags:minion,gem}{suffix}+2 to Level of all Minion Skills
+{tags:chaos_resistance,chaos,resistance}{suffix}+27% to Chaos Resistance
+{tags:defences,evasion}{suffix}Gain Deflection Rating equal to 23% of Evasion Rating
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="1"/>
+			<ModRange id="7" range="1"/>
+			<ModRange id="8" range="1"/>
+			<ModRange id="9" range="1"/>
+		</Item>
+		<Item id="3">
+			Rarity: RARE
+Gear Gen
+Grand Manchettes
+Armour: 72
+Evasion: 276
+Energy Shield: 92
+Crafted: true
+Prefix: {range:1}IncreasedLife9
+Prefix: {range:1}LocalIncreasedEnergyShield7
+Prefix: {range:1}LocalIncreasedEvasionRating7_
+Suffix: {range:1}ChaosResist6
+Suffix: {range:1}EvasionGrantsDeflection5
+Suffix: {range:1}Strength8
+Item Level: 82
+Quality: 20
+Sockets: S
+Rune: Legacy of Deathblow
+LevelReq: 65
+Implicits: 2
+{enchant}{rune}Bonded: Gain 30 Life per enemy killed
+{enchant}{rune}Culling Strike
+{tags:defences,evasion}{prefix}+176 to Evasion Rating
+{tags:defences,energy_shield}{prefix}+60 to maximum Energy Shield
+{tags:resource,life}{prefix}+159 to maximum Life
+{tags:attribute}{suffix}+33 to Strength
+{tags:chaos_resistance,chaos,resistance}{suffix}+27% to Chaos Resistance
+{tags:defences,evasion}{suffix}Gain Deflection Rating equal to 23% of Evasion Rating
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="1"/>
+			<ModRange id="7" range="1"/>
+			<ModRange id="8" range="1"/>
+		</Item>
+		<Item id="10">
+			Rarity: RARE
+Gear Gen
+Daggerfoot Shoes
+Evasion: 523
+Energy Shield: 163
+Crafted: true
+Prefix: {range:1}IncreasedLife9
+Prefix: {range:1}LocalIncreasedEvasionAndEnergyShield7
+Prefix: {range:1}LocalBaseEvasionRatingAndEnergyShield4
+Suffix: {range:1}ChaosResist6
+Suffix: {range:1}EvasionGrantsDeflection5
+Suffix: None
+Item Level: 82
+Quality: 20
+Sockets: S
+Rune: Greater Rune of Leadership
+LevelReq: 80
+Implicits: 2
+{enchant}{rune}Bonded: Minions have +10% to all Elemental Resistances
+{enchant}{rune}Minions take 10% of Physical Damage as Lightning Damage
+{tags:defences,evasion,energy_shield}{prefix}+78 to Evasion Rating
+{tags:defences,evasion,energy_shield}{prefix}+25 to maximum Energy Shield
+{tags:defences,evasion,energy_shield}{prefix}100% increased Evasion and Energy Shield
+{tags:resource,life}{prefix}+159 to maximum Life
+{tags:chaos_resistance,chaos,resistance}{suffix}+27% to Chaos Resistance
+{tags:defences,evasion}{suffix}Gain Deflection Rating equal to 23% of Evasion Rating
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="1"/>
+			<ModRange id="7" range="1"/>
+			<ModRange id="8" range="1"/>
+		</Item>
+		<Item id="4">
+			Rarity: RARE
+Gear Gen
+Crimson Amulet
+Crafted: true
+Prefix: {range:1}IncreasedEnergyShieldPercent7
+Prefix: {range:1}IncreasedEvasionRatingPercent7
+Prefix: {range:1}MaximumLifeIncrease3
+Suffix: {range:1}AllResistances6
+Suffix: {range:1}ColdResist8
+Suffix: {range:1}FireResist8
+Item Level: 82
+LevelReq: 65
+Implicits: 0
+{tags:defences,evasion}{prefix}50% increased Evasion Rating
+{tags:defences,energy_shield}{prefix}50% increased maximum Energy Shield
+{tags:resource,life}{prefix}8% increased maximum Life
+{tags:cold_resistance,elemental_resistance,fire_resistance,lightning_resistance,elemental,fire,cold,lightning,resistance}{suffix}+18% to all Elemental Resistances
+{tags:elemental_resistance,fire_resistance,elemental,fire,resistance}{suffix}+45% to Fire Resistance
+{tags:cold_resistance,elemental_resistance,elemental,cold,resistance}{suffix}+45% to Cold Resistance
+			<ModRange id="1" range="1"/>
+			<ModRange id="2" range="1"/>
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="1"/>
+		</Item>
+		<Item id="7">
+			Rarity: RARE
+Gear Gen
+Iron Ring
+Crafted: true
+Prefix: {range:1}MinionDamage8
+Prefix: {range:1}MinionLifeRing6
+Prefix: {range:1}IncreasedLife8
+Suffix: {range:1}AllResistances5
+Suffix: {range:1}AllAttributes4
+Suffix: {range:1}MinionAttackSpeedAndCastSpeed4
+Item Level: 82
+LevelReq: 65
+Implicits: 0
+{tags:resource,life}{prefix}+139 to maximum Life
+{tags:attribute}{suffix}+13 to all Attributes
+{tags:cold_resistance,elemental_resistance,fire_resistance,lightning_resistance,elemental,fire,cold,lightning,resistance}{suffix}+16% to all Elemental Resistances
+{tags:resource,life,minion}{prefix}Minions have 30% increased maximum Life
+{tags:minion_damage,damage,minion}{prefix}Minions deal 31% increased Damage
+{tags:caster_speed,minion_speed,attack,caster,speed,minion}{suffix}Minions have 10% increased Attack and Cast Speed
+			<ModRange id="1" range="1"/>
+			<ModRange id="2" range="1"/>
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="1"/>
+		</Item>
+		<Item id="15">
+			Rarity: RARE
+Gear Gen
+Golden Obi
+Charm Slots: 0
+Crafted: true
+Prefix: {range:1}DamageRemovedFromManaBeforeLife4
+Prefix: {range:1}IncreasedLife10
+Prefix: {range:1}MinionLifeRing6
+Suffix: {range:1}LightningResist8
+Suffix: {range:1}MinionGemLevelBelt2
+Suffix: {range:1}Strength9
+Item Level: 82
+LevelReq: 65
+Implicits: 0
+{tags:resource,life}{prefix}+179 to maximum Life
+{tags:minion,gem}{suffix}+2 to Level of all Minion Skills
+{tags:attribute}{suffix}+36 to Strength
+{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{suffix}+45% to Lightning Resistance
+{tags:resource,life,minion}{prefix}Minions have 30% increased maximum Life
+{tags:resource,life,mana}{prefix}15% of Damage is taken from Mana before Life
+			<ModRange id="1" range="1"/>
+			<ModRange id="2" range="1"/>
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+			<ModRange id="5" range="1"/>
+			<ModRange id="6" range="1"/>
+		</Item>
+		<Item id="11">
+			Rarity: RARE
+Gear Gen
+Diamond
+Crafted: true
+Prefix: {range:1}JewelMinionDamage
+Prefix: {range:1}JewelEvasion
+Suffix: {range:1}JewelMinionCriticalMultiplier
+Suffix: {range:1}JewelMinionAttackandCastSpeed
+Item Level: 82
+LevelReq: 0
+Implicits: 0
+{tags:defences,evasion}{prefix}18% increased Evasion Rating
+{tags:minion_damage,damage,minion}{prefix}Minions deal 12% increased Damage
+{tags:caster_speed,minion_speed,attack,caster,speed,minion}{suffix}Minions have 4% increased Attack and Cast Speed
+{tags:minion_damage,damage,minion,critical}{suffix}Minions have 24% increased Critical Damage Bonus
+			<ModRange id="1" range="1"/>
+			<ModRange id="2" range="1"/>
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+		</Item>
+		<Item id="9">
+			Rarity: RARE
+Gear Gen
+Diamond
+Crafted: true
+Prefix: {range:1}JewelMinionDamage
+Prefix: {range:1}JewelEvasion
+Suffix: {range:1}JewelMinionCriticalMultiplier
+Suffix: {range:1}JewelMinionAttackandCastSpeed
+Item Level: 82
+LevelReq: 0
+Implicits: 0
+{tags:defences,evasion}{prefix}18% increased Evasion Rating
+{tags:minion_damage,damage,minion}{prefix}Minions deal 12% increased Damage
+{tags:caster_speed,minion_speed,attack,caster,speed,minion}{suffix}Minions have 4% increased Attack and Cast Speed
+{tags:minion_damage,damage,minion,critical}{suffix}Minions have 24% increased Critical Damage Bonus
+			<ModRange id="1" range="1"/>
+			<ModRange id="2" range="1"/>
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+		</Item>
+		<Item id="13">
+			Rarity: RARE
+Gear Gen
+Diamond
+Crafted: true
+Prefix: {range:1}JewelMinionDamage
+Prefix: {range:1}JewelEvasion
+Suffix: {range:1}JewelMinionCriticalMultiplier
+Suffix: {range:1}JewelMinionAttackandCastSpeed
+Item Level: 82
+LevelReq: 0
+Implicits: 0
+{tags:defences,evasion}{prefix}18% increased Evasion Rating
+{tags:minion_damage,damage,minion}{prefix}Minions deal 12% increased Damage
+{tags:caster_speed,minion_speed,attack,caster,speed,minion}{suffix}Minions have 4% increased Attack and Cast Speed
+{tags:minion_damage,damage,minion,critical}{suffix}Minions have 24% increased Critical Damage Bonus
+			<ModRange id="1" range="1"/>
+			<ModRange id="2" range="1"/>
+			<ModRange id="3" range="1"/>
+			<ModRange id="4" range="1"/>
+		</Item>
+		<ItemSet id="1" title="Default" weaponSet="1">
+			<Slot itemId="1" itemPbURL="" name="Weapon 1"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Swap"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 1 Set 3"/>
+			<Slot itemId="2" itemPbURL="" name="Weapon 2"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Swap"/>
+			<Slot itemId="0" itemPbURL="" name="Weapon 2 Set 3"/>
+			<Slot itemId="12" itemPbURL="" name="Helmet"/>
+			<Slot itemId="8" itemPbURL="" name="Body Armour"/>
+			<Slot itemId="3" itemPbURL="" name="Gloves"/>
+			<Slot itemId="10" itemPbURL="" name="Boots"/>
+			<Slot itemId="4" itemPbURL="" name="Amulet"/>
+			<Slot itemId="5" itemPbURL="" name="Ring 1"/>
+			<Slot itemId="7" itemPbURL="" name="Ring 2"/>
+			<Slot itemId="0" itemPbURL="" name="Ring 3"/>
+			<Slot itemId="15" itemPbURL="" name="Belt"/>
+			<Slot itemId="0" itemPbURL="" name="Charm 1"/>
+			<Slot itemId="0" itemPbURL="" name="Charm 2"/>
+			<Slot itemId="0" itemPbURL="" name="Charm 3"/>
+			<Slot itemId="0" itemPbURL="" name="Charm 4"/>
+			<Slot itemId="0" itemPbURL="" name="Charm 5"/>
+			<Slot itemId="0" itemPbURL="" name="Charm 6"/>
+			<Slot itemId="0" itemPbURL="" name="Flask 1"/>
+			<Slot itemId="0" itemPbURL="" name="Flask 2"/>
+			<Slot itemId="0" itemPbURL="" name="Arm 1"/>
+			<Slot itemId="0" itemPbURL="" name="Arm 2"/>
+			<Slot itemId="0" itemPbURL="" name="Leg 1"/>
+			<Slot itemId="0" itemPbURL="" name="Leg 2"/>
+			<RuneSlot runeName="None" slotName="Helmet Rune #1"/>
+			<RuneSlot runeName="None" slotName="Body Armour Rune #1"/>
+			<RuneSlot runeName="None" slotName="Body Armour Rune #2"/>
+			<RuneSlot runeName="None" slotName="Gloves Rune #1"/>
+			<RuneSlot runeName="None" slotName="Boots Rune #1"/>
+		</ItemSet>
+		<TradeSearchWeights/>
+	</Items>
+	<Notes>
+		
+	</Notes>
+	<Party ShowAdvanceTools="false" append="false" destination="All"/>
+	<Skills activeSkillSet="1" defaultGemLevel="normalMaximum" defaultGemQuality="0" showLegacyGems="false" showSupportGemTypes="ALL" sortGemsByDPS="true" sortGemsByDPSField="CombinedDPS">
+		<SkillSet id="1">
+			<Skill enabled="true" includeInFullDPS="true" mainActiveSkill="1" mainActiveSkillCalcs="1" set1="true" set2="true" set3="true">
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SkillGemAscendancySummonInfernalHound" level="20" nameSpec="Summon Infernal Hound" quality="20" skillId="SummonInfernalHoundPlayer" skillMinion="SummonedHellhound" skillMinionCalcs="SummonedHellhound" skillMinionSkill="1" skillMinionSkillCalcs="1" statSetIndex="nil" statSetIndexCalcs="nil" variantId="AscendancySummonInfernalHound"/>
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SupportGemUulNetolsEmbrace" level="1" nameSpec="Uul-Netol&apos;s Embrace" quality="0" skillId="SupportUulNetolsEmbracePlayer" statSetIndex="nil" statSetIndexCalcs="nil" variantId="UulNetolsEmbraceSupport"/>
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemLacerateThree" level="1" nameSpec="Bleed III" quality="0" skillId="SupportBleedPlayerThree" statSetIndex="nil" statSetIndexCalcs="nil" variantId="BleedSupportThree"/>
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemFeedingFrenzyTwo" level="1" nameSpec="Feeding Frenzy II" quality="0" skillId="SupportFeedingFrenzyPlayerTwo" statSetIndex="nil" statSetIndexCalcs="nil" variantId="FeedingFrenzySupportTwo"/>
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gems/SupportGemEnvenomTwo" level="1" nameSpec="Poison II" quality="0" skillId="SupportPoisonPlayerTwo" statSetIndex="nil" statSetIndexCalcs="nil" variantId="PoisonSupportTwo"/>
+				<Gem corruptLevel="0" corrupted="false" count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="Metadata/Items/Gem/SupportGemEnormity" level="1" nameSpec="Hulking Minions" quality="0" skillId="SupportHulkingMinionsPlayer" statSetIndex="nil" statSetIndexCalcs="nil" variantId="HulkingMinionsSupport"/>
+			</Skill>
+		</SkillSet>
+	</Skills>
+	<Tree activeSpec="1">
+		<Spec ascendClassId="1" ascendancyInternalId="Witch1" classId="1" classInternalId="1" masteryEffects="" nodes="23880,32699,54447" secondaryAscendClassId="nil" treeVersion="1_0">
+			<URL>
+				https://www.pathofexile.com/passive-skill-tree/AAAABgEBAV1IAAA=
+			</URL>
+			<Sockets/>
+			<Overrides>
+				<AttributeOverride dexNodes="" intNodes="" strNodes=""/>
+			</Overrides>
+		</Spec>
+	</Tree>
+	<TreeView searchStr="" showStatDifferences="true" zoomLevel="3" zoomX="0" zoomY="0"/>
+</PathOfBuilding2>
