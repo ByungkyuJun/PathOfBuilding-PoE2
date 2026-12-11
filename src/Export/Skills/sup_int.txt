@@ -1095,14 +1095,10 @@ statMap = {
 #mods
 #skillEnd
 
-#minionList LivingLightning
-
 #skill SupportLivingLightningPlayerTwo
 #set SupportLivingLightningPlayerTwo
 #mods
 #skillEnd
-
-#minionList LivingLightning
 
 #skill SupportLoyaltyPlayer
 #set SupportLoyaltyPlayer
@@ -1718,51 +1714,79 @@ statMap = {
 #mods
 #skillEnd
 
+#minionList LivingLightning
 #skill TriggeredLivingLightningAttackPlayer
 #set TriggeredLivingLightningAttackPlayer
-#flags duration
+#flags minion duration
 #mods
 #skillEnd
 
 #skill LivingLightningZapAttack
 #set LivingLightningZapAttack
-#flags attack melee
+#flags attack melee chaining
+statMap = {
+	["living_lightning_beam_attack_time_ms"] = {
+		skill("timeOverride", nil),
+		div = 1000,
+	},
+},
 #mods
 #skillEnd
 
+#minionList LivingLightning
 #skill TriggeredLivingLightningSpellPlayer
 #set TriggeredLivingLightningSpellPlayer
-#flags duration
+#flags minion duration
 #mods
 #skillEnd
 
 #skill LivingLightningZapSpell
 #set LivingLightningZapSpell
-#flags spell
+#flags spell chaining
+statMap = {
+	["living_lightning_beam_attack_time_ms"] = {
+		skill("timeOverride", nil),
+		div = 1000,
+	},
+},
 #mods
 #skillEnd
 
+#minionList LivingLightning
 #skill TriggeredLivingLightningAttackPlayerTwo
 #set TriggeredLivingLightningAttackPlayerTwo
-#flags duration
+#flags minion duration
 #mods
 #skillEnd
 
 #skill LivingLightningZapAttackTwo
 #set LivingLightningZapAttackTwo
-#flags attack melee
+#flags attack melee chaining
+statMap = {
+	["living_lightning_beam_attack_time_ms"] = {
+		skill("timeOverride", nil),
+		div = 1000,
+	},
+},
 #mods
 #skillEnd
 
+#minionList LivingLightning
 #skill TriggeredLivingLightningSpellPlayerTwo
 #set TriggeredLivingLightningSpellPlayerTwo
-#flags duration
+#flags minion duration
 #mods
 #skillEnd
 
 #skill LivingLightningZapSpellTwo
 #set LivingLightningZapSpellTwo
-#flags spell
+#flags spell chaining
+statMap = {
+	["living_lightning_beam_attack_time_ms"] = {
+		skill("timeOverride", nil),
+		div = 1000,
+	},
+},
 #mods
 #skillEnd
 

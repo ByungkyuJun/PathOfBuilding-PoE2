@@ -70,8 +70,12 @@ local function getOTStats(OTFile, modList, visited)
 				inWantedBlock = false
 			elseif inWantedBlock and line:find("=") and not line:find("//") then
 				local key, value = line:gsub("%s+",""):match("^(.-)=(.+)$")
-				if key and value then
-					table.insert(modList, { Id = key, Stat1 = { Id = key }, Stat1Value = { tonumber(value) } })
+				-- (1.0 headless-export) .ot 의 숫자가 아닌 값(true/false, 스크립트 줄) 처리
+				local num = value and (tonumber(value) or (value == "true" and 1) or (value == "false" and 0))
+				if key and num then
+					table.insert(modList, { Id = key, Stat1 = { Id = key }, Stat1Value = { num } })
+				elseif key and value then
+					print("Non-numeric OT stat skipped: "..file.." "..key.." = "..value)
 				end
 			end
 		end
