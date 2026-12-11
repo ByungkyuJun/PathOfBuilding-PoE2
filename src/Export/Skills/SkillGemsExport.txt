@@ -5627,6 +5627,12 @@
 #mods
 #skillEnd
 
+#skill SoulCrystalPlayer
+#set SoulCrystalPlayer
+#flags
+#mods
+#skillEnd
+
 #skill SoulExtractionPlayer
 #set SoulExtractionPlayer
 #flags

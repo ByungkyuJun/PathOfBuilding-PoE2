@@ -6943,7 +6943,7 @@ skills["SupportImpalingBladePlayer"] = {
 skills["TriggeredImpalingBladePlayer"] = {
 	name = "Impaling Blade",
 	hidden = true,
-	icon = "Art/2DArt/SkillIcons/Support/FowardSwordSupport.dds",
+	icon = "Art/2DArt/SkillIcons/ImpalingBlade.dds",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Area] = true, [SkillType.Cooldown] = true, [SkillType.Triggerable] = true, [SkillType.Triggered] = true, [SkillType.InbuiltTrigger] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.Melee] = true, },
 	castTime = 1,
 	qualityStats = {
@@ -7643,7 +7643,7 @@ skills["SupportImpalingBladePlayerTwo"] = {
 skills["TriggeredImpalingBladePlayerTwo"] = {
 	name = "Impaling Blade",
 	hidden = true,
-	icon = "Art/2DArt/SkillIcons/Support/FowardSwordSupport.dds",
+	icon = "Art/2DArt/SkillIcons/ImpalingBlade.dds",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Area] = true, [SkillType.Cooldown] = true, [SkillType.Triggerable] = true, [SkillType.Triggered] = true, [SkillType.InbuiltTrigger] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.Melee] = true, },
 	castTime = 1,
 	qualityStats = {
@@ -7790,7 +7790,7 @@ skills["SupportImpalingBladePlayerThree"] = {
 skills["TriggeredImpalingBladePlayerThree"] = {
 	name = "Impaling Blade",
 	hidden = true,
-	icon = "Art/2DArt/SkillIcons/Support/FowardSwordSupport.dds",
+	icon = "Art/2DArt/SkillIcons/ImpalingBlade.dds",
 	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Area] = true, [SkillType.Cooldown] = true, [SkillType.Triggerable] = true, [SkillType.Triggered] = true, [SkillType.InbuiltTrigger] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.Melee] = true, },
 	castTime = 1,
 	qualityStats = {

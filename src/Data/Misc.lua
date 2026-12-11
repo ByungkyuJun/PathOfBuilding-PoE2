@@ -159,8 +159,8 @@ data.gameConstants = {
 	["LineageSupportGemGoldPrice "] = 9091,
 	["DivinityInherentRegenPercentPerMinute"] = 800,
 	["OpenWeaknessHealthPercentage"] = 45,
-	["ExpeditionMonsterModRuneOpulentMoreIIROfRuneMods"] = 400,
-	["ExpeditionMonsterModRuneOpulentPowerMoreIIROfRuneMods"] = 400,
+	["ExpeditionMonsterModRuneOpulentMoreIIROfRuneMods"] = 100,
+	["ExpeditionMonsterModRuneOpulentPowerMoreIIROfRuneMods"] = 100,
 	["KnockbackMomentumSizeFactorNumerator"] = 22,
 	["KnockbackMomentumSizeFactorDenominator"] = 14,
 	["RupturedBleedingDurationMS"] = 99,
@@ -275,6 +275,7 @@ data.gameConstants = {
 	["OvergrownMeleeTotemsAdditionalBranchingFissures"] = 1,
 	["SlamsDestroyCorpsesBloodGroundRadius"] = 15,
 	["SlamsDestroyCorpsesBloodGroundBaseDurationMs"] = 4000,
+	["ConquerorsCommanderStationingSupplyCost"] = 20000,
 }
 -- From Metadata/Characters/Character.ot
 data.characterConstants = {

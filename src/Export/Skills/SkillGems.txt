@@ -795,6 +795,7 @@ Skeletal Storm Mage Minion    		----		SummonSkeletalStormMagesPlayer	CommandSkel
 Skeletal Warrior Minion       		----		SummonSkeletalWarriorsPlayer
 Snap                          		----		SnapPlayer
 Solar Orb                     		----		SolarOrbPlayer
+Soul Crystal: {0}             		----		SoulCrystalPlayer
 Soul Extraction               		----		SoulExtractionPlayer
 Soul Offering                 		----		SoulOfferingPlayer
 Soulrend                      		----		SoulrendPlayer
