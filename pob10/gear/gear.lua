@@ -797,6 +797,7 @@ function Ctx:uniqueList()
 						local skip = false
 						if self.tier.uniqueExcludeSourced and item.source then skip = true end
 						if self.tier.uniqueExcludeLeague and item.league then skip = true end
+						if self.excludeUniques and self.excludeUniques[item.title] then skip = true end
 						for _, v in ipairs(variants) do
 							list[#list + 1] = { raw = r, title = item.title, variant = v or nil, base = item.base, skip = skip,
 								sockets = item.itemSocketCount or 0, vname = v and item.variantList[v] or "" }
@@ -811,6 +812,14 @@ function Ctx:uniqueList()
 		if (a.variant or 0) ~= (b.variant or 0) then return (a.variant or 0) < (b.variant or 0) end
 		return a.raw < b.raw
 	end)
+	if self.excludeUniques then
+		local seen, n = {}, 0
+		for _, u in ipairs(list) do if self.excludeUniques[u.title] then seen[u.title] = true; n = n + 1 end end
+		for name in pairs(self.excludeUniques) do
+			if not seen[name] then self:log("WARN excludeUniques: no unique titled '", name, "'") end
+		end
+		self:log(fmt("UNIQ excluded by name: %d entries (variants)", n))
+	end
 	self.uList = list
 	return list
 end
@@ -1015,6 +1024,16 @@ function G.fit(b, opts)
 		timeBudget = opts.timeBudget, evalBudget = opts.evalBudget, greedyShare = 0.95, startShare = 0.45,
 		starts = opts.starts, jewelCount = opts.jewelCount, treelessJewels = opts.treelessJewels,
 	}
+	-- excludeUniques: "Mageblood|Kalandra's Touch" (or a list) -> these unique titles are never candidates
+	do
+		local ex = opts.excludeUniques
+		if type(ex) == "string" then local t = {} for n in ex:gmatch("[^|]+") do t[#t + 1] = n:gsub("^%s+", ""):gsub("%s+$", "") end ex = t end
+		if type(ex) == "table" and #ex > 0 then
+			self.excludeUniques = {}
+			for _, n in ipairs(ex) do self.excludeUniques[n] = true end
+			self:log("OPTS excludeUniques ", table.concat(ex, " | "))
+		end
+	end
 	main.defaultItemAffixQuality = 1 -- unique and parsed ranges at the top of the range
 	if opts.mainSocketGroup then build.mainSocketGroup = opts.mainSocketGroup end
 	self.charLevel = tier.charLevel or build.characterLevel or 100
