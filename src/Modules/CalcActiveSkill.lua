@@ -1156,11 +1156,6 @@ function calcs.createMinionSkills(env, activeSkill)
 			t_insert(skillIdList, skillId)
 		end
 	end
-	for _, skill in ipairs(activeSkill.skillModList:List(activeSkill.skillCfg, "ExtraMinionSkill")) do
-		if not skill.minionList or isValueInArray(skill.minionList, minion.type) then
-			t_insert(skillIdList, skill.skillId)
-		end
-	end
 	-- PoE2 1.0: Summon Demon Magus casts the Spells socketed in its gem. Those spells are created as player skills
 	-- supported by the hidden SupportDemonMagusPlayer; reuse their gem level, quality and supports for the minion's copy.
 	local socketedSpellList = { }
@@ -1172,6 +1167,11 @@ function calcs.createMinionSkills(env, activeSkill)
 				socketedSpellList[#skillIdList] = other
 				socketedSpellCount = socketedSpellCount + 1
 			end
+		end
+	end
+	for _, skill in ipairs(activeSkill.skillModList:List(activeSkill.skillCfg, "ExtraMinionSkill")) do
+		if not skill.minionList or isValueInArray(skill.minionList, minion.type) then
+			t_insert(skillIdList, skill.skillId)
 		end
 	end
 	if #skillIdList == 0 then
@@ -1194,6 +1194,7 @@ function calcs.createMinionSkills(env, activeSkill)
 		}
 		local socketedSpell = socketedSpellList[skillIndex]
 		if socketedSpell then
+			activeEffect.supportedAsOwnSkill = true
 			activeEffect.level = socketedSpell.activeEffect.level
 			activeEffect.quality = socketedSpell.activeEffect.quality
 		elseif #activeEffect.grantedEffect.levels > 1 then

@@ -118,8 +118,10 @@ function calcLib.canGrantedEffectSupportActiveSkill(grantedEffect, activeSkill)
 		return false
 	end
 	
-	local effectiveSkillTypes = activeSkill.summonSkill and activeSkill.summonSkill.skillTypes or activeSkill.skillTypes
-	local effectiveMinionTypes = not grantedEffect.ignoreMinionTypes and (activeSkill.summonSkill and activeSkill.summonSkill.minionSkillTypes or activeSkill.minionSkillTypes)
+	-- A spell socketed in Summon Demon Magus is cast by the minion but supported as the spell it is, not as the summon skill
+	local summonSkill = not activeSkill.activeEffect.supportedAsOwnSkill and activeSkill.summonSkill
+	local effectiveSkillTypes = summonSkill and summonSkill.skillTypes or activeSkill.skillTypes
+	local effectiveMinionTypes = not grantedEffect.ignoreMinionTypes and (summonSkill and summonSkill.minionSkillTypes or activeSkill.minionSkillTypes)
 	
 	-- if the activeSkill is a Minion's skill like "Default Attack", use minion's skillTypes instead for exclusions
 	-- otherwise compare support to activeSkill directly
