@@ -23,7 +23,7 @@ UniquePresenceRadius3
 {version:1}UniqueLocalIncreasedPhysicalDamageReductionRatingPercent26[80,120]
 {version:2}UniqueLocalIncreasedPhysicalDamageReductionRatingPercent26
 {version:2}+(180-220) to maximum Life
-{version:2}Attacks gain added Physical damage equal to (25-33)% of their Life Cost
+{version:2}UniqueAttacksGainAddedPhysicalFromPercentLifeCosts1
 {version:2}Blood Magic
 ]],[[
 Corona of the Red Sun

@@ -21,9 +21,9 @@ League: Dawn of the Hunt
 (10-15) Life Regeneration per second
 +(100-150) to Stun Threshold
 (30-60)% increased Presence Area of Effect
+{version:2}Attacks gain added Physical damage equal to (15-20)% of their Life Cost
 Enemies in your Presence have at least 10% of Life Reserved
 {version:2}+(180-220) to maximum Life
-{version:2}Attacks gain added Physical damage equal to (25-33)% of their Life Cost
 {version:2}Blood Magic
 ]],[[
 Corona of the Red Sun

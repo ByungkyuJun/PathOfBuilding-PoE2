@@ -156,7 +156,7 @@ UniqueFireResist23
 UniqueManaRegeneration24
 UniqueLightRadius14
 UniqueLifeRegenerationNotApplied1
-Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration
+UniqueRecoverLifeBasedOnRegen1
 ]],[[
 Immaculate Adherence
 Solar Amulet

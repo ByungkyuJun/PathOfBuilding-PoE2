@@ -1263,6 +1263,11 @@ for type, list in pairs(data.itemBaseLists) do
 end
 table.sort(data.itemBaseTypeList)
 
+-- Accept the previous base names in saved builds and pasted items (from upstream PR #2726).
+data.itemBasesByName["Blessed Claymore"] = data.itemBasesByName["Vampiric Longsword"]
+data.itemBasesByName["Torment Jacket"] = data.itemBasesByName["Reckoner Jacket"]
+data.itemBasesByName["Runeforged Torment Jacket"] = data.itemBasesByName["Runeforged Reckoner Jacket"]
+
 -- Rare templates
 data.rares = LoadModule("Data/Rares")
 
