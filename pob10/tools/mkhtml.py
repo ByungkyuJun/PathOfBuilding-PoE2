@@ -23,6 +23,14 @@ for d in xmldirs:
                 files[(m.group(1).lower(), m.group(2).lower())] = os.path.join(d, f)
 
 
+pt = os.environ.get('MKHTML_PATHS')
+if pt:
+    for i, line in enumerate(io.open(pt, encoding='utf-8')):
+        c = line.rstrip('\n').split('\t')
+        if i and len(c) >= 4 and os.path.exists(c[3]):
+            files[(norm(c[1]).lower(), norm(c[2]).lower())] = c[3]
+
+
 def code_for(path):
     xml = open(path, 'rb').read()
     return base64.b64encode(zlib.compress(xml, 9)).decode().replace('+', '-').replace('/', '_')
