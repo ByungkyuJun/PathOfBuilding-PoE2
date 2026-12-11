@@ -31,6 +31,62 @@ if pt:
             files[(norm(c[1]).lower(), norm(c[2]).lower())] = c[3]
 
 
+KO = {}
+for kf in os.environ.get('MKHTML_KO', '').split(';'):
+    if kf and os.path.exists(kf):
+        for line in io.open(kf, encoding='utf-8'):
+            if kf.endswith('.tsv'):
+                c = line.rstrip('\n').split('\t')
+                if len(c) == 2: KO.setdefault(c[0], c[1])
+                continue
+            m = re.match(r'\s*\["((?:[^"\\]|\\.)+)"\]\s*=\s*"((?:[^"\\]|\\.)*)",?\s*$', line)
+            if m and len(m.group(1)) < 60:
+                KO.setdefault(m.group(1).replace('\\"', '"'), m.group(2).replace('\\"', '"'))
+MISS = set()
+
+
+def ko_tok(t):
+    k = t.strip()
+    if not k:
+        return t
+    if k in KO:
+        return KO[k]
+    m = re.match(r"^(.*) (I|II|III|IV|V)$", k)
+    if m and m.group(1) in KO:
+        return KO[m.group(1)] + ' ' + m.group(2)
+    if re.search(r'[A-Za-z]{3}', k) and not re.search(r'[가-힣]', k):
+        MISS.add(k)
+    return k
+
+
+def ko_cell(c, with_en=False):
+    parts = re.split(r'(\s*\+\s*|\s*,\s*|\s*/\s*)', c)
+    out = ''.join(p if i % 2 else ko_tok(p) for i, p in enumerate(parts))
+    if with_en and out != c:
+        return '%s<br><small>%s</small>' % (html.escape(out), html.escape(c))
+    return html.escape(out)
+
+
+def cells_html(r, hd, skip=-1):
+    o = []
+    for i, c in enumerate(r):
+        if i == skip:
+            continue
+        h = hd[i] if i < len(hd) else ''
+        if i == 1:
+            o.append('<td>%s</td>' % ko_cell(c, True))
+        elif i == 2 or '보조' in h or '고유' in h:
+            o.append('<td>%s</td>' % ko_cell(c))
+        else:
+            o.append('<td>%s</td>' % html.escape(c))
+    return ''.join(o)
+
+
+def code_td(path):
+    c = code_for(path)
+    return '<input class="code" readonly value="%s"><button class="cp">복사</button>' % c
+
+
 def code_for(path):
     xml = open(path, 'rb').read()
     return base64.b64encode(zlib.compress(xml, 9)).decode().replace('+', '-').replace('/', '_')
@@ -62,10 +118,10 @@ for r in rows:
     if not path:
         missing.append(label + ' / ' + asc)
     cls = 'excl' if r[0] in ('제외', '미계산') else ''
-    tds = ''.join('<td>%s</td>' % E(c) for c in r)
+    tds = cells_html(r, head)
     if path:
-        codes.append(code_for(path))
-        btn = '<button class="cp" data-i="%d">코드 복사</button>' % (len(codes) - 1)
+        codes.append(1)
+        btn = code_td(path)
     else:
         btn = '<span class="na">없음</span>'
     body.append('<tr class="%s">%s<td>%s</td></tr>' % (cls, tds, btn))
@@ -77,11 +133,11 @@ if finals and os.path.exists(finals):
     xi = fh.index('xml') if 'xml' in fh else -1
     trs = []
     for r in fb:
-        tds = ''.join('<td>%s</td>' % E(c) for i, c in enumerate(r) if i != xi)
+        tds = cells_html(r, fh, xi)
         btn = '<span class="na">없음</span>'
         if xi >= 0 and len(r) > xi and os.path.exists(r[xi]):
-            codes.append(code_for(r[xi]))
-            btn = '<button class="cp" data-i="%d">코드 복사</button>' % (len(codes) - 1)
+            codes.append(1)
+            btn = code_td(r[xi])
         trs.append('<tr>%s<td>%s</td></tr>' % (tds, btn))
     fin_html = '<h2>스타터에서 이어지는 최종판</h2><div class="wrap"><table><thead><tr>%s<th>PoB 코드</th></tr></thead><tbody>%s</tbody></table></div>' % (
         ''.join('<th>%s</th>' % E(c) for i, c in enumerate(fh) if i != xi), ''.join(trs))
@@ -114,15 +170,16 @@ td:nth-last-child(2),td:nth-last-child(4){white-space:normal;min-width:220px}th{
 tbody tr:hover{background:rgba(154,91,19,.07)}tr.excl td{color:var(--mut)}
 button.cp{font:inherit;font-size:12px;padding:3px 9px;border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:6px;cursor:pointer}
 button.cp.done{background:var(--acc);color:var(--bg)}.na{color:var(--mut)}ul{margin:6px 0 6px 18px;padding:0}li{margin:3px 0}
+input.code{font:11px Consolas,monospace;width:230px;padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);margin-right:6px}small{color:var(--mut)}
 input#q{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);width:280px;margin:0 0 10px}
 '''
 js = '''
-const C=%s;
-document.querySelectorAll('button.cp').forEach(b=>b.addEventListener('click',async()=>{const t=C[+b.dataset.i];
-try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
-b.classList.add('done');b.textContent='복사됨';setTimeout(()=>{b.classList.remove('done');b.textContent='코드 복사'},1500)}));
+document.querySelectorAll('input.code').forEach(i=>i.addEventListener('focus',()=>i.select()));
+document.querySelectorAll('button.cp').forEach(b=>b.addEventListener('click',async()=>{const i=b.previousElementSibling;const t=i.value;
+try{await navigator.clipboard.writeText(t)}catch(e){i.select();document.execCommand('copy')}
+b.classList.add('done');b.textContent='복사됨';setTimeout(()=>{b.classList.remove('done');b.textContent='복사'},1500)}));
 const q=document.getElementById('q');q.addEventListener('input',()=>{const s=q.value.toLowerCase();document.querySelectorAll('#t1 tbody tr').forEach(r=>{r.style.display=r.textContent.toLowerCase().includes(s)?'':'none'})});
-''' % ('[' + ','.join('"%s"' % c for c in codes) + ']')
+'''
 
 doc = '''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><style>%s</style></head><body><main>
 <h1>%s</h1><div class="sub">생성 %s · PoB 코드는 Path of Building(PoE2) → Import/Export → Import from code 에 붙여넣기</div>
@@ -135,5 +192,6 @@ doc = '''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="
     ''.join('<th>%s</th>' % E(c) for c in head), '\n'.join(body), js)
 io.open(outp, 'w', encoding='utf-8', newline='\n').write(doc)
 print('rows', len(rows), 'codes', len(codes), 'missing', len(missing))
+print('untranslated', len(MISS), sorted(MISS)[:80])
 for m in missing:
     print('MISSING', m)
