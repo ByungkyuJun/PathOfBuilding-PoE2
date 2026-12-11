@@ -1545,14 +1545,47 @@ statMap = {
 #skillEnd
 
 #skill WorldcutterPlayer
+preDamageFunc = function(activeSkill, output)
+	-- The game data gives the damage per Stage but not how long a Stage takes to build.
+	-- Assumed like Supercharged Slam: each Stage costs one attack time of channelling.
+	local stages = math.max(activeSkill.skillModList:Sum("BASE", activeSkill.skillCfg, "Multiplier:WorldcutterStage"), 1)
+	activeSkill.skillData.hitTimeMultiplier = stages
+	activeSkill.skillData.channelTimeMultiplier = stages
+end,
 #set WorldcutterPlayer
 #flags attack melee area duration channelRelease
+statMap = {
+	["sword_slam_maximum_number_of_stages"] = {
+		mod("Multiplier:WorldcutterMaxStages", "BASE", nil),
+	},
+	["world_cutter_damage_+%_final_per_additional_stage"] = {
+		mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", var = "WorldcutterStageAfterFirst" }),
+	},
+},
 #mods
 #set WorldcutterBloodPlayer
 #flags attack melee area duration channelRelease
+#baseMod mod("Multiplier:WorldcutterMaxStages", "BASE", 3)
+statMap = {
+	["sword_slam_maximum_number_of_stages"] = {
+		mod("Multiplier:WorldcutterMaxStages", "BASE", nil),
+	},
+	["world_cutter_damage_+%_final_per_additional_stage"] = {
+		mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", var = "WorldcutterStageAfterFirst" }),
+	},
+},
 #mods
 #set WorldcutterSandPlayer
 #flags attack melee area duration channelRelease
+#baseMod mod("Multiplier:WorldcutterMaxStages", "BASE", 3)
+statMap = {
+	["sword_slam_maximum_number_of_stages"] = {
+		mod("Multiplier:WorldcutterMaxStages", "BASE", nil),
+	},
+	["world_cutter_damage_+%_final_per_additional_stage"] = {
+		mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", var = "WorldcutterStageAfterFirst" }),
+	},
+},
 #mods
 #skillEnd
 

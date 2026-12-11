@@ -1130,6 +1130,58 @@ skills["MPSAncestralTotemSpiritSoulCasterProjectile"] = {
 				}
 			}
 
+			skills["InfernalLegion"] = {
+				name = "Infernal Legion",
+				hidden = true,
+				skillTypes = {
+					[SkillType.Damage] = true,
+					[SkillType.Area] = true,
+					[SkillType.Fire] = true,
+					[SkillType.CausesBurning] = true,
+				},
+				qualityStats = {
+				},
+				levels = {
+					[1] = { critChance = 0, levelRequirement = 0, }, -- only crits from enemy Critical Weakness
+				},
+				preDamageFunc = function(activeSkill, output)
+					local skillData = activeSkill.skillData
+					local sml = activeSkill.skillModList
+					local cfg = activeSkill.skillCfg
+					local base = output.Life * skillData.selfFireExplosionLifeMultiplier
+					skillData.FireBonusMin = base
+					skillData.FireBonusMax = base
+					-- minion's increased crit chance/damage are half-effective for IL
+					sml:NewMod("CritChance", "INC", -0.5 * sml:Sum("INC", cfg, "CritChance"), "Infernal Legion")
+					sml:NewMod("CritMultiplier", "INC", -0.5 * sml:Sum("INC", cfg, "CritMultiplier"), "Infernal Legion")
+				end,
+				statSets = {
+					[1] = {
+						label = "Infernal Legion",
+						incrementalEffectiveness = 0,
+						statDescriptionScope = "skill_stat_descriptions",
+						baseFlags = {
+							area = true,
+							fire = true,
+						},
+						baseMods = {
+							skill("selfFireExplosionLifeMultiplier", 0.01, { type = "Multiplier", var = "InfernalLegionBaseDamage" }),
+							skill("pseudoHitAilment", "Ignite"), -- fake hit: only seeds Ignite, no hit damage
+							skill("timeOverride", 1.25), -- fixed ~0.8/sec ignite cadence, not attack speed
+							mod("EnemyIgniteChance", "BASE", 100),
+							mod("CritMultiplier", "BASE", -50), -- 50% base crit bonus, not the minion's 100%
+						},
+						constantStats = {
+						},
+						stats = {
+						},
+						levels = {
+							[1] = { },
+						},
+					},
+				}
+			}
+
 skills["GAAnimateWeaponMaceSlam"] = {
 	name = "Mace Slam",
 	hidden = true,
@@ -2907,6 +2959,51 @@ skills["GSWardboundMinionBlast"] = {
 			notMinionStat = {
 				"spell_minimum_base_cold_damage",
 				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}skills["GSPlayerHellHoundSuicideExplode"] = {
+	name = "Explode",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/WitchSummonInfernalFamiliar.dds",
+	description = "Activate to Command one of your Infernal Hounds to charge at a target, leap at it and explode, dealing a large amount of Fire damage.",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Explode",
+			baseEffectiveness = 10,
+			incrementalEffectiveness = 0.25,
+			damageIncrementalEffectiveness = 0.041499998420477,
+			statDescriptionScope = "infernal_hound_explode",
+			baseFlags = {
+				spell = true,
+				area = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -89 },
+				{ "active_skill_base_area_of_effect_radius", 19 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"is_commandable_skill",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
 			},
 			levels = {
 				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },

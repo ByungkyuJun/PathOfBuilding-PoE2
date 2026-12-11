@@ -26803,11 +26803,26 @@ skills["WorldcutterPlayer"] = {
 		[39] = { attackTime = 2666, baseMultiplier = 9.87, levelRequirement = 90, cost = { Mana = 514, }, },
 		[40] = { attackTime = 2666, baseMultiplier = 10.52, levelRequirement = 90, cost = { Mana = 547, }, },
 	},
+			preDamageFunc = function(activeSkill, output)
+				-- The game data gives the damage per Stage but not how long a Stage takes to build.
+				-- Assumed like Supercharged Slam: each Stage costs one attack time of channelling.
+				local stages = math.max(activeSkill.skillModList:Sum("BASE", activeSkill.skillCfg, "Multiplier:WorldcutterStage"), 1)
+				activeSkill.skillData.hitTimeMultiplier = stages
+				activeSkill.skillData.channelTimeMultiplier = stages
+			end,
 	statSets = {
 		[1] = {
 			label = "Strike",
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "worldcutter_statset_0",
+			statMap = {
+				["sword_slam_maximum_number_of_stages"] = {
+					mod("Multiplier:WorldcutterMaxStages", "BASE", nil),
+				},
+				["world_cutter_damage_+%_final_per_additional_stage"] = {
+					mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", var = "WorldcutterStageAfterFirst" }),
+				},
+			},
 			baseFlags = {
 				attack = true,
 				melee = true,
@@ -26878,12 +26893,23 @@ skills["WorldcutterPlayer"] = {
 			incrementalEffectiveness = 0.17000000178814,
 			damageIncrementalEffectiveness = 0.012600000016391,
 			statDescriptionScope = "worldcutter_statset_1",
+			statMap = {
+				["sword_slam_maximum_number_of_stages"] = {
+					mod("Multiplier:WorldcutterMaxStages", "BASE", nil),
+				},
+				["world_cutter_damage_+%_final_per_additional_stage"] = {
+					mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", var = "WorldcutterStageAfterFirst" }),
+				},
+			},
 			baseFlags = {
 				attack = true,
 				melee = true,
 				area = true,
 				duration = true,
 				channelRelease = true,
+			},
+			baseMods = {
+				mod("Multiplier:WorldcutterMaxStages", "BASE", 3),
 			},
 			constantStats = {
 				{ "melee_range_+", 13 },
@@ -26945,12 +26971,23 @@ skills["WorldcutterPlayer"] = {
 			label = "Sand-Enhanced",
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "worldcutter_statset_2",
+			statMap = {
+				["sword_slam_maximum_number_of_stages"] = {
+					mod("Multiplier:WorldcutterMaxStages", "BASE", nil),
+				},
+				["world_cutter_damage_+%_final_per_additional_stage"] = {
+					mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", var = "WorldcutterStageAfterFirst" }),
+				},
+			},
 			baseFlags = {
 				attack = true,
 				melee = true,
 				area = true,
 				duration = true,
 				channelRelease = true,
+			},
+			baseMods = {
+				mod("Multiplier:WorldcutterMaxStages", "BASE", 3),
 			},
 			constantStats = {
 				{ "melee_range_+", 13 },

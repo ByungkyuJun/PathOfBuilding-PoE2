@@ -3552,6 +3552,27 @@ function calcs.perform(env, skipEHP)
 		return effect
 	end
 
+	-- Frost Bomb: Elemental Exposure compounds 2% per pulse (configured count) on top of the base 20%,
+	-- up to the skill's cap. Apply the resulting value directly so the exposure step picks it up.
+	local frostBombExposureCap = 0
+	local frostBombSource = "Frost Bomb"
+	for _, activeSkill in ipairs(env.player.activeSkillList) do
+		local cap = activeSkill.skillModList:GetMultiplier("FrostBombExposureCap", nil)
+		if cap > frostBombExposureCap then
+			frostBombExposureCap = cap
+			-- keep the skill's own mod source so skill-specific Exposure effect (supports) scales the compounded value too
+			frostBombSource = activeSkill.activeEffect.grantedEffect.modSource or frostBombSource
+		end
+	end
+	if frostBombExposureCap > 0 then
+		modDB:NewMod("Multiplier:FrostBombExposureCap", "BASE", frostBombExposureCap, "Frost Bomb") -- expose to player for the config option
+		local frostBombExposure = m_min(20 + 2 * modDB:GetMultiplier("FrostBombExposurePulse", nil), frostBombExposureCap)
+		for _, element in ipairs({ "Fire", "Cold", "Lightning" }) do
+			enemyDB:NewMod(element .. "Exposure", "BASE", frostBombExposure, frostBombSource)
+		end
+	end
+
+	-- Apply exposures
 	for _, element in ipairs({ "Fire", "Cold", "Lightning" }) do
 		if not modDB:Flag(nil, "ElementalEquilibrium") -- if Elemental Equilibrium isn't active we just process Exposure normally
 			or element == "Fire" and not enemyDB:Flag(nil, "Condition:HitByFireDamage")

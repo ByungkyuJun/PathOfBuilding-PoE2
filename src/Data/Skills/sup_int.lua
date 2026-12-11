@@ -8001,7 +8001,7 @@ skills["SupportStormfirePlayer"] = {
 	description = "Supports any Skill that Hits. Targets Shocked by Supported Skills take additional Lightning damage when taking Fire damage from Ignite.",
 	color = 3,
 	support = true,
-	requireSkillTypes = { SkillType.Hit, },
+	requireSkillTypes = { SkillType.Hit, SkillType.CreatesMinion, },
 	addSkillTypes = { },
 	excludeSkillTypes = { },
 	gemFamily = { "StormFire",},
@@ -8013,6 +8013,11 @@ skills["SupportStormfirePlayer"] = {
 			label = "Stormfire",
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "gem_stat_descriptions",
+			statMap = {
+				["support_stormfire_targets_shocked_by_this_take_%_of_damage_from_ignite_as_lightning_damage"] = {
+					mod("IgniteAsExtraLightning", "BASE", nil),
+				},
+			},
 			baseFlags = {
 			},
 			constantStats = {

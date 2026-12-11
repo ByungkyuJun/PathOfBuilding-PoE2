@@ -944,6 +944,11 @@ local function isProjectileAttack(skill)
 	return skill.skillTypes[SkillType.Projectile] and skill.skillTypes[SkillType.Attack]
 end
 
+---@param skill ActiveSkill
+local function isHazard(skill)
+	return skill.skillTypes[SkillType.Hazard]
+end
+
 local elementalExpressionAttributes = {
 	["Fiery Explosion"] = "Str",
 	["Icy Wave"] = "Int",
@@ -976,6 +981,9 @@ local configTable = {
 	["HollowResonancePlayer"] = { comparer = critComparer, allowTriggered = true },
 	-- Assumes the Buff is active
 	["RainOfBladesTriggeredPlayer"] = { sourceCond = isProjectileAttack, allowTriggered = true },
+	-- Infiltrator. Triggered when your Hazards are activated. Assumes each use of a Hazard skill
+	-- activates once (a use that places several Hazards can trigger more); capped by the cooldown
+	["ReleaseDartsPlayer"] = { sourceCond = isHazard, triggerOnUse = true, allowTriggered = true },
 	-- Unique items
 	["UniqueBreachLightningBoltPlayer"] = { comparer = critComparer, allowTriggered = true },
 	["UniqueDuskVigilTriggeredBlazingClusterPlayer"] = { sourceCond = isSpell, triggerOnUse = true, allowTriggered = true },

@@ -447,6 +447,11 @@ return function(mod, flag, skill)
 	skill("selfFireExplosionLifeMultiplier", nil),
 	div = 100,
 },
+-- "Inflicts X Decay per second" (Contagion, Essence Drain, Profane Ritual, Decaying Hex)
+["base_decay_to_inflict_per_minute"] = {
+	mod("SkillData", "LIST", { key = "decay", value = nil, merge = "MAX" }),
+	div = 60,
+},
 ["deal_chaos_damage_per_second_for_10_seconds_on_hit"] = {
 	mod("SkillData", "LIST", { key = "decay", value = nil, merge = "MAX" }),
 },
@@ -752,6 +757,9 @@ return function(mod, flag, skill)
 },
 ["active_skill_base_radius_+"] = {
 	skill("radiusExtra", nil),
+},
+["infernal_legion_minion_burning_effect_radius"] = {
+	skill("radius", nil),
 },
 ["base_skill_area_of_effect_+%"] = {
 	mod("AreaOfEffect", "INC", nil),
