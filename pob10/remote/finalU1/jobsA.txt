@@ -47,3 +47,8 @@
 ../pob10/gear/fit.lua ../pob10/tools ../pob10/remote/finalU1/xml/0046_LightningArrow_Invoker.xml ../pob10/remote/finalU1/gt 0046_LightningArrow_Invoker final | 3-5min | gt/0046_LightningArrow_Invoker.xml
 ../pob10/gear/fit.lua ../pob10/tools ../pob10/remote/finalU1/xml/0047_DemonMagusDetonateDead_SpiritWalker.xml ../pob10/remote/finalU1/gt 0047_DemonMagusDetonateDead_SpiritWalker final | 3-5min | gt/0047_DemonMagusDetonateDead_SpiritWalker.xml
 ../pob10/gear/fit.lua ../pob10/tools ../pob10/remote/finalU1/xml/0048_DemonMagusUntether_SpiritWalker.xml ../pob10/remote/finalU1/gt 0048_DemonMagusUntether_SpiritWalker final | 3-5min | gt/0048_DemonMagusUntether_SpiritWalker.xml
+../pob10/gear/fit.lua ../pob10/tools ../pob10/remote/finalU1/xml/0049_SummonInfernalHound_Infernalist.xml ../pob10/remote/finalU1/gt 0049_SummonInfernalHound_Infernalist final | 3-5min | gt/0049_SummonInfernalHound_Infernalist.xml
+../pob10/gear/fit.lua ../pob10/tools ../pob10/remote/finalU1/xml/0050_RagingSpirits_Infernalist.xml ../pob10/remote/finalU1/gt 0050_RagingSpirits_Infernalist final | 3-5min | gt/0050_RagingSpirits_Infernalist.xml
+../pob10/gear/fit.lua ../pob10/tools ../pob10/remote/finalU1/xml/0051_RagingSpirits_Lich.xml ../pob10/remote/finalU1/gt 0051_RagingSpirits_Lich final | 3-5min | gt/0051_RagingSpirits_Lich.xml
+../pob10/gear/fit.lua ../pob10/tools ../pob10/remote/finalU1/xml/0052_RaiseZombie_GemlingLegionnaire.xml ../pob10/remote/finalU1/gt 0052_RaiseZombie_GemlingLegionnaire final | 3-5min | gt/0052_RaiseZombie_GemlingLegionnaire.xml
+../pob10/gear/fit.lua ../pob10/tools ../pob10/remote/finalU1/xml/0053_RaiseZombie_Tactician.xml ../pob10/remote/finalU1/gt 0053_RaiseZombie_Tactician final | 3-5min | gt/0053_RaiseZombie_Tactician.xml
