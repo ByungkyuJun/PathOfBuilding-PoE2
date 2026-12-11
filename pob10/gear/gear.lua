@@ -311,7 +311,8 @@ function Ctx:baseCands(slotName)
 		else typeOk = base.type == slotName:gsub(" %d+$", "") end
 		if typeOk and not base.hidden and (base.req.level or 1) <= capLvl and not (base.flask or base.type == "Flask" or base.type == "Charm") then
 			local w = base.weapon or {}
-			local k = table.concat({ base.type, base.subType or "", base.implicit or "", tostring(w.CritChanceBase), tostring(w.AttackRateBase) }, "|")
+			-- jewels: Ruby/Emerald/Sapphire share type/subType/implicit but have different mod pools (base tags) -> key by name
+			local k = table.concat({ base.type, base.subType or "", base.implicit or "", tostring(w.CritChanceBase), tostring(w.AttackRateBase), isJewel and id or "" }, "|")
 			local g = groups[k]
 			local lv, glv = base.req.level or 1, g and (g.req.level or 1)
 			if not g or lv > glv or (lv == glv and id < g.id) then groups[k] = base end
@@ -744,9 +745,19 @@ function Ctx:improveSlot(slotName)
 		end
 	end
 	spec = self.state[slotName]
-	if spec.kind ~= "rare" or slotName:match("^Jewel ") then return improved end
-	-- 2. other bases
-	local ranked = self:rankBases(slotName)
+	if spec.kind ~= "rare" then return improved end
+	-- 2. other bases. Empty jewel bases all score the same (no implicit), so jewels are ranked by
+	-- potential (best affixes per base), computed once per run and reused for every jewel slot.
+	local ranked
+	if slotName:match("^Jewel ") then
+		if not self.jewelRankCache then
+			self.jewelRankCache = self:rankBases(slotName)
+			self:potentialRank(slotName, self.jewelRankCache)
+		end
+		ranked = self.jewelRankCache
+	else
+		ranked = self:rankBases(slotName)
+	end
 	local tried = 0
 	for _, r in ipairs(ranked) do
 		if tried >= self.opt.rebaseTries then break end
@@ -1002,7 +1013,7 @@ function G.fit(b, opts)
 		uniquePerSlot = opts.uniquePerSlot or 2, uniqueDeep = opts.uniqueDeep or 12, uniqueDpsMin = opts.uniqueDpsMin or 0.05, uniqueMargin = opts.uniqueMargin or 0.05,
 		repairTol = opts.repairTol or 0.02,
 		timeBudget = opts.timeBudget, evalBudget = opts.evalBudget, greedyShare = 0.95, startShare = 0.45,
-		starts = opts.starts,
+		starts = opts.starts, jewelCount = opts.jewelCount, treelessJewels = opts.treelessJewels,
 	}
 	main.defaultItemAffixQuality = 1 -- unique and parsed ranges at the top of the range
 	if opts.mainSocketGroup then build.mainSocketGroup = opts.mainSocketGroup end
@@ -1076,6 +1087,33 @@ function G.fit(b, opts)
 			end
 		end
 		table.sort(jew)
+		-- treeless jewels: no allocated socket (gear runs before the tree is built) -> allocate the N sockets
+		-- nearest to the class start for the calculation only (socket nodes carry no stats themselves).
+		-- The jewels are chosen jointly (each one at its marginal gain with the others in place) and are
+		-- left in the item list unequipped at the end; the temporary allocations are removed.
+		local nTmp = self.opt.jewelCount or 4
+		if #jew == 0 and nTmp > 0 and self.opt.treelessJewels ~= false then
+			local start = build.spec.curClass and build.spec.nodes[build.spec.curClass.startNodeId]
+			local cand = {}
+			for nodeId, slot in pairs(build.itemsTab.sockets) do
+				local node = build.spec.nodes[nodeId]
+				if node and not node.charmSocket and node.nodesInRadius and not node.containJewelSocket and node.x and start then
+					local dx, dy = node.x - start.x, node.y - start.y
+					cand[#cand + 1] = { id = nodeId, d = dx * dx + dy * dy }
+				end
+			end
+			table.sort(cand, function(a, b) if a.d ~= b.d then return a.d < b.d end return a.id < b.id end)
+			self.tmpSockets = {}
+			for i = 1, m_min(nTmp, #cand) do
+				local nodeId = cand[i].id
+				local node = build.spec.nodes[nodeId]
+				build.spec.allocNodes[nodeId] = node
+				self.tmpSockets[#self.tmpSockets + 1] = nodeId
+				jew[#jew + 1] = nodeId
+				self.slots[build.itemsTab.sockets[nodeId].slotName] = build.itemsTab.sockets[nodeId]
+				self:log(fmt("JEWEL treeless: temp socket %d (%s) dist %.0f", nodeId, build.itemsTab.sockets[nodeId].slotName, math.sqrt(cand[i].d)))
+			end
+		end
 	end
 	-- strip: every equipped item in these slots and allocated jewel sockets
 	local stripped = {}
@@ -1097,6 +1135,12 @@ function G.fit(b, opts)
 		local slot = build.itemsTab.sockets[nodeId]
 		local it = build.itemsTab.items[slot.selItemId or 0]
 		if it then stripped[#stripped + 1] = slot.slotName .. "=" .. tostring(it.name); slot:SetSelItemId(0) end
+	end
+	-- jewel slots add search work (potential ranking, unique jewel deep compares): extra evaluation budget
+	-- unless the caller fixed the budget
+	if #jew > 0 and not opts.evalBudget then
+		self.opt.evalBudget = self.opt.evalBudget + 1000 * #jew
+		self:log(fmt("OPTS evalBudget %d (+1000 x %d jewel sockets)", self.opt.evalBudget, #jew))
 	end
 	self.slotOrder = {}
 	for _, s in ipairs(order) do if self.slots[s] then self.slotOrder[#self.slotOrder + 1] = s end end
@@ -1125,7 +1169,7 @@ function G.fit(b, opts)
 			if stage == 1 then
 				for _, s in ipairs(self.slotOrder) do
 					if not s:match("^Weapon") then
-						local r = self:rankBases(s)
+						local r = (s:match("^Jewel ") and self.jewelRankCache) or self:rankBases(s)
 						if r[1] then
 							self:equip(s, self:emptySpec(s, r[1].base))
 							local t = {}
@@ -1183,6 +1227,26 @@ function G.fit(b, opts)
 	self:log("RESULT ", self:desc(), fmt(" t=%.0fs evals %d", self:now(), self.nEval))
 	for _, s in ipairs(self.slotOrder) do
 		self:log("ITEM ", s, ": ", self:itemText(self.state[s], s))
+	end
+	-- treeless jewels: keep the items in the list, unequip them and remove the temporary sockets
+	if self.tmpSockets then
+		local withJ = self:desc()
+		local names = {}
+		for _, nodeId in ipairs(self.tmpSockets) do
+			local slot = build.itemsTab.sockets[nodeId]
+			local item = self.genItems[slot.slotName]
+			if item then
+				names[#names + 1] = fmt("#%d %s", item.id, tostring(item.name))
+				slot:SetSelItemId(0)
+				self.genItems[slot.slotName] = nil
+			end
+			build.spec.allocNodes[nodeId] = nil
+		end
+		build.itemsTab:PopulateSlots()
+		self:recalc()
+		self:log(fmt("JEWELS treeless: %d in item list, unequipped: %s", #names, table.concat(names, "; ")))
+		self:log("JEWELS with temp sockets: ", withJ)
+		self:log("JEWELS without (saved):   ", self:desc())
 	end
 	return { score = self.cur, out = self.out, state = self.state, metric = self:metric(self.out), time = self:now(), evals = self.nEval, ctx = self }
 end
