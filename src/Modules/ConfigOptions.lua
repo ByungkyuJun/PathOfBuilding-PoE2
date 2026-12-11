@@ -1315,6 +1315,9 @@ Huge sets the radius to 11.
 	{ var = "conditionInStealth", type = "check", label = "Are you in Stealth?", ifCond = "InStealth", apply = function(val, modList, enemyModList)
 		modList:NewMod("Condition:InStealth", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
 	end },
+	{ var = "conditionAmbushing", type = "check", label = "Are you Ambushing?", ifCond = "Ambushing", tooltip = "Ambush: the first Melee Attack used from Stealth.\nNot kept up on its own in a boss fight (needs Stealth), so it is off by default.", apply = function(val, modList, enemyModList)
+		modList:NewMod("Condition:Ambushing", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
+	end },
 	{ var = "conditionStealthBrokenRecently", type = "check", label = "Has Stealth broken Recently?", ifCond = "StealthBrokenRecently", apply = function(val, modList, enemyModList)
 		modList:NewMod("Condition:StealthBrokenRecently", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
 	end },

@@ -6369,13 +6369,9 @@ skills["SupportLivingLightningPlayer"] = {
 		},
 	}
 }
-
 skills["SupportLivingLightningPlayerTwo"] = {
 	name = "Living Lightning II",
 	description = "Supports Skills which Hit. When those skills deal Lightning damage with Hits they will Trigger Living Lightning to summon bolts of living electricity that use the Matching Living Bolt skill several times. Targets will not directly engage these bolts of lightning, and can pass through them. Cannot Support Skills used by Minions.",
-	minionList = {
-		"LivingLightning",
-	},
 	color = 3,
 	support = true,
 	requireSkillTypes = { SkillType.Hit, },
@@ -6402,13 +6398,9 @@ skills["SupportLivingLightningPlayerTwo"] = {
 		},
 	}
 }
-
 skills["SupportLoyaltyPlayer"] = {
 	name = "Loyalty",
 	description = "Supports Skills that create damageable Companions. Minions created by Supported Skills take a portion of Hit damage you would otherwise have taken, but have lowered maximum Life.",
-	minionList = {
-		"LivingLightning",
-	},
 	color = 3,
 	support = true,
 	requireSkillTypes = { SkillType.Companion, },
@@ -9855,6 +9847,9 @@ skills["TriggeredLivingLightningAttackPlayer"] = {
 	name = "Living Lightning",
 	hidden = true,
 	icon = "Art/2DArt/SkillIcons/LivingLightningSkill.dds",
+	minionList = {
+		"LivingLightning",
+	},
 	description = "Summons a Living Lightning which uses the Matching Living Bolt skill.",
 	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Triggered] = true, [SkillType.InbuiltTrigger] = true, [SkillType.Lightning] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.Limit] = true, [SkillType.Duration] = true, [SkillType.Cooldown] = true, },
 	castTime = 0,
@@ -9910,6 +9905,7 @@ skills["TriggeredLivingLightningAttackPlayer"] = {
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "triggered_living_lightning",
 			baseFlags = {
+				minion = true,
 				duration = true,
 			},
 			constantStats = {
@@ -10024,9 +10020,16 @@ skills["LivingLightningZapAttack"] = {
 			label = "Living Bolt ()",
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "skill_stat_descriptions",
+			statMap = {
+				["living_lightning_beam_attack_time_ms"] = {
+					skill("timeOverride", nil),
+					div = 1000,
+				},
+			},
 			baseFlags = {
 				attack = true,
 				melee = true,
+				chaining = true,
 			},
 			constantStats = {
 				{ "living_lightning_beam_attack_time_ms", 140 },
@@ -10085,6 +10088,9 @@ skills["TriggeredLivingLightningSpellPlayer"] = {
 	name = "Living Lightning",
 	hidden = true,
 	icon = "Art/2DArt/SkillIcons/LivingLightningSkill.dds",
+	minionList = {
+		"LivingLightning",
+	},
 	description = "Summons a Living Lightning which uses the Matching Living Bolt skill.",
 	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Triggered] = true, [SkillType.InbuiltTrigger] = true, [SkillType.Lightning] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.Limit] = true, [SkillType.Duration] = true, [SkillType.Cooldown] = true, },
 	castTime = 0,
@@ -10140,6 +10146,7 @@ skills["TriggeredLivingLightningSpellPlayer"] = {
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "triggered_living_lightning",
 			baseFlags = {
+				minion = true,
 				duration = true,
 			},
 			constantStats = {
@@ -10256,8 +10263,15 @@ skills["LivingLightningZapSpell"] = {
 			incrementalEffectiveness = 0.12999999523163,
 			damageIncrementalEffectiveness = 0.0068999999202788,
 			statDescriptionScope = "skill_stat_descriptions",
+			statMap = {
+				["living_lightning_beam_attack_time_ms"] = {
+					skill("timeOverride", nil),
+					div = 1000,
+				},
+			},
 			baseFlags = {
 				spell = true,
+				chaining = true,
 			},
 			constantStats = {
 				{ "living_lightning_beam_attack_time_ms", 140 },
@@ -10321,6 +10335,9 @@ skills["TriggeredLivingLightningAttackPlayerTwo"] = {
 	name = "Living Lightning",
 	hidden = true,
 	icon = "Art/2DArt/SkillIcons/LivingLightningSkill.dds",
+	minionList = {
+		"LivingLightning",
+	},
 	description = "Summons a Living Lightning which uses the Matching Living Bolt skill.",
 	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Triggered] = true, [SkillType.InbuiltTrigger] = true, [SkillType.Lightning] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.Limit] = true, [SkillType.Duration] = true, [SkillType.Cooldown] = true, },
 	castTime = 0,
@@ -10376,6 +10393,7 @@ skills["TriggeredLivingLightningAttackPlayerTwo"] = {
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "triggered_living_lightning",
 			baseFlags = {
+				minion = true,
 				duration = true,
 			},
 			constantStats = {
@@ -10490,9 +10508,16 @@ skills["LivingLightningZapAttackTwo"] = {
 			label = "Living Bolt ()",
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "skill_stat_descriptions",
+			statMap = {
+				["living_lightning_beam_attack_time_ms"] = {
+					skill("timeOverride", nil),
+					div = 1000,
+				},
+			},
 			baseFlags = {
 				attack = true,
 				melee = true,
+				chaining = true,
 			},
 			constantStats = {
 				{ "living_lightning_beam_attack_time_ms", 140 },
@@ -10551,6 +10576,9 @@ skills["TriggeredLivingLightningSpellPlayerTwo"] = {
 	name = "Living Lightning",
 	hidden = true,
 	icon = "Art/2DArt/SkillIcons/LivingLightningSkill.dds",
+	minionList = {
+		"LivingLightning",
+	},
 	description = "Summons a Living Lightning which uses the Matching Living Bolt skill.",
 	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Triggered] = true, [SkillType.InbuiltTrigger] = true, [SkillType.Lightning] = true, [SkillType.SkillGrantedBySupport] = true, [SkillType.Limit] = true, [SkillType.Duration] = true, [SkillType.Cooldown] = true, },
 	castTime = 0,
@@ -10606,6 +10634,7 @@ skills["TriggeredLivingLightningSpellPlayerTwo"] = {
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "triggered_living_lightning",
 			baseFlags = {
+				minion = true,
 				duration = true,
 			},
 			constantStats = {
@@ -10722,8 +10751,15 @@ skills["LivingLightningZapSpellTwo"] = {
 			incrementalEffectiveness = 0.12999999523163,
 			damageIncrementalEffectiveness = 0.0068999999202788,
 			statDescriptionScope = "skill_stat_descriptions",
+			statMap = {
+				["living_lightning_beam_attack_time_ms"] = {
+					skill("timeOverride", nil),
+					div = 1000,
+				},
+			},
 			baseFlags = {
 				spell = true,
+				chaining = true,
 			},
 			constantStats = {
 				{ "living_lightning_beam_attack_time_ms", 140 },
