@@ -65,7 +65,9 @@ local BAN_SUP = { ["Hit and Run"] = true, ["Hourglass"] = true, ["Window of Oppo
 for id, gem in pairs(data.gems) do
 	local ge = gem.grantedEffect
 	if ge and ge.support then
-		if not BAN_SUP[gem.name] then supportPool[#supportPool + 1] = { name = gem.name, id = id, fam = famOf(gem), lineage = (gem.tagString or ""):find("Lineage") ~= nil } end
+		-- NOLINEAGE=1 (starter): drop lineage supports (Data/Gems.lua tags.lineage / tagString "Lineage" - endgame drops)
+		local isLin = (gem.tags and gem.tags.lineage) or (gem.tagString or ""):find("Lineage")
+		if not BAN_SUP[gem.name] and not (isLin and os.getenv("NOLINEAGE")) then supportPool[#supportPool + 1] = { name = gem.name, id = id, fam = famOf(gem), lineage = (gem.tagString or ""):find("Lineage") ~= nil } end
 	elseif ge then
 		local t = types(ge)
 		if t.Persistent and t.HasReservation and not t.Minion and not t.Meta and not t.CreatesMinion and not ge.fromTree then spiritPool[#spiritPool + 1] = { name = gem.name } end
@@ -298,7 +300,7 @@ for ri = FROM, math.min(TO, #rows) do
 		local g = mainGroup()
 		local wantName = nil
 		for _, e in ipairs(effects(gem)) do if e.statSets and #e.statSets > 0 then wantName = wantName or nil end end
-		local mi = pickMainActive(g)
+		local mi = pickMainActive(g, row.meta == "Demon Magus" and "Summon Demon Magus" or nil)
 		local mainSk = g.displaySkillList[mi]
 		local mainGe = mainSk and mainSk.activeEffect.grantedEffect
 		-- best unconditional stat set becomes the one supports are optimised for
@@ -333,6 +335,12 @@ for ri = FROM, math.min(TO, #rows) do
 			if sge and mainSk then
 				local okc, r = pcall(calcLib.canGrantedEffectSupportActiveSkill, sge, mainSk)
 				compat = (not okc) or r
+				-- Demon Magus: supports act on the socketed spell the Magus casts, not on the summon skill
+				if not compat and row.meta == "Demon Magus" then
+					for _, dsk in ipairs(g.displaySkillList or {}) do
+						if dsk ~= mainSk then local ok3, r3 = pcall(calcLib.canGrantedEffectSupportActiveSkill, sge, dsk); if (not ok3) or r3 then compat = true end end
+					end
+				end
 			end
 			if compat then nCompat = nCompat + 1 end
 			if compat and not fams[p.fam] then

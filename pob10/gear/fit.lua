@@ -34,7 +34,7 @@ if extra.boss then build.configTab.input.enemyIsBoss = extra.boss end
 B.calc()
 local o = build.calcsTab.mainOutput
 local useFull = (opts.mainSocketGroup == nil) and (o.FullDPS or 0) > 0
-local function M(o2) if useFull then return o2.FullDPS or 0 end local mo = build.calcsTab.mainEnv.minion and build.calcsTab.mainEnv.minion.output return math.max(o2.CombinedDPS or 0, mo and mo.CombinedDPS or 0) end
+local function M(o2) if useFull and o2.FullDPS ~= nil then return o2.FullDPS end local mo = build.calcsTab.mainEnv.minion and build.calcsTab.mainEnv.minion.output return math.max(o2.CombinedDPS or 0, mo and mo.CombinedDPS or 0) end
 local function D(o2) return string.format("M %.0f\tlife %d\tes %d\tehp %.0f\tres %d/%d/%d/%d\tspirit %d", M(o2), o2.Life or 0, o2.EnergyShield or 0, o2.TotalEHP or 0, o2.FireResist or 0, o2.ColdResist or 0, o2.LightningResist or 0, o2.ChaosResist or 0, o2.SpiritUnreserved or 0) end
 local sk = build.calcsTab.mainEnv.player.mainSkill
 W("BUILD\t", TAG, "\t", tostring(build.spec.curClassName), "/", tostring(build.spec.curAscendClassName), "\tlv", tostring(build.characterLevel), "\t", sk and sk.activeEffect.grantedEffect.name or "?")

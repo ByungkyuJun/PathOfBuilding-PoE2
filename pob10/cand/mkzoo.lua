@@ -10,6 +10,7 @@ for _, base in pairs(data.itemBases) do if base.type == "Spear" and not base.hid
 local zoo = {
 	{ tag = "zoo3_SpiritWalker", asc = "Spirit Walker", beasts = { "Metadata/Monsters/LeagueAncestral/StandaloneNgamahu/FirebreatherStandalone", "Metadata/Monsters/LeagueAncestral/StandaloneTasalio/RiptideStandalone", "Metadata/Monsters/LeagueExpeditionNew/Expedition2/ArachnidFaction/TumourSpiderExpedition" } },
 	{ tag = "zoo1_SpiritWalker", asc = "Spirit Walker", beasts = { "Metadata/Monsters/LeagueAncestral/StandaloneNgamahu/FirebreatherStandalone" } },
+	{ tag = "zoo2common_SpiritWalker", asc = "Spirit Walker", beasts = { "Metadata/Monsters/GoreCharger/GoreCharger", "Metadata/Monsters/Quadrilla/Quadrilla" } },
 	{ tag = "army_Infernalist", asc = "Infernalist", plain = { { "Summon Infernal Hound", "Minion Instability", "Brutality I", "Feeding Frenzy" }, { "Skeletal Arsonist" }, { "Ravenous Swarm" }, { "Raging Spirits" } } },
 }
 for _, z in ipairs(zoo) do

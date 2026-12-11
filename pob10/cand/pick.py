@@ -18,6 +18,7 @@ out = []
 for lab in sorted({p[1] for p in rows}):
     rs = [p for p in rows if p[1] == lab]
     want = set(SEED_ASC.get(lab.split(' + ')[-1], []))
+    if lab.startswith('Demon Magus'): want = {'Infernalist'}
     best = max([p for p in rs if p[6] != 'Acolyte of Chayula'] or rs, key=lambda p: float(p[8]))  # Chayula: Purple Flames default 10 stacks (collect-by-hand condition)
     sel = [p for p in rs if p[6] in want]
     if best not in sel: sel.append(best)

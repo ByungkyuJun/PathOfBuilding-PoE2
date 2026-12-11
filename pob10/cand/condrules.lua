@@ -227,6 +227,7 @@ R.META = {
 	["Spellslinger"] = { "auto", "주문 시전 시 자동" }, ["Fire Spell on Hit"] = { "manual1", "근접 적중 필요(근접 공격 버튼 추가). PoB가 발동 속도 없이 피해만 약 5배 — 의심값" }, ["Feral Invocation"] = { "auto", "에너지 자동 축적" },
 	["Barrier Invocation"] = { "auto", "에너지 자동 축적" }, ["Elemental Invocation"] = { "auto", "에너지 자동 축적" }, ["Reaper's Invocation"] = { "auto", "에너지 자동 축적" },
 	["Thundergod's Wrath"] = { "auto", "자동 발동(1.0 신규, 발동 조건 미검증)" },
+	["Demon Magus"] = { "auto", "소환수가 소켓 주문을 스스로 시전(마나 미계산)" },
 	["Spell Totem"] = { "semi", "토템 설치 유지(1회 배치)", 1 }, ["Ancestral Warrior Totem"] = { "semi", "토템 설치 유지(1회 배치)", 1 },
 	["Mirage Deadeye"] = { "semi", "신기루 유지", 1 }, ["Mortar Cannon"] = { "semi", "박격포 설치 유지", 1 }, ["Weaver's Trap"] = { "semi", "덫 설치", 1 },
 	["Cast on Charm Use"] = { "manual1", "부적 사용(충전 필요)" }, ["Cast on Dodge"] = { "manual1", "회피 구르기마다 수동" },

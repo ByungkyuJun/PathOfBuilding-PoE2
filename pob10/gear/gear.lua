@@ -116,7 +116,15 @@ end
 
 function Ctx:metric(o)
 	if not o then return 0 end
-	if self.useFull then return o.FullDPS or 0 end
+	-- Calcs.lua decides once per calculator whether Full DPS is computed (usedFullDPS = any Full DPS skill
+	-- active when the calculator is built). With the weapon stripped an attack skill is disabled, so that
+	-- calculator returns no FullDPS (nil) even for weapon overrides: fall back to the main skill then.
+	-- All candidates of one comparison share a calculator, so they are measured on the same scale.
+	if self.useFull and o.FullDPS ~= nil then return o.FullDPS end
+	if self.useFull and not self.fullFallbackLogged then
+		self.fullFallbackLogged = true
+		self:log("METRIC note: calculator has no Full DPS skill (e.g. attack skill with no weapon): main skill DPS used until one is active")
+	end
 	local mo = o.Minion
 	return m_max(o.CombinedDPS or 0, mo and mo.CombinedDPS or 0)
 end

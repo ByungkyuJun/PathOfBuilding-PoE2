@@ -46,7 +46,12 @@ function C.metric()
   local o = build.calcsTab.mainOutput or {}
   local env = build.calcsTab.mainEnv
   local mo = env and env.minion and env.minion.output
-  return math.max(o.CombinedDPS or 0, mo and mo.CombinedDPS or 0), o, mo
+  -- showAverage skills (Rolling Slam, Rampage, Worldcutter...): CombinedDPS is one use's average damage (CalcOffence:6629);
+  -- use per-second TotalDPS + DoT instead. FullDPS is not used: it is nil when the calculator was built without Full DPS skills.
+  local p = o.CombinedDPS or 0
+  local ms = env and env.player and env.player.mainSkill
+  if ms and ms.skillData and ms.skillData.showAverage then p = (o.TotalDPS or 0) + (o.TotalDotDPS or 0) + (o.BleedDPS or 0) + (o.PoisonDPS or 0) + (o.IgniteDPS or 0) end
+  return math.max(p, mo and mo.CombinedDPS or 0), o, mo
 end
 function C.recalc() build.configTab:BuildModList(); build.buildFlag = true; runCallback("OnFrame") end
 -- 1.0c data renamed SkillType.Damage -> SkillType.Hit, but PoB calc code still tests SkillType.Damage

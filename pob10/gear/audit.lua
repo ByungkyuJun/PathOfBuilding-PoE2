@@ -13,7 +13,7 @@ local G = dofile(here .. "/gear.lua")
 main.defaultItemAffixQuality = 1
 local function load(p) local f = io.open(p, "rb"); local x = f:read("*a"); f:close(); loadBuildFromXML(x, "a"); B.calc() end
 local function useFullOf() return (build.calcsTab.mainOutput.FullDPS or 0) > 0 end
-local function M(o, full) if full then return o.FullDPS or 0 end return math.max(o.CombinedDPS or 0, o.Minion and o.Minion.CombinedDPS or 0) end
+local function M(o, full) if full and o.FullDPS ~= nil then return o.FullDPS end return math.max(o.CombinedDPS or 0, o.Minion and o.Minion.CombinedDPS or 0) end
 local NL = "\n"
 
 load(genPath)
