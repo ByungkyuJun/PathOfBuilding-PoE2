@@ -1,0 +1,49 @@
+rank	build	ascendancy	starter_xml	final_xml
+1	Unearth	Infernalist	C:/workspace/PoB10-work/cand/st10/bal/0090_Unearth_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0042_Unearth_Infernalist.xml
+2	Lightning Arrow	Deadeye	C:/workspace/PoB10-work/cand/st10/bal/0050_LightningArrow_Deadeye.xml	C:/workspace/PoB10-work/cand/stF/bal/0026_LightningArrow_Deadeye.xml
+3	Lightning Arrow	Invoker	C:/workspace/PoB10-work/cand/st10/bal/0051_LightningArrow_Invoker.xml	C:/workspace/PoB10-work/cand/stF/bal/0046_LightningArrow_Invoker.xml
+4	Arc	Infernalist	C:/workspace/PoB10-work/cand/st10/bal/0002_Arc_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0002_Arc_Infernalist.xml
+5	Arc	Stormweaver	C:/workspace/PoB10-work/cand/st10/bal/0001_Arc_Stormweaver.xml	C:/workspace/PoB10-work/cand/stF/bal/0001_Arc_Stormweaver.xml
+6	Cyclone	Master at Arms	C:/workspace/PoB10-work/cand/st10/bal/0009_Cyclone_MasteratArms.xml	C:/workspace/PoB10-work/cand/stF/bal/0007_Cyclone_MasteratArms.xml
+7	Cyclone	Knight	C:/workspace/PoB10-work/cand/st10/bal/0008_Cyclone_Knight.xml	C:/workspace/PoB10-work/cand/stF/bal/0006_Cyclone_Knight.xml
+8	Cyclone	Gemling Legionnaire	C:/workspace/PoB10-work/cand/st10/bal/0010_Cyclone_GemlingLegionnaire.xml	C:/workspace/PoB10-work/cand/stF/bal/0008_Cyclone_GemlingLegionnaire.xml
+9	Demon Magus + His Scattering Calamity	Infernalist	C:/workspace/PoB10-work/cand/st10/mg/bal/0031_DemonMagusHisScatteringCalamity_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0020_DemonMagusHisScatteringCalamity_Infernalist.xml
+10	Demon Magus + His Scattering Calamity	Lich	C:/workspace/PoB10-work/cand/st10/mg/bal/0032_DemonMagusHisScatteringCalamity_Lich.xml	C:/workspace/PoB10-work/cand/stF/bal/0021_DemonMagusHisScatteringCalamity_Lich.xml
+11	Demon Magus + His Winnowing Flame	Infernalist	C:/workspace/PoB10-work/cand/st10/mg/bal/0033_DemonMagusHisWinnowingFlame_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0022_DemonMagusHisWinnowingFlame_Infernalist.xml
+12	Demon Magus + His Winnowing Flame	Lich	C:/workspace/PoB10-work/cand/st10/mg/bal/0034_DemonMagusHisWinnowingFlame_Lich.xml	C:/workspace/PoB10-work/cand/stF/bal/0023_DemonMagusHisWinnowingFlame_Lich.xml
+13	Shield Wall	Smith of Kitava	C:/workspace/PoB10-work/cand/st10/bal/0069_ShieldWall_SmithofKitava.xml	C:/workspace/PoB10-work/cand/stF/bal/0034_ShieldWall_SmithofKitava.xml
+14	Shield Wall	Gemling Legionnaire	C:/workspace/PoB10-work/cand/st10/bal/0071_ShieldWall_GemlingLegionnaire.xml	C:/workspace/PoB10-work/cand/stF/bal/0036_ShieldWall_GemlingLegionnaire.xml
+15	Shockwave Totem	Tactician	C:/workspace/PoB10-work/cand/st10/bal/0073_ShockwaveTotem_Tactician.xml	C:/workspace/PoB10-work/cand/stF/bal/0038_ShockwaveTotem_Tactician.xml
+16	Shockwave Totem	Titan	C:/workspace/PoB10-work/cand/st10/bal/0072_ShockwaveTotem_Titan.xml	C:/workspace/PoB10-work/cand/stF/bal/0037_ShockwaveTotem_Titan.xml
+17	Shield Wall	Titan	C:/workspace/PoB10-work/cand/st10/bal/0070_ShieldWall_Titan.xml	C:/workspace/PoB10-work/cand/stF/bal/0035_ShieldWall_Titan.xml
+18	Demon Magus + Detonate Dead	Infernalist	C:/workspace/PoB10-work/cand/st10/mg/bal/0023_DemonMagusDetonateDead_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0015_DemonMagusDetonateDead_Infernalist.xml
+19	Demon Magus + Detonate Dead	Spirit Walker	C:/workspace/PoB10-work/cand/st10/mg/bal/0024_DemonMagusDetonateDead_SpiritWalker.xml	C:/workspace/PoB10-work/cand/stF/bal/0047_DemonMagusDetonateDead_SpiritWalker.xml
+20	Boneshatter	Gemling Legionnaire	C:/workspace/PoB10-work/cand/st10/bal/0005_Boneshatter_GemlingLegionnaire.xml	C:/workspace/PoB10-work/cand/stF/bal/0005_Boneshatter_GemlingLegionnaire.xml
+21	Demon Magus + Untether	Infernalist	C:/workspace/PoB10-work/cand/st10/mg/bal/0041_DemonMagusUntether_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0024_DemonMagusUntether_Infernalist.xml
+22	Demon Magus + Untether	Spirit Walker	C:/workspace/PoB10-work/cand/st10/mg/bal/0042_DemonMagusUntether_SpiritWalker.xml	C:/workspace/PoB10-work/cand/stF/bal/0048_DemonMagusUntether_SpiritWalker.xml
+23	Demon Magus + Dreamer's Path	Infernalist	C:/workspace/PoB10-work/cand/st10/mg/bal/0025_DemonMagusDreamersPath_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0016_DemonMagusDreamersPath_Infernalist.xml
+24	Demon Magus + Dreamer's Path	Lich	C:/workspace/PoB10-work/cand/st10/mg/bal/0026_DemonMagusDreamersPath_Lich.xml	C:/workspace/PoB10-work/cand/stF/bal/0017_DemonMagusDreamersPath_Lich.xml
+25	Boneshatter	Titan	C:/workspace/PoB10-work/cand/st10/bal/0004_Boneshatter_Titan.xml	C:/workspace/PoB10-work/cand/stF/bal/0004_Boneshatter_Titan.xml
+26	Stormblast Bolts	Invoker	C:/workspace/PoB10-work/cand/st10/bal/0085_StormblastBolts_Invoker.xml	C:/workspace/PoB10-work/cand/stF/bal/0040_StormblastBolts_Invoker.xml
+27	Boneshatter	Smith of Kitava	C:/workspace/PoB10-work/cand/st10/bal/0003_Boneshatter_SmithofKitava.xml	C:/workspace/PoB10-work/cand/stF/bal/0003_Boneshatter_SmithofKitava.xml
+28	Demon Magus + Comet	Infernalist	C:/workspace/PoB10-work/cand/st10/mg/bal/0019_DemonMagusComet_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0011_DemonMagusComet_Infernalist.xml
+29	Demon Magus + Comet	Lich	C:/workspace/PoB10-work/cand/st10/mg/bal/0020_DemonMagusComet_Lich.xml	C:/workspace/PoB10-work/cand/stF/bal/0012_DemonMagusComet_Lich.xml
+30	Demon Magus + Arohongui's Bloodmoon	Lich	C:/workspace/PoB10-work/cand/st10/mg/bal/0016_DemonMagusArohonguisBloodmoon_Lich.xml	C:/workspace/PoB10-work/cand/stF/bal/0010_DemonMagusArohonguisBloodmoon_Lich.xml
+31	Stormblast Bolts	Tactician	C:/workspace/PoB10-work/cand/st10/bal/0084_StormblastBolts_Tactician.xml	C:/workspace/PoB10-work/cand/stF/bal/0039_StormblastBolts_Tactician.xml
+32	Demon Magus + Arohongui's Bloodmoon	Infernalist	C:/workspace/PoB10-work/cand/st10/mg/bal/0015_DemonMagusArohonguisBloodmoon_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0009_DemonMagusArohonguisBloodmoon_Infernalist.xml
+33	Rolling Slam	Amazon	C:/workspace/PoB10-work/cand/st10/bal/0068_RollingSlam_Amazon.xml	C:/workspace/PoB10-work/cand/stF/bal/0033_RollingSlam_Amazon.xml
+34	Tempest Flurry	Invoker	C:/workspace/PoB10-work/cand/st10/bal/0088_TempestFlurry_Invoker.xml	C:/workspace/PoB10-work/cand/stF/bal/0041_TempestFlurry_Invoker.xml
+35	Demon Magus + Hexblast	Infernalist	C:/workspace/PoB10-work/cand/st10/mg/bal/0029_DemonMagusHexblast_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0018_DemonMagusHexblast_Infernalist.xml
+36	Demon Magus + Hexblast	Lich	C:/workspace/PoB10-work/cand/st10/mg/bal/0030_DemonMagusHexblast_Lich.xml	C:/workspace/PoB10-work/cand/stF/bal/0019_DemonMagusHexblast_Lich.xml
+37	Rampage	Shaman	C:/workspace/PoB10-work/cand/st10/bal/0062_Rampage_Shaman.xml	C:/workspace/PoB10-work/cand/stF/bal/0029_Rampage_Shaman.xml
+38	Ice Strike	Invoker	C:/workspace/PoB10-work/cand/st10/bal/0049_IceStrike_Invoker.xml	C:/workspace/PoB10-work/cand/stF/bal/0025_IceStrike_Invoker.xml
+39	Demon Magus + Decompose	Infernalist	C:/workspace/PoB10-work/cand/st10/mg/bal/0021_DemonMagusDecompose_Infernalist.xml	C:/workspace/PoB10-work/cand/stF/bal/0013_DemonMagusDecompose_Infernalist.xml
+40	Demon Magus + Decompose	Lich	C:/workspace/PoB10-work/cand/st10/mg/bal/0022_DemonMagusDecompose_Lich.xml	C:/workspace/PoB10-work/cand/stF/bal/0014_DemonMagusDecompose_Lich.xml
+42	Rampage	Amazon	C:/workspace/PoB10-work/cand/st10/bal/0063_Rampage_Amazon.xml	C:/workspace/PoB10-work/cand/stF/bal/0030_Rampage_Amazon.xml
+43	Rolling Slam	Titan	C:/workspace/PoB10-work/cand/st10/bal/0067_RollingSlam_Titan.xml	C:/workspace/PoB10-work/cand/stF/bal/0032_RollingSlam_Titan.xml
+45	Rolling Slam	Smith of Kitava	C:/workspace/PoB10-work/cand/st10/bal/0066_RollingSlam_SmithofKitava.xml	C:/workspace/PoB10-work/cand/stF/bal/0031_RollingSlam_SmithofKitava.xml
+46	Maul	Shaman	C:/workspace/PoB10-work/cand/st10/bal/0054_Maul_Shaman.xml	C:/workspace/PoB10-work/cand/stF/bal/0027_Maul_Shaman.xml
+47	Worldcutter	Amazon	C:/workspace/PoB10-work/cand/st10/bal/0093_Worldcutter_Amazon.xml	C:/workspace/PoB10-work/cand/stF/bal/0045_Worldcutter_Amazon.xml
+48	Maul	Gemling Legionnaire	C:/workspace/PoB10-work/cand/st10/bal/0055_Maul_GemlingLegionnaire.xml	C:/workspace/PoB10-work/cand/stF/bal/0028_Maul_GemlingLegionnaire.xml
+49	Worldcutter	Master at Arms	C:/workspace/PoB10-work/cand/st10/bal/0092_Worldcutter_MasteratArms.xml	C:/workspace/PoB10-work/cand/stF/bal/0044_Worldcutter_MasteratArms.xml
+52	Worldcutter	Knight	C:/workspace/PoB10-work/cand/st10/bal/0091_Worldcutter_Knight.xml	C:/workspace/PoB10-work/cand/stF/bal/0043_Worldcutter_Knight.xml
